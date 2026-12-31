@@ -101,7 +101,7 @@ class Maj:
                 v, q = d.get("v"), d.get("quoi")
                 if numero(v) == (0,):
                     raise ValueError
-                q = {k: str(t)[:1500] for k, t in q.items() if re.fullmatch("[a-z]{2}", k)} if isinstance(q, dict) else {}
+                q = {k: str(t)[:1500] for k, t in q.items() if re.fullmatch("[a-z]{2}(-[A-Z][a-z]{3})?", k)} if isinstance(q, dict) else {}
                 self.neuf = {"v": v, "quoi": q} if numero(v) > numero(VERSION) else None
                 r = "ok"
             else:

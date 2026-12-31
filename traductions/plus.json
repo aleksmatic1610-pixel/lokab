@@ -3985,5 +3985,50 @@
   "van {}",
   "de {}",
   "z {}"
+ ],
+ "désactivé": [
+  "off",
+  "aus",
+  "desactivado",
+  "disattivato",
+  "uit",
+  "desativado",
+  "wyłączone"
+ ],
+ "Tes trains continuent de rouler. Arrête-les depuis un autre appareil ou avec le bouton Stop de la Z21.": [
+  "Your trains keep running. Stop them from another device or with the Stop button of the Z21.",
+  "Deine Züge fahren weiter. Halte sie mit einem anderen Gerät oder mit der Stopptaste der Z21 an.",
+  "Tus trenes siguen circulando. Detenlos desde otro dispositivo o con el botón Stop de la Z21.",
+  "I tuoi treni continuano a viaggiare. Fermali da un altro dispositivo o con il pulsante Stop della Z21.",
+  "Je treinen blijven rijden. Stop ze met een ander apparaat of met de Stop-knop van de Z21.",
+  "Os teus comboios continuam a andar. Para-os a partir de outro aparelho ou com o botão Stop da Z21.",
+  "Twoje pociągi jadą dalej. Zatrzymaj je z innego urządzenia albo przyciskiem Stop na Z21."
+ ],
+ "Connexion perdue. Tes trains roulent encore.": [
+  "Connection lost. Your trains are still running.",
+  "Verbindung verloren. Deine Züge fahren noch.",
+  "Conexión perdida. Tus trenes siguen circulando.",
+  "Connessione persa. I tuoi treni viaggiano ancora.",
+  "Verbinding verbroken. Je treinen rijden nog.",
+  "Ligação perdida. Os teus comboios ainda andam.",
+  "Utracono połączenie. Twoje pociągi nadal jadą."
+ ],
+ "Connexion perdue. Tes trains s’arrêtent dans {} s au plus.": [
+  "Connection lost. Your trains stop within {} s.",
+  "Verbindung verloren. Deine Züge halten in höchstens {} s an.",
+  "Conexión perdida. Tus trenes se detienen en {} s como máximo.",
+  "Connessione persa. I tuoi treni si fermano entro {} s.",
+  "Verbinding verbroken. Je treinen stoppen binnen {} s.",
+  "Ligação perdida. Os teus comboios param em {} s no máximo.",
+  "Utracono połączenie. Twoje pociągi zatrzymają się w ciągu {} s."
+ ],
+ "Si ce téléphone se verrouille ou perd le Wi-Fi, tes trains continuent de rouler.": [
+  "If this phone locks or loses Wi-Fi, your trains keep running.",
+  "Wenn dieses Handy sperrt oder das Wi-Fi verliert, fahren deine Züge weiter.",
+  "Si este teléfono se bloquea o pierde el Wi-Fi, tus trenes siguen circulando.",
+  "Se questo telefono si blocca o perde il Wi-Fi, i tuoi treni continuano a viaggiare.",
+  "Als deze telefoon vergrendelt of de Wi-Fi verliest, blijven je treinen rijden.",
+  "Se este telemóvel bloquear ou perder o Wi-Fi, os teus comboios continuam a andar.",
+  "Jeśli ten telefon się zablokuje lub straci Wi-Fi, twoje pociągi jadą dalej."
  ]
 }

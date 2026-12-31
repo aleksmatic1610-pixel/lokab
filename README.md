@@ -6,7 +6,7 @@ Drive your model trains from any phone, tablet or computer, with a Raspberry Pi 
 - Nothing to install on phones: Lokab is a web page.
 - Several people at once: guests drive too, but only admins change locos and settings.
 - Loco park with photos and functions, CV reading and writing, driving desks for steam, diesel, electric and high-speed trains.
-- 8 languages. English by default.
+- 9 languages, Serbian in both scripts. English by default.
 
 ## Install
 

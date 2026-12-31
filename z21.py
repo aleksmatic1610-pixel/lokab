@@ -21,7 +21,7 @@ import time
 USINE = "192.168.0.111"  # l'adresse d'une Z21 qui sort de sa boîte
 MODELES = {0x200: "Z21", 0x201: "Z21", 0x202: "SmartRail", 0x203: "z21", 0x204: "z21 start", 0x211: "Z21 XL", 0x215: "Z21 START newGen", 0x301: "Z21 pro LINK"}
 MUET = 3.0        # secondes sans réponse de la Z21 avant de la dire perdue
-DELAI = (2, 30)   # bornes du délai avant arrêt quand un appareil disparaît
+DELAI = (2, 30)   # bornes du délai avant arrêt quand un appareil disparaît ; 0 = ses trains continuent
 
 
 def trame(entete, donnees=b""):
@@ -197,7 +197,7 @@ class Z21:
                 if self.cvi and t - self.cvt > 8 and not self.cvoccupe.locked():
                     self.fin_cv()  # l'appareil est parti sans rendre la voie
                 for i, p in list(self.app.items()):
-                    if t - p["t"] > p["delai"]:
+                    if t - p["t"] > (p["delai"] or DELAI[1]) and (p["delai"] or not self.mene(i)):
                         self.oublie(i)
             tour += 1
             time.sleep(0.1)
@@ -207,6 +207,10 @@ class Z21:
         l = self.locos.setdefault(a, {"f": {}})
         l.update(v=max(0, v), av=av, crans=crans, t=time.time(), o=octet_vitesse(v, crans) | (0x80 if av else 0))
         self.envoie(conduire(a, v, av, crans))
+
+    def mene(self, i):
+        """Cet appareil a-t-il encore un train qui roule ?"""
+        return any(m[0] == i and self.locos.get(a, {}).get("v") for a, m in self.meneur.items())
 
     def oublie(self, i):
         """Un appareil est parti : ses trains ralentissent avec la décélération de leur décodeur."""
@@ -342,7 +346,8 @@ class Z21:
                     p = self.app[i] = {"n": self.compteur, "seq": {}}
                 neuf, ordres = True, []
             p["t"] = t
-            p["delai"] = max(DELAI[0], min(DELAI[1], d["delai"] if type(d.get("delai")) in (int, float) else 4))
+            q = d["delai"] if type(d.get("delai")) in (int, float) else 4
+            p["delai"] = 0 if q == 0 else max(DELAI[0], min(DELAI[1], q))
             for a in suivi:
                 if t - self.suivies.get(a, 0) > 5:
                     self.envoie(x(0xE3, 0xF0, *adr(a)))
