@@ -1,0 +1,3989 @@
+{
+ "Conduite": [
+  "Pipe",
+  "Leitung",
+  "Tubería",
+  "Condotta",
+  "Leiding",
+  "Conduta",
+  "Przewód"
+ ],
+ "{} (CV{})": [
+  "{} (CV{})",
+  "{} (CV{})",
+  "{} (CV{})",
+  "{} (CV{})",
+  "{} (CV{})",
+  "{} (CV{})",
+  "{} (CV{})"
+ ],
+ "Deux trains": [
+  "Two trains",
+  "Zwei Züge",
+  "Dos trenes",
+  "Due treni",
+  "Twee treinen",
+  "Dois comboios",
+  "Dwa pociągi"
+ ],
+ "AV": [
+  "F",
+  "V",
+  "AD",
+  "AV",
+  "V",
+  "F",
+  "P"
+ ],
+ "AR": [
+  "R",
+  "R",
+  "AT",
+  "IN",
+  "A",
+  "T",
+  "T"
+ ],
+ "F{} {}": [
+  "F{} {}",
+  "F{} {}",
+  "F{} {}",
+  "F{} {}",
+  "F{} {}",
+  "F{} {}",
+  "F{} {}"
+ ],
+ "Icône {}": [
+  "Icon {}",
+  "Symbol {}",
+  "Icono {}",
+  "Icona {}",
+  "Pictogram {}",
+  "Ícone {}",
+  "Ikona {}"
+ ],
+ "Sauvegarder ma config": [
+  "Save my setup",
+  "Einstellungen sichern",
+  "Guardar mi config.",
+  "Salva la mia config",
+  "Instellingen opslaan",
+  "Guardar a minha config.",
+  "Zapisz ustawienia"
+ ],
+ "Prendre au {}": [
+  "Take over from {}",
+  "Von {} übernehmen",
+  "Relevar a {}",
+  "Subentra a {}",
+  "Overnemen van {}",
+  "Assumir de {}",
+  "Przejmij od {}"
+ ],
+ "{}, {} sur {} cases": [
+  "{}, {} by {} squares",
+  "{}, {} × {} Felder",
+  "{}, {} × {} casillas",
+  "{}, {} × {} caselle",
+  "{}, {} × {} vakjes",
+  "{}, {} × {} casas",
+  "{}, {} × {} pola"
+ ],
+ "Relâché": [
+  "Released",
+  "Gelöst",
+  "Aflojado",
+  "Rilasciato",
+  "Los",
+  "Solto",
+  "Luz"
+ ],
+ "Ralenti": [
+  "Idle",
+  "Leerlauf",
+  "Ralentí",
+  "Minimo",
+  "Stationair",
+  "Ralenti",
+  "Bieg jałowy"
+ ],
+ "Inverseur": [
+  "Reverser",
+  "Richtung",
+  "Inversor",
+  "Invertitore",
+  "Richting",
+  "Inversor",
+  "Kierunek"
+ ],
+ "Frein dynamique": [
+  "Dynamic",
+  "E-Bremse",
+  "Dinámico",
+  "Dinamico",
+  "Dynamisch",
+  "Dinâmico",
+  "Dynamiczny"
+ ],
+ "La centrale": [
+  "Station",
+  "Zentrale",
+  "Central",
+  "Centrale",
+  "Centrale",
+  "Central",
+  "Centrala"
+ ],
+ "Restaurer une config": [
+  "Restore a setup",
+  "Einstellungen laden",
+  "Restaurar una config.",
+  "Ripristina una config",
+  "Instellingen terugzetten",
+  "Restaurar uma config.",
+  "Przywróć ustawienia"
+ ],
+ "Restaurer": [
+  "Restore",
+  "Laden",
+  "Restaurar",
+  "Ripristina",
+  "Terugzetten",
+  "Restaurar",
+  "Przywróć"
+ ],
+ "Config restaurée": [
+  "Setup restored",
+  "Einstellungen geladen",
+  "Config. restaurada",
+  "Config ripristinata",
+  "Instellingen teruggezet",
+  "Config. restaurada",
+  "Ustawienia przywrócone"
+ ],
+ "Config de {}": [
+  "{}’s setup",
+  "Einstellungen von {}",
+  "Config. de {}",
+  "Config di {}",
+  "Instellingen van {}",
+  "Config. de {}",
+  "Ustawienia: {}"
+ ],
+ "Ce fichier n’est pas une config de l’app.": [
+  "This file is not a setup from the app.",
+  "Diese Datei enthält keine Einstellungen der App.",
+  "Este archivo no es una config. de la app.",
+  "Questo file non è una config dell’app.",
+  "Dit bestand bevat geen instellingen van de app.",
+  "Este ficheiro não é uma config. da app.",
+  "Ten plik nie zawiera ustawień aplikacji."
+ ],
+ "Cabines modifiées": [
+  "Edited cabs",
+  "Geänderte Führerstände",
+  "Cabinas modificadas",
+  "Cabine modificate",
+  "Aangepaste cabines",
+  "Cabinas modificadas",
+  "Zmienione kabiny"
+ ],
+ "Des cabines sont laissées de côté : leur loco n’est pas dans ton parc.": [
+  "Some cabs are left out: their loco is not in your roster.",
+  "Einige Führerstände fehlen: Ihre Lok ist nicht in deinem Bestand.",
+  "Algunas cabinas se omiten: su loco no está en tu parque.",
+  "Alcune cabine sono escluse: la loro loco non è nel tuo parco.",
+  "Sommige cabines worden overgeslagen: hun loc zit niet in je collectie.",
+  "Algumas cabinas ficam de fora: a loco não está no teu parque.",
+  "Pominięto niektóre kabiny: ich lokomotywy nie ma w twoim taborze."
+ ],
+ "Elle remplace tes affichages et tes réglages actuels.": [
+  "It replaces your current screens and settings.",
+  "Deine aktuellen Ansichten und Einstellungen werden ersetzt.",
+  "Sustituye tus pantallas y ajustes actuales.",
+  "Sostituisce le tue schermate e impostazioni attuali.",
+  "Dit vervangt je huidige schermen en instellingen.",
+  "Substitui os teus ecrãs e definições atuais.",
+  "Zastąpi twoje obecne widoki i ustawienia."
+ ],
+ "Ma config": [
+  "My setup",
+  "Meine Einstellungen",
+  "Mi config.",
+  "La mia config",
+  "Mijn instellingen",
+  "A minha config.",
+  "Moje ustawienia"
+ ],
+ "Tes trains, tes affichages et tes réglages, dans un fichier sur cet appareil. Sans les réglages d’admin.": [
+  "Your trains, screens and settings, in a file on this device. Admin settings are not included.",
+  "Deine Züge, Ansichten und Einstellungen in einer Datei auf diesem Gerät. Ohne Admin-Einstellungen.",
+  "Tus trenes, pantallas y ajustes, en un archivo en este dispositivo. Sin los ajustes de admin.",
+  "I tuoi treni, le schermate e le impostazioni, in un file su questo dispositivo. Senza le impostazioni admin.",
+  "Je treinen, schermen en instellingen, in een bestand op dit apparaat. Zonder beheerdersinstellingen.",
+  "Os teus comboios, ecrãs e definições, num ficheiro neste dispositivo. Sem as definições de admin.",
+  "Twoje pociągi, widoki i ustawienia w pliku na tym urządzeniu. Bez ustawień admina."
+ ],
+ "Tes trains": [
+  "Your trains",
+  "Deine Züge",
+  "Tus trenes",
+  "I tuoi treni",
+  "Je treinen",
+  "Os teus comboios",
+  "Twoje pociągi"
+ ],
+ "{} à ajouter à ton parc": [
+  "{} to add to your roster",
+  "{} neu für deinen Bestand",
+  "{} por añadir a tu parque",
+  "{} da aggiungere al tuo parco",
+  "{} toe te voegen aan je collectie",
+  "{} a adicionar ao teu parque",
+  "Do dodania: {}"
+ ],
+ "Déjà dans ton parc": [
+  "Already in your roster",
+  "Schon in deinem Bestand",
+  "Ya en tu parque",
+  "Già nel tuo parco",
+  "Al in je collectie",
+  "Já no teu parque",
+  "Już w twoim taborze"
+ ],
+ "Seul un admin peut remettre les trains.": [
+  "Only an admin can restore trains.",
+  "Nur ein Admin kann Züge laden.",
+  "Solo un admin puede restaurar los trenes.",
+  "Solo un admin può ripristinare i treni.",
+  "Alleen een beheerder kan treinen terugzetten.",
+  "Só um admin pode restaurar os comboios.",
+  "Tylko admin może przywrócić pociągi."
+ ],
+ "Les trains du fichier sont remis comme avant, les autres restent.": [
+  "Trains in the file go back to how they were; the others stay.",
+  "Züge aus der Datei werden zurückgesetzt, die anderen bleiben.",
+  "Los trenes del archivo vuelven a como estaban; los demás se quedan.",
+  "I treni del file tornano com’erano, gli altri restano.",
+  "Treinen in het bestand worden teruggezet, de andere blijven.",
+  "Os comboios do ficheiro voltam a como estavam; os outros ficam.",
+  "Pociągi z pliku wrócą do dawnego stanu, pozostałe zostaną."
+ ],
+ "Trop de photos pour ce navigateur. Rien n’a changé.": [
+  "Too many photos for this browser. Nothing changed.",
+  "Zu viele Fotos für diesen Browser. Nichts wurde geändert.",
+  "Demasiadas fotos para este navegador. No ha cambiado nada.",
+  "Troppe foto per questo browser. Non è cambiato nulla.",
+  "Te veel foto’s voor deze browser. Er is niets veranderd.",
+  "Demasiadas fotos para este navegador. Nada mudou.",
+  "Za dużo zdjęć dla tej przeglądarki. Nic się nie zmieniło."
+ ],
+ "Banque de photos": [
+  "Photo library",
+  "Fotosammlung",
+  "Banco de fotos",
+  "Archivio foto",
+  "Fotobank",
+  "Banco de fotos",
+  "Bank zdjęć"
+ ],
+ "Mes photos": [
+  "My photos",
+  "Meine Fotos",
+  "Mis fotos",
+  "Le mie foto",
+  "Mijn foto’s",
+  "As minhas fotos",
+  "Moje zdjęcia"
+ ],
+ "Retirer la photo": [
+  "Remove photo",
+  "Foto entfernen",
+  "Quitar la foto",
+  "Togli la foto",
+  "Foto verwijderen",
+  "Remover a foto",
+  "Usuń zdjęcie"
+ ],
+ "Rails sous la loco": [
+  "Track under the loco",
+  "Gleis unter der Lok",
+  "Vía bajo la loco",
+  "Binari sotto la loco",
+  "Rails onder de loc",
+  "Carris sob a loco",
+  "Tory pod loko"
+ ],
+ "Ils défilent quand elle roule. Cache-les si ta photo a déjà ses rails.": [
+  "It moves when the loco runs. Hide it if your photo already shows track.",
+  "Es bewegt sich beim Fahren. Blende es aus, wenn dein Foto schon ein Gleis zeigt.",
+  "Se mueve cuando la loco circula. Ocúltala si tu foto ya tiene vía.",
+  "Scorrono quando la loco va. Nascondili se la tua foto ha già i binari.",
+  "Ze bewegen als de loc rijdt. Verberg ze als je foto al rails heeft.",
+  "Movem-se quando a loco anda. Esconde-os se a tua foto já tem carris.",
+  "Przesuwają się podczas jazdy. Ukryj je, jeśli zdjęcie ma już tory."
+ ],
+ "Chercher une photo": [
+  "Search photos",
+  "Foto suchen",
+  "Buscar una foto",
+  "Cerca una foto",
+  "Foto zoeken",
+  "Procurar uma foto",
+  "Szukaj zdjęcia"
+ ],
+ "Aucune photo ne correspond.": [
+  "No matching photo.",
+  "Kein passendes Foto.",
+  "Ninguna foto coincide.",
+  "Nessuna foto corrisponde.",
+  "Geen foto gevonden.",
+  "Nenhuma foto corresponde.",
+  "Brak pasującego zdjęcia."
+ ],
+ "Photo": [
+  "Photo",
+  "Foto",
+  "Foto",
+  "Foto",
+  "Foto",
+  "Foto",
+  "Zdjęcie"
+ ],
+ "Ranger dans la banque": [
+  "Add to library",
+  "In Sammlung ablegen",
+  "Guardar en el banco",
+  "Metti nell’archivio",
+  "In fotobank zetten",
+  "Guardar no banco",
+  "Dodaj do banku"
+ ],
+ "Ranger": [
+  "Add",
+  "Ablegen",
+  "Guardar",
+  "Metti",
+  "Opslaan",
+  "Guardar",
+  "Dodaj"
+ ],
+ "Nom dans la banque": [
+  "Name in the library",
+  "Name in der Sammlung",
+  "Nombre en el banco",
+  "Nome nell’archivio",
+  "Naam in de fotobank",
+  "Nome no banco",
+  "Nazwa w banku"
+ ],
+ "Retirer des photos de la banque": [
+  "Remove photos from the library",
+  "Fotos aus der Sammlung entfernen",
+  "Quitar fotos del banco",
+  "Togli foto dall’archivio",
+  "Foto’s uit de fotobank halen",
+  "Remover fotos do banco",
+  "Usuń zdjęcia z banku"
+ ],
+ "Donne un nom à la photo.": [
+  "Give the photo a name.",
+  "Gib dem Foto einen Namen.",
+  "Pon un nombre a la foto.",
+  "Dai un nome alla foto.",
+  "Geef de foto een naam.",
+  "Dá um nome à foto.",
+  "Nazwij zdjęcie."
+ ],
+ "Ce nom ne marche pas. Enlève les barres et le point du début.": [
+  "That name won’t work. Remove slashes and the leading dot.",
+  "Dieser Name geht nicht. Entferne Schrägstriche und den Punkt am Anfang.",
+  "Ese nombre no sirve. Quita las barras y el punto inicial.",
+  "Questo nome non va. Togli le barre e il punto iniziale.",
+  "Die naam werkt niet. Haal schuine strepen en de punt vooraan weg.",
+  "Esse nome não serve. Tira as barras e o ponto inicial.",
+  "Ta nazwa nie zadziała. Usuń ukośniki i kropkę na początku."
+ ],
+ "Photo rangée dans la banque": [
+  "Photo added to the library",
+  "Foto in der Sammlung abgelegt",
+  "Foto guardada en el banco",
+  "Foto messa nell’archivio",
+  "Foto in de fotobank gezet",
+  "Foto guardada no banco",
+  "Zdjęcie dodane do banku"
+ ],
+ "Ce nom est déjà dans la banque.": [
+  "That name is already in the library.",
+  "Dieser Name ist schon in der Sammlung.",
+  "Ese nombre ya está en el banco.",
+  "Questo nome è già nell’archivio.",
+  "Die naam staat al in de fotobank.",
+  "Esse nome já está no banco.",
+  "Ta nazwa już jest w banku."
+ ],
+ "La photo n’a pas été rangée. Réessaie.": [
+  "The photo was not added. Try again.",
+  "Das Foto wurde nicht abgelegt. Versuch es noch einmal.",
+  "La foto no se ha guardado. Inténtalo de nuevo.",
+  "La foto non è stata messa nell’archivio. Riprova.",
+  "De foto is niet opgeslagen. Probeer het opnieuw.",
+  "A foto não foi guardada. Tenta de novo.",
+  "Zdjęcie nie zostało dodane. Spróbuj ponownie."
+ ],
+ "La photo n’a pas été retirée. Réessaie.": [
+  "The photo was not removed. Try again.",
+  "Das Foto wurde nicht entfernt. Versuch es noch einmal.",
+  "La foto no se ha quitado. Inténtalo de nuevo.",
+  "La foto non è stata tolta. Riprova.",
+  "De foto is niet verwijderd. Probeer het opnieuw.",
+  "A foto não foi removida. Tenta de novo.",
+  "Zdjęcie nie zostało usunięte. Spróbuj ponownie."
+ ],
+ "{} retirée de la banque": [
+  "{} removed from the library",
+  "{} aus der Sammlung entfernt",
+  "{} quitada del banco",
+  "{} tolta dall’archivio",
+  "{} uit de fotobank gehaald",
+  "{} removida do banco",
+  "{} usunięto z banku"
+ ],
+ "Envoyé": [
+  "Sent",
+  "Gesendet",
+  "Enviado",
+  "Inviato",
+  "Verzonden",
+  "Enviado",
+  "Wysłane"
+ ],
+ "Accepté": [
+  "Accepted",
+  "Angenommen",
+  "Aceptado",
+  "Accettato",
+  "Geaccepteerd",
+  "Aceite",
+  "Przyjęte"
+ ],
+ "Refusé": [
+  "Declined",
+  "Abgelehnt",
+  "Rechazado",
+  "Rifiutato",
+  "Geweigerd",
+  "Recusado",
+  "Odrzucone"
+ ],
+ "En attente": [
+  "Waiting",
+  "Wartet",
+  "En espera",
+  "In attesa",
+  "In afwachting",
+  "Em espera",
+  "Oczekuje"
+ ],
+ "Accepter": [
+  "Accept",
+  "Annehmen",
+  "Aceptar",
+  "Accetta",
+  "Accepteren",
+  "Aceitar",
+  "Przyjmij"
+ ],
+ "Refuser": [
+  "Decline",
+  "Ablehnen",
+  "Rechazar",
+  "Rifiuta",
+  "Weigeren",
+  "Recusar",
+  "Odrzuć"
+ ],
+ "À {}, à {}": [
+  "To {}, at {}",
+  "An {}, um {}",
+  "A {}, a las {}",
+  "A {}, alle {}",
+  "Aan {}, om {}",
+  "Para {}, às {}",
+  "Do: {}, o {}"
+ ],
+ "Locos": [
+  "Locos",
+  "Loks",
+  "Locos",
+  "Loco",
+  "Locs",
+  "Locos",
+  "Loko"
+ ],
+ "Envoie une loco à quelqu’un. Il l’accepte ou la refuse.": [
+  "Send a loco to someone. They accept or decline it.",
+  "Schick jemandem eine Lok. Die Person nimmt sie an oder lehnt ab.",
+  "Envía una loco a alguien. La acepta o la rechaza.",
+  "Invia una loco a qualcuno. Può accettarla o rifiutarla.",
+  "Stuur iemand een loc. Die accepteert of weigert ze.",
+  "Envia uma loco a alguém. A pessoa aceita ou recusa.",
+  "Wyślij komuś loko. Ta osoba przyjmie lub odrzuci."
+ ],
+ "Fichier": [
+  "File",
+  "Datei",
+  "Archivo",
+  "File",
+  "Bestand",
+  "Ficheiro",
+  "Plik"
+ ],
+ "Ouvrir un fichier": [
+  "Open a file",
+  "Datei öffnen",
+  "Abrir un archivo",
+  "Apri un file",
+  "Bestand openen",
+  "Abrir um ficheiro",
+  "Otwórz plik"
+ ],
+ "Pour quelqu’un qui n’est pas sur ce Wi-Fi : touche Partager, puis Enregistrer un fichier. Ici, tu ouvres un fichier reçu.": [
+  "For someone not on this Wi-Fi: tap Share, then Save a file. Here you open a file you received.",
+  "Für jemanden außerhalb dieses WLANs: auf Teilen tippen, dann Datei speichern. Hier öffnest du eine erhaltene Datei.",
+  "Para alguien que no está en este Wi-Fi: toca Compartir y luego Guardar un archivo. Aquí abres un archivo recibido.",
+  "Per chi non è su questo Wi-Fi: tocca Condividi, poi Salva un file. Qui apri un file ricevuto.",
+  "Voor iemand die niet op deze wifi zit: tik op Delen en dan Bestand opslaan. Hier open je een ontvangen bestand.",
+  "Para alguém fora deste Wi-Fi: toca em Partilhar e depois Guardar um ficheiro. Aqui abres um ficheiro recebido.",
+  "Dla kogoś spoza tej sieci Wi-Fi: dotknij Udostępnij, potem Zapisz plik. Tutaj otwierasz otrzymany plik."
+ ],
+ "L’envoi n’est pas parti. Réessaie.": [
+  "Not sent. Try again.",
+  "Nicht gesendet. Versuch es noch einmal.",
+  "No se ha enviado. Inténtalo de nuevo.",
+  "Invio non riuscito. Riprova.",
+  "Niet verzonden. Probeer het opnieuw.",
+  "Não foi enviado. Tenta de novo.",
+  "Nie wysłano. Spróbuj ponownie."
+ ],
+ "Ta réponse n’est pas partie. Réessaie.": [
+  "Your answer was not sent. Try again.",
+  "Deine Antwort wurde nicht gesendet. Versuch es noch einmal.",
+  "Tu respuesta no se ha enviado. Inténtalo de nuevo.",
+  "La tua risposta non è partita. Riprova.",
+  "Je antwoord is niet verzonden. Probeer het opnieuw.",
+  "A tua resposta não foi enviada. Tenta de novo.",
+  "Nie wysłano odpowiedzi. Spróbuj ponownie."
+ ],
+ "Cet envoi n’arrive pas. Réessaie.": [
+  "This item won’t load. Try again.",
+  "Diese Sendung lädt nicht. Versuch es noch einmal.",
+  "Este envío no llega. Inténtalo de nuevo.",
+  "Questo invio non arriva. Riprova.",
+  "Deze zending laadt niet. Probeer het opnieuw.",
+  "Este envio não chega. Tenta de novo.",
+  "Nie można wczytać. Spróbuj ponownie."
+ ],
+ "Ce fichier n’est ni un affichage ni une loco de l’app.": [
+  "This file is not a screen or a loco from the app.",
+  "Diese Datei ist weder eine Ansicht noch eine Lok aus der App.",
+  "Este archivo no es una pantalla ni una loco de la app.",
+  "Questo file non è né una schermata né una loco dell’app.",
+  "Dit bestand is geen scherm of loc uit de app.",
+  "Este ficheiro não é um ecrã nem uma loco da app.",
+  "Ten plik nie jest widokiem ani loko z aplikacji."
+ ],
+ "Remplace ta {}, adresse {}": [
+  "Replaces your {}, address {}",
+  "Ersetzt deine {}, Adresse {}",
+  "Sustituye a tu {}, dirección {}",
+  "Sostituisce la tua {}, indirizzo {}",
+  "Vervangt je {}, adres {}",
+  "Substitui a tua {}, endereço {}",
+  "Zastąpi: {}, adres {}"
+ ],
+ "Nouvelle, adresse {}": [
+  "New, address {}",
+  "Neu, Adresse {}",
+  "Nueva, dirección {}",
+  "Nuova, indirizzo {}",
+  "Nieuw, adres {}",
+  "Nova, endereço {}",
+  "Nowa, adres {}"
+ ],
+ "Choisis au moins une loco.": [
+  "Pick at least one loco.",
+  "Wähle mindestens eine Lok.",
+  "Elige al menos una loco.",
+  "Scegli almeno una loco.",
+  "Kies minstens één loc.",
+  "Escolhe pelo menos uma loco.",
+  "Wybierz co najmniej jedną loko."
+ ],
+ "Arrête {} d’abord.": [
+  "Stop {} first.",
+  "Halte zuerst {} an.",
+  "Para primero {}.",
+  "Ferma prima {}.",
+  "Stop eerst {}.",
+  "Para primeiro {}.",
+  "Najpierw zatrzymaj: {}."
+ ],
+ "{} locos ajoutées au parc": [
+  "{} locos added to the roster",
+  "{} Loks zum Bestand hinzugefügt",
+  "{} locos añadidas al parque",
+  "{} loco aggiunte al parco",
+  "{} locs toegevoegd aan de collectie",
+  "{} locos adicionadas ao parque",
+  "Dodano do taboru: {}"
+ ],
+ "Envoi refusé": [
+  "Declined",
+  "Abgelehnt",
+  "Envío rechazado",
+  "Invio rifiutato",
+  "Geweigerd",
+  "Envio recusado",
+  "Odrzucono"
+ ],
+ "De {}, à {}": [
+  "From {}, at {}",
+  "Von {}, um {}",
+  "De {}, a las {}",
+  "Da {}, alle {}",
+  "Van {}, om {}",
+  "De {}, às {}",
+  "Od: {}, o {}"
+ ],
+ "Pendant la lecture, aucun train ne roule, pour personne.": [
+  "While reading, no train runs, for anyone.",
+  "Beim Auslesen fährt kein Zug, bei niemandem.",
+  "Durante la lectura no circula ningún tren, para nadie.",
+  "Durante la lettura nessun treno si muove, per nessuno.",
+  "Tijdens het uitlezen rijdt er geen trein, bij niemand.",
+  "Durante a leitura nenhum comboio anda, para ninguém.",
+  "Podczas odczytu nikt nie prowadzi pociągów."
+ ],
+ "Lire": [
+  "Read",
+  "Auslesen",
+  "Leer",
+  "Leggi",
+  "Uitlezen",
+  "Ler",
+  "Odczytaj"
+ ],
+ "Relire": [
+  "Read again",
+  "Erneut auslesen",
+  "Leer otra vez",
+  "Rileggi",
+  "Opnieuw uitlezen",
+  "Ler de novo",
+  "Odczytaj ponownie"
+ ],
+ "Lecture en cours": [
+  "Reading",
+  "Wird ausgelesen",
+  "Leyendo",
+  "Lettura in corso",
+  "Bezig met uitlezen",
+  "A ler",
+  "Trwa odczyt"
+ ],
+ "Marque du décodeur": [
+  "Decoder brand",
+  "Decoder-Marke",
+  "Marca del decodificador",
+  "Marca del decoder",
+  "Merk van de decoder",
+  "Marca do descodificador",
+  "Marka dekodera"
+ ],
+ "Version du décodeur": [
+  "Decoder version",
+  "Decoder-Version",
+  "Versión del decodificador",
+  "Versione del decoder",
+  "Versie van de decoder",
+  "Versão do descodificador",
+  "Wersja dekodera"
+ ],
+ "Type d’adresse": [
+  "Address type",
+  "Adresstyp",
+  "Tipo de dirección",
+  "Tipo di indirizzo",
+  "Adrestype",
+  "Tipo de endereço",
+  "Typ adresu"
+ ],
+ "Ne touche pas à la loco. Elle peut bouger par petits coups, c’est normal.": [
+  "Don’t touch the loco. It may twitch, that’s normal.",
+  "Fass die Lok nicht an. Sie kann kurz zucken, das ist normal.",
+  "No toques la loco. Puede dar pequeños tirones, es normal.",
+  "Non toccare la loco. Può muoversi a piccoli scatti, è normale.",
+  "Raak de loc niet aan. Ze kan schokjes maken, dat is normaal.",
+  "Não toques na loco. Pode dar pequenos saltos, é normal.",
+  "Nie dotykaj loko. Może lekko drgać, to normalne."
+ ],
+ "Arrêter la lecture": [
+  "Stop reading",
+  "Auslesen abbrechen",
+  "Detener la lectura",
+  "Ferma la lettura",
+  "Uitlezen stoppen",
+  "Parar a leitura",
+  "Przerwij odczyt"
+ ],
+ "Court-circuit sur la voie": [
+  "Short circuit on the track",
+  "Kurzschluss auf dem Gleis",
+  "Cortocircuito en la vía",
+  "Cortocircuito sui binari",
+  "Kortsluiting op het spoor",
+  "Curto-circuito na via",
+  "Zwarcie na torze"
+ ],
+ "La loco n’a pas répondu": [
+  "The loco did not answer",
+  "Die Lok hat nicht geantwortet",
+  "La loco no ha respondido",
+  "La loco non ha risposto",
+  "De loc heeft niet geantwoord",
+  "A loco não respondeu",
+  "Loko nie odpowiedziała"
+ ],
+ "Vérifie qu’elle est bien posée et que les roues et les rails sont propres.": [
+  "Check that it sits properly and that wheels and rails are clean.",
+  "Prüfe, ob sie richtig steht und Räder und Schienen sauber sind.",
+  "Comprueba que esté bien colocada y que ruedas y raíles estén limpios.",
+  "Controlla che sia ben posata e che ruote e rotaie siano pulite.",
+  "Controleer of ze goed staat en of wielen en rails schoon zijn.",
+  "Verifica se está bem assente e se as rodas e os carris estão limpos.",
+  "Sprawdź, czy dobrze stoi oraz czy koła i szyny są czyste."
+ ],
+ "Vérifie qu’il n’y a qu’une seule loco sur la voie.": [
+  "Check that there is only one loco on the track.",
+  "Prüfe, ob nur eine Lok auf dem Gleis steht.",
+  "Comprueba que solo haya una loco en la vía.",
+  "Controlla che ci sia una sola loco sui binari.",
+  "Controleer of er maar één loc op het spoor staat.",
+  "Verifica se há só uma loco na via.",
+  "Sprawdź, czy na torze jest tylko jedna loko."
+ ],
+ "Débranche les wagons éclairés : ils brouillent la réponse.": [
+  "Take off lit coaches: they disturb the answer.",
+  "Nimm beleuchtete Wagen vom Gleis: Sie stören die Antwort.",
+  "Quita los vagones con luz: alteran la respuesta.",
+  "Togli le carrozze illuminate: disturbano la risposta.",
+  "Haal verlichte rijtuigen weg: ze storen het antwoord.",
+  "Tira as carruagens com luz: perturbam a resposta.",
+  "Zdejmij oświetlone wagony: zakłócają odpowiedź."
+ ],
+ "Une loco sans décodeur DCC ne répond jamais.": [
+  "A loco without a DCC decoder never answers.",
+  "Eine Lok ohne DCC-Decoder antwortet nie.",
+  "Una loco sin decodificador DCC nunca responde.",
+  "Una loco senza decoder DCC non risponde mai.",
+  "Een loc zonder DCC-decoder antwoordt nooit.",
+  "Uma loco sem descodificador DCC nunca responde.",
+  "Loko bez dekodera DCC nigdy nie odpowie."
+ ],
+ "Longue": [
+  "Long",
+  "Lang",
+  "Larga",
+  "Lungo",
+  "Lang",
+  "Longo",
+  "Długi"
+ ],
+ "Version {}": [
+  "Version {}",
+  "Version {}",
+  "Versión {}",
+  "Versione {}",
+  "Versie {}",
+  "Versão {}",
+  "Wersja {}"
+ ],
+ "Marque {}": [
+  "Brand {}",
+  "Marke {}",
+  "Marca {}",
+  "Marca {}",
+  "Merk {}",
+  "Marca {}",
+  "Marka {}"
+ ],
+ "Pas dans ce décodeur": [
+  "Not in this decoder",
+  "Nicht in diesem Decoder",
+  "No está en este decodificador",
+  "Assente in questo decoder",
+  "Niet in deze decoder",
+  "Não existe neste descodificador",
+  "Brak w tym dekoderze"
+ ],
+ "3 est l’adresse d’usine : toutes les locos neuves l’ont. Donne-lui la sienne pour ne pas en conduire deux à la fois.": [
+  "3 is the factory address: every new loco has it. Give it its own so you don’t drive two at once.",
+  "3 ist die Werksadresse: Jede neue Lok hat sie. Gib ihr eine eigene, sonst fährst du zwei zugleich.",
+  "3 es la dirección de fábrica: todas las locos nuevas la tienen. Dale una propia para no conducir dos a la vez.",
+  "3 è l’indirizzo di fabbrica: ce l’hanno tutte le loco nuove. Dagliene uno suo per non guidarne due insieme.",
+  "3 is het fabrieksadres: elke nieuwe loc heeft het. Geef haar een eigen adres, anders rijd je er twee tegelijk.",
+  "3 é o endereço de fábrica: todas as locos novas o têm. Dá-lhe um próprio para não conduzires duas ao mesmo tempo.",
+  "3 to adres fabryczny: ma go każda nowa loko. Nadaj jej własny, by nie prowadzić dwóch naraz."
+ ],
+ "Ce décodeur suit sa propre courbe : la vitesse au milieu et la vitesse maximale n’ont pas d’effet.": [
+  "This decoder uses its own curve: mid speed and top speed have no effect.",
+  "Dieser Decoder nutzt eine eigene Kurve: Mittlere und höchste Geschwindigkeit wirken nicht.",
+  "Este decodificador usa su propia curva: la velocidad media y la máxima no tienen efecto.",
+  "Questo decoder usa una curva propria: velocità media e massima non hanno effetto.",
+  "Deze decoder gebruikt een eigen curve: middensnelheid en topsnelheid werken niet.",
+  "Este descodificador usa a sua própria curva: a velocidade média e a máxima não têm efeito.",
+  "Ten dekoder ma własną krzywą: prędkość środkowa i maksymalna nie działają."
+ ],
+ "Arrête d’abord tous les trains.": [
+  "Stop all trains first.",
+  "Halte zuerst alle Züge an.",
+  "Para primero todos los trenes.",
+  "Ferma prima tutti i treni.",
+  "Stop eerst alle treinen.",
+  "Para primeiro todos os comboios.",
+  "Najpierw zatrzymaj wszystkie pociągi."
+ ],
+ "Les décodeurs Motorola ne sont pas encore reliés à la Z21.": [
+  "Motorola decoders are not connected to the Z21 yet.",
+  "Motorola-Decoder sind noch nicht mit der Z21 verbunden.",
+  "Los decodificadores Motorola aún no están conectados a la Z21.",
+  "I decoder Motorola non sono ancora collegati alla Z21.",
+  "Motorola-decoders zijn nog niet met de Z21 verbonden.",
+  "Os descodificadores Motorola ainda não estão ligados à Z21.",
+  "Dekodery Motorola nie są jeszcze połączone z Z21."
+ ],
+ "Une autre manette": [
+  "Another controller",
+  "Ein anderer Regler",
+  "Otro mando",
+  "Un altro comando",
+  "Een andere regelaar",
+  "Outro comando",
+  "Inny sterownik"
+ ],
+ "Connexion perdue. Tes trains s’arrêtent.": [
+  "Connection lost. Your trains are stopping.",
+  "Verbindung verloren. Deine Züge halten an.",
+  "Conexión perdida. Tus trenes se detienen.",
+  "Connessione persa. I tuoi treni si fermano.",
+  "Verbinding verbroken. Je treinen stoppen.",
+  "Ligação perdida. Os teus comboios estão a parar.",
+  "Utracono połączenie. Twoje pociągi się zatrzymują."
+ ],
+ "La Z21 ne répond plus. Vérifie qu’elle est allumée.": [
+  "The Z21 no longer responds. Check that it is switched on.",
+  "Die Z21 antwortet nicht mehr. Prüfe, ob sie eingeschaltet ist.",
+  "La Z21 ya no responde. Comprueba que está encendida.",
+  "La Z21 non risponde più. Controlla che sia accesa.",
+  "De Z21 reageert niet meer. Controleer of hij aan staat.",
+  "A Z21 deixou de responder. Verifica se está ligada.",
+  "Z21 już nie odpowiada. Sprawdź, czy jest włączona."
+ ],
+ "Enlève ce qui touche les deux rails, puis remets le courant.": [
+  "Remove whatever touches both rails, then switch the power back on.",
+  "Entferne, was beide Schienen berührt, und schalte den Strom wieder ein.",
+  "Quita lo que toca los dos raíles y vuelve a dar corriente.",
+  "Togli ciò che tocca le due rotaie, poi ridai corrente.",
+  "Haal weg wat beide rails raakt en zet de stroom weer aan.",
+  "Retira o que toca nos dois carris e volta a ligar a corrente.",
+  "Usuń to, co dotyka obu szyn, i włącz prąd ponownie."
+ ],
+ "La Z21 est en mode programmation": [
+  "The Z21 is in programming mode",
+  "Die Z21 ist im Programmiermodus",
+  "La Z21 está en modo programación",
+  "La Z21 è in modalità programmazione",
+  "De Z21 staat in programmeermodus",
+  "A Z21 está em modo de programação",
+  "Z21 jest w trybie programowania"
+ ],
+ "Aucun train ne peut rouler tant qu’elle y reste.": [
+  "No train can run while it stays there.",
+  "Solange fährt kein Zug.",
+  "Ningún tren puede circular mientras siga así.",
+  "Nessun treno può circolare finché resta così.",
+  "Zolang dat zo is, kan er geen trein rijden.",
+  "Nenhum comboio pode andar enquanto assim estiver.",
+  "W tym czasie żaden pociąg nie może jechać."
+ ],
+ "La Z21 n’a pas répondu. Réessaie.": [
+  "The Z21 did not respond. Try again.",
+  "Die Z21 hat nicht geantwortet. Versuche es noch einmal.",
+  "La Z21 no ha respondido. Inténtalo otra vez.",
+  "La Z21 non ha risposto. Riprova.",
+  "De Z21 heeft niet gereageerd. Probeer het opnieuw.",
+  "A Z21 não respondeu. Tenta outra vez.",
+  "Z21 nie odpowiedziała. Spróbuj ponownie."
+ ],
+ "Les commandes partent vraiment vers la voie.": [
+  "Commands really go to the track.",
+  "Die Befehle gehen wirklich ans Gleis.",
+  "Las órdenes llegan de verdad a la vía.",
+  "I comandi arrivano davvero al binario.",
+  "De opdrachten gaan echt naar het spoor.",
+  "Os comandos vão mesmo para a via.",
+  "Polecenia naprawdę trafiają na tor."
+ ],
+ "Vérifie qu’elle est allumée. Le Raspberry la cherche tout seul.": [
+  "Check that it is switched on. The Raspberry looks for it by itself.",
+  "Prüfe, ob sie eingeschaltet ist. Der Raspberry sucht sie von selbst.",
+  "Comprueba que está encendida. La Raspberry la busca sola.",
+  "Controlla che sia accesa. Il Raspberry la cerca da solo.",
+  "Controleer of hij aan staat. De Raspberry zoekt hem vanzelf.",
+  "Verifica se está ligada. O Raspberry procura-a sozinho.",
+  "Sprawdź, czy jest włączona. Raspberry sam jej szuka."
+ ],
+ "Tension de la voie": [
+  "Track voltage",
+  "Gleisspannung",
+  "Tensión de la vía",
+  "Tensione del binario",
+  "Spoorspanning",
+  "Tensão da via",
+  "Napięcie w torze"
+ ],
+ "Alimentation": [
+  "Power supply",
+  "Netzteil",
+  "Alimentación",
+  "Alimentazione",
+  "Voeding",
+  "Alimentação",
+  "Zasilanie"
+ ],
+ "Température": [
+  "Temperature",
+  "Temperatur",
+  "Temperatura",
+  "Temperatura",
+  "Temperatuur",
+  "Temperatura",
+  "Temperatura"
+ ],
+ "Bon à savoir": [
+  "Good to know",
+  "Gut zu wissen",
+  "Conviene saber",
+  "Buono a sapersi",
+  "Goed om te weten",
+  "Bom saber",
+  "Warto wiedzieć"
+ ],
+ "Si ce téléphone se verrouille ou perd le Wi-Fi, tes trains s’arrêtent après {} s.": [
+  "If this phone locks or loses Wi-Fi, your trains stop after {} s.",
+  "Wenn dieses Handy sperrt oder das WLAN verliert, halten deine Züge nach {} s.",
+  "Si este teléfono se bloquea o pierde el Wi-Fi, tus trenes se detienen tras {} s.",
+  "Se questo telefono si blocca o perde il Wi-Fi, i tuoi treni si fermano dopo {} s.",
+  "Als deze telefoon vergrendelt of de wifi verliest, stoppen je treinen na {} s.",
+  "Se este telemóvel bloquear ou perder o Wi-Fi, os teus comboios param após {} s.",
+  "Jeśli ten telefon się zablokuje lub straci Wi-Fi, twoje pociągi zatrzymają się po {} s."
+ ],
+ "Garde le bouton Stop de la Z21 à portée de main.": [
+  "Keep the Stop button of the Z21 within reach.",
+  "Halte die Stopp-Taste der Z21 in Reichweite.",
+  "Ten a mano el botón Stop de la Z21.",
+  "Tieni a portata di mano il pulsante Stop della Z21.",
+  "Houd de stopknop van de Z21 binnen handbereik.",
+  "Mantém o botão Stop da Z21 à mão.",
+  "Trzymaj przycisk Stop na Z21 w zasięgu ręki."
+ ],
+ "L’arrêt n’est pas confirmé": [
+  "The stop is not confirmed",
+  "Der Halt ist nicht bestätigt",
+  "La parada no está confirmada",
+  "L’arresto non è confermato",
+  "De stop is niet bevestigd",
+  "A paragem não está confirmada",
+  "Zatrzymanie nie jest potwierdzone"
+ ],
+ "La coupure n’est pas confirmée.": [
+  "The power cut is not confirmed.",
+  "Die Abschaltung ist nicht bestätigt.",
+  "El corte no está confirmado.",
+  "L’interruzione non è confermata.",
+  "Het uitschakelen is niet bevestigd.",
+  "O corte não está confirmado.",
+  "Wyłączenie nie jest potwierdzone."
+ ],
+ "Appuie sur le bouton Stop de la Z21.": [
+  "Press the Stop button on the Z21.",
+  "Drücke die Stopp-Taste an der Z21.",
+  "Pulsa el botón Stop de la Z21.",
+  "Premi il pulsante Stop della Z21.",
+  "Druk op de stopknop van de Z21.",
+  "Carrega no botão Stop da Z21.",
+  "Naciśnij przycisk Stop na Z21."
+ ],
+ "Arrêt en cours…": [
+  "Stopping…",
+  "Wird angehalten…",
+  "Deteniendo…",
+  "Arresto in corso…",
+  "Bezig met stoppen…",
+  "A parar…",
+  "Zatrzymywanie…"
+ ],
+ "Réessayer": [
+  "Try again",
+  "Erneut versuchen",
+  "Reintentar",
+  "Riprova",
+  "Opnieuw proberen",
+  "Tentar de novo",
+  "Spróbuj ponownie"
+ ],
+ "La centrale a coupé la lecture.": [
+  "The command station cut the reading.",
+  "Die Zentrale hat das Auslesen abgebrochen.",
+  "La central ha cortado la lectura.",
+  "La centrale ha interrotto la lettura.",
+  "De centrale heeft het uitlezen gestopt.",
+  "A central interrompeu a leitura.",
+  "Centrala przerwała odczyt."
+ ],
+ "Enlève ce qui touche les deux rails, puis recommence.": [
+  "Remove whatever touches both rails, then try again.",
+  "Entferne, was beide Schienen berührt, und versuche es erneut.",
+  "Quita lo que toca los dos raíles y vuelve a empezar.",
+  "Togli ciò che tocca le due rotaie, poi riprova.",
+  "Haal weg wat beide rails raakt en probeer opnieuw.",
+  "Retira o que toca nos dois carris e tenta de novo.",
+  "Usuń to, co dotyka obu szyn, i spróbuj ponownie."
+ ],
+ "Relié": [
+  "Connected",
+  "Verbunden",
+  "Conectado",
+  "Collegato",
+  "Verbonden",
+  "Ligado",
+  "Połączony"
+ ],
+ "Sur la voie": [
+  "On the track",
+  "Auf dem Gleis",
+  "En la vía",
+  "Sul binario",
+  "Op het spoor",
+  "Na via",
+  "Na torze"
+ ],
+ "Ne la change que si tu as changé celle de ta centrale.": [
+  "Only change it if you changed the one of your command station.",
+  "Ändere sie nur, wenn du die deiner Zentrale geändert hast.",
+  "Cámbiala solo si has cambiado la de tu central.",
+  "Cambialo solo se hai cambiato quello della tua centrale.",
+  "Wijzig het alleen als je dat van je centrale hebt gewijzigd.",
+  "Muda-o só se mudaste o da tua central.",
+  "Zmień go tylko, jeśli zmieniono adres centrali."
+ ],
+ "Tout effacer": [
+  "Erase everything",
+  "Alles löschen",
+  "Borrar todo",
+  "Cancella tutto",
+  "Alles wissen",
+  "Apagar tudo",
+  "Usuń wszystko"
+ ],
+ "Remettre l’app à zéro": [
+  "Reset the app",
+  "App zurücksetzen",
+  "Restablecer la app",
+  "Azzera l’app",
+  "App resetten",
+  "Repor a app",
+  "Zresetuj aplikację"
+ ],
+ "Efface tes locos et tes affichages de cet appareil": [
+  "Erases your locos and layouts on this device",
+  "Löscht deine Loks und Ansichten auf diesem Gerät",
+  "Borra tus locomotoras y pantallas de este aparato",
+  "Cancella le tue loco e schermate su questo apparecchio",
+  "Wist je locs en schermen op dit apparaat",
+  "Apaga as tuas locomotivas e ecrãs deste aparelho",
+  "Usuwa twoje lokomotywy i ekrany z tego urządzenia"
+ ],
+ "N’écris pas un code que tu utilises ailleurs.": [
+  "Do not use a code you use elsewhere.",
+  "Nimm keinen Code, den du woanders benutzt.",
+  "No uses un código que uses en otro sitio.",
+  "Non usare un codice che usi altrove.",
+  "Gebruik geen code die je elders gebruikt.",
+  "Não uses um código que usas noutro sítio.",
+  "Nie używaj kodu, którego używasz gdzie indziej."
+ ],
+ "La Z21 ne répond pas": [
+  "The Z21 does not respond",
+  "Die Z21 antwortet nicht",
+  "La Z21 no responde",
+  "La Z21 non risponde",
+  "De Z21 reageert niet",
+  "A Z21 não responde",
+  "Z21 nie odpowiada"
+ ],
+ "Vérifie qu’elle est allumée, puis recommence.": [
+  "Check that it is on, then try again.",
+  "Prüfe, ob sie an ist, und versuche es erneut.",
+  "Comprueba que está encendida y vuelve a empezar.",
+  "Controlla che sia accesa, poi riprova.",
+  "Controleer of hij aan staat en probeer opnieuw.",
+  "Verifica se está ligada e tenta de novo.",
+  "Sprawdź, czy jest włączona, i spróbuj ponownie."
+ ],
+ "Des trains roulent": [
+  "Trains are running",
+  "Es fahren Züge",
+  "Hay trenes en marcha",
+  "Ci sono treni in marcia",
+  "Er rijden treinen",
+  "Há comboios a andar",
+  "Pociągi jadą"
+ ],
+ "Une loco est déjà en cours de réglage": [
+  "A loco is already being set up",
+  "Eine Lok wird gerade eingestellt",
+  "Ya se está ajustando una locomotora",
+  "Una loco è già in regolazione",
+  "Er wordt al een loc ingesteld",
+  "Já há uma locomotiva a ser ajustada",
+  "Trwa już ustawianie lokomotywy"
+ ],
+ "Une loco est en cours de réglage.": [
+  "A loco is being set up.",
+  "Eine Lok wird gerade eingestellt.",
+  "Se está ajustando una locomotora.",
+  "Una loco è in regolazione.",
+  "Er wordt een loc ingesteld.",
+  "Uma locomotiva está a ser ajustada.",
+  "Trwa ustawianie lokomotywy."
+ ],
+ "Attends la fin.": [
+  "Wait until it is done.",
+  "Warte, bis es fertig ist.",
+  "Espera a que termine.",
+  "Aspetta la fine.",
+  "Wacht tot het klaar is.",
+  "Espera que termine.",
+  "Poczekaj do końca."
+ ],
+ "Attends la fin, puis recommence.": [
+  "Wait until it is done, then try again.",
+  "Warte, bis es fertig ist, und versuche es erneut.",
+  "Espera a que termine y vuelve a empezar.",
+  "Aspetta la fine, poi riprova.",
+  "Wacht tot het klaar is en probeer opnieuw.",
+  "Espera que termine e tenta de novo.",
+  "Poczekaj do końca i spróbuj ponownie."
+ ],
+ "La voie est arrêtée": [
+  "The track is stopped",
+  "Das Gleis ist gestoppt",
+  "La vía está parada",
+  "Il binario è fermo",
+  "Het spoor is gestopt",
+  "A via está parada",
+  "Tor jest zatrzymany"
+ ],
+ "Remets le courant, puis recommence.": [
+  "Switch the power back on, then try again.",
+  "Schalte den Strom wieder ein und versuche es erneut.",
+  "Vuelve a dar corriente y empieza de nuevo.",
+  "Ridai corrente, poi riprova.",
+  "Zet de stroom weer aan en probeer opnieuw.",
+  "Volta a ligar a corrente e tenta de novo.",
+  "Włącz prąd i spróbuj ponownie."
+ ],
+ "La loco n’a pas gardé la valeur": [
+  "The loco did not keep the value",
+  "Die Lok hat den Wert nicht behalten",
+  "La locomotora no ha guardado el valor",
+  "La loco non ha conservato il valore",
+  "De loc heeft de waarde niet bewaard",
+  "A locomotiva não guardou o valor",
+  "Lokomotywa nie zapisała wartości"
+ ],
+ "Nettoie les rails et les roues, puis recommence.": [
+  "Clean the rails and the wheels, then try again.",
+  "Reinige Schienen und Räder und versuche es erneut.",
+  "Limpia los raíles y las ruedas y vuelve a empezar.",
+  "Pulisci le rotaie e le ruote, poi riprova.",
+  "Maak de rails en wielen schoon en probeer opnieuw.",
+  "Limpa os carris e as rodas e tenta de novo.",
+  "Wyczyść szyny i koła i spróbuj ponownie."
+ ],
+ "Ne touche pas à la loco et ne coupe pas le courant.": [
+  "Do not touch the loco and do not cut the power.",
+  "Berühre die Lok nicht und schalte den Strom nicht ab.",
+  "No toques la locomotora ni cortes la corriente.",
+  "Non toccare la loco e non togliere la corrente.",
+  "Raak de loc niet aan en schakel de stroom niet uit.",
+  "Não toques na locomotiva nem cortes a corrente.",
+  "Nie dotykaj lokomotywy i nie wyłączaj prądu."
+ ],
+ "L’adresse n’est peut-être pas complète.": [
+  "The address may be incomplete.",
+  "Die Adresse ist vielleicht unvollständig.",
+  "Puede que la dirección no esté completa.",
+  "L’indirizzo potrebbe essere incompleto.",
+  "Het adres is misschien niet volledig.",
+  "O endereço pode estar incompleto.",
+  "Adres może być niepełny."
+ ],
+ "Relis la loco avant de la conduire.": [
+  "Read the loco again before driving it.",
+  "Lies die Lok neu aus, bevor du sie fährst.",
+  "Vuelve a leer la locomotora antes de conducirla.",
+  "Rileggi la loco prima di guidarla.",
+  "Lees de loc opnieuw uit voordat je ermee rijdt.",
+  "Volta a ler a locomotiva antes de a conduzir.",
+  "Odczytaj lokomotywę ponownie przed jazdą."
+ ],
+ "Une adresse ressemble à 192.168.0.111.": [
+  "An address looks like 192.168.0.111.",
+  "Eine Adresse sieht aus wie 192.168.0.111.",
+  "Una dirección es como 192.168.0.111.",
+  "Un indirizzo è come 192.168.0.111.",
+  "Een adres ziet eruit als 192.168.0.111.",
+  "Um endereço é como 192.168.0.111.",
+  "Adres wygląda jak 192.168.0.111."
+ ],
+ "Cette adresse n’est pas sur ton réseau.": [
+  "This address is not on your network.",
+  "Diese Adresse ist nicht in deinem Netz.",
+  "Esta dirección no está en tu red.",
+  "Questo indirizzo non è nella tua rete.",
+  "Dit adres zit niet in je netwerk.",
+  "Este endereço não está na tua rede.",
+  "Tego adresu nie ma w twojej sieci."
+ ],
+ "Le Raspberry n’a pas répondu.": [
+  "The Raspberry did not respond.",
+  "Der Raspberry hat nicht geantwortet.",
+  "La Raspberry no ha respondido.",
+  "Il Raspberry non ha risposto.",
+  "De Raspberry heeft niet gereageerd.",
+  "O Raspberry não respondeu.",
+  "Raspberry nie odpowiedział."
+ ],
+ "Le Raspberry appelle la centrale…": [
+  "The Raspberry is calling the command station…",
+  "Der Raspberry ruft die Zentrale…",
+  "La Raspberry llama a la central…",
+  "Il Raspberry chiama la centrale…",
+  "De Raspberry roept de centrale op…",
+  "O Raspberry está a chamar a central…",
+  "Raspberry wywołuje centralę…"
+ ],
+ "Pas de réponse à cette adresse.": [
+  "No response at this address.",
+  "Keine Antwort unter dieser Adresse.",
+  "No hay respuesta en esta dirección.",
+  "Nessuna risposta a questo indirizzo.",
+  "Geen antwoord op dit adres.",
+  "Sem resposta neste endereço.",
+  "Brak odpowiedzi pod tym adresem."
+ ],
+ "L’adresse habituelle d’une Z21 est 192.168.0.111.": [
+  "The usual address of a Z21 is 192.168.0.111.",
+  "Die übliche Adresse einer Z21 ist 192.168.0.111.",
+  "La dirección habitual de una Z21 es 192.168.0.111.",
+  "L’indirizzo abituale di una Z21 è 192.168.0.111.",
+  "Het gebruikelijke adres van een Z21 is 192.168.0.111.",
+  "O endereço habitual de uma Z21 é 192.168.0.111.",
+  "Typowy adres Z21 to 192.168.0.111."
+ ],
+ "Relire la loco": [
+  "Read the loco again",
+  "Lok neu auslesen",
+  "Volver a leer la locomotora",
+  "Rileggi la loco",
+  "Loc opnieuw uitlezen",
+  "Ler de novo a locomotiva",
+  "Odczytaj ponownie"
+ ],
+ "Lire la loco": [
+  "Read the loco",
+  "Lok auslesen",
+  "Leer la locomotora",
+  "Leggi la loco",
+  "Loc uitlezen",
+  "Ler a locomotiva",
+  "Odczytaj lokomotywę"
+ ],
+ "Loco à l’adresse {}": [
+  "Loco at address {}",
+  "Lok mit Adresse {}",
+  "Locomotora con dirección {}",
+  "Loco all’indirizzo {}",
+  "Loc op adres {}",
+  "Locomotiva no endereço {}",
+  "Lokomotywa o adresie {}"
+ ],
+ "Dans ton parc : {}": [
+  "In your roster: {}",
+  "In deinem Bestand: {}",
+  "En tu parque: {}",
+  "Nel tuo parco: {}",
+  "In je park: {}",
+  "No teu parque: {}",
+  "W twoim taborze: {}"
+ ],
+ "Pas dans ton parc": [
+  "Not in your roster",
+  "Nicht in deinem Bestand",
+  "No está en tu parque",
+  "Non è nel tuo parco",
+  "Niet in je park",
+  "Não está no teu parque",
+  "Nie ma jej w taborze"
+ ],
+ "Pas dans ce décodeur (CV{})": [
+  "Not in this decoder (CV{})",
+  "Nicht in diesem Decoder (CV{})",
+  "No está en este decodificador (CV{})",
+  "Non in questo decoder (CV{})",
+  "Niet in deze decoder (CV{})",
+  "Não existe neste descodificador (CV{})",
+  "Brak w tym dekoderze (CV{})"
+ ],
+ "Lire, modifier, enregistrer": [
+  "Read, change, save",
+  "Auslesen, ändern, speichern",
+  "Leer, cambiar, guardar",
+  "Leggi, modifica, salva",
+  "Uitlezen, wijzigen, opslaan",
+  "Ler, alterar, guardar",
+  "Odczytaj, zmień, zapisz"
+ ],
+ "Pose une seule loco sur la voie.": [
+  "Put a single loco on the track.",
+  "Stelle nur eine Lok aufs Gleis.",
+  "Pon una sola locomotora en la vía.",
+  "Metti una sola loco sul binario.",
+  "Zet één loc op het spoor.",
+  "Põe uma só locomotiva na via.",
+  "Postaw na torze jedną lokomotywę."
+ ],
+ "Touche « Lire la loco ».": [
+  "Tap “Read the loco”.",
+  "Tippe auf „Lok auslesen“.",
+  "Toca «Leer la locomotora».",
+  "Tocca «Leggi la loco».",
+  "Tik op ‘Loc uitlezen’.",
+  "Toca em «Ler a locomotiva».",
+  "Dotknij „Odczytaj lokomotywę”."
+ ],
+ "Ses réglages s’affichent ici.": [
+  "Its settings appear here.",
+  "Ihre Werte erscheinen hier.",
+  "Sus ajustes aparecen aquí.",
+  "Le sue impostazioni compaiono qui.",
+  "De instellingen verschijnen hier.",
+  "Os seus ajustes aparecem aqui.",
+  "Jej ustawienia pojawią się tutaj."
+ ],
+ "Change ce que tu veux, puis enregistre.": [
+  "Change what you want, then save.",
+  "Ändere, was du willst, und speichere.",
+  "Cambia lo que quieras y guarda.",
+  "Cambia ciò che vuoi, poi salva.",
+  "Wijzig wat je wilt en sla op.",
+  "Altera o que quiseres e guarda.",
+  "Zmień, co chcesz, i zapisz."
+ ],
+ "À enregistrer": [
+  "To save",
+  "Zu speichern",
+  "Por guardar",
+  "Da salvare",
+  "Op te slaan",
+  "Por guardar",
+  "Do zapisania"
+ ],
+ "Enregistrer dans la loco": [
+  "Save to the loco",
+  "In die Lok speichern",
+  "Guardar en la locomotora",
+  "Salva nella loco",
+  "In de loc opslaan",
+  "Guardar na locomotiva",
+  "Zapisz w lokomotywie"
+ ],
+ "Une CV précise": [
+  "A specific CV",
+  "Eine bestimmte CV",
+  "Una CV concreta",
+  "Una CV precisa",
+  "Een bepaalde CV",
+  "Uma CV específica",
+  "Wybrana CV"
+ ],
+ "Numéro de la CV": [
+  "CV number",
+  "CV-Nummer",
+  "Número de la CV",
+  "Numero della CV",
+  "CV-nummer",
+  "Número da CV",
+  "Numer CV"
+ ],
+ "Valeur": [
+  "Value",
+  "Wert",
+  "Valor",
+  "Valore",
+  "Waarde",
+  "Valor",
+  "Wartość"
+ ],
+ "Tape un numéro, puis touche Lire.": [
+  "Type a number, then tap Read.",
+  "Gib eine Nummer ein und tippe auf Auslesen.",
+  "Escribe un número y toca Leer.",
+  "Scrivi un numero, poi tocca Leggi.",
+  "Typ een nummer en tik op Uitlezen.",
+  "Escreve um número e toca em Ler.",
+  "Wpisz numer i dotknij Odczytaj."
+ ],
+ "Déjà enregistré": [
+  "Already saved",
+  "Bereits gespeichert",
+  "Ya guardado",
+  "Già salvato",
+  "Al opgeslagen",
+  "Já guardado",
+  "Już zapisane"
+ ],
+ "Rien n’a encore été enregistré.": [
+  "Nothing saved yet.",
+  "Noch nichts gespeichert.",
+  "Aún no se ha guardado nada.",
+  "Ancora nulla di salvato.",
+  "Nog niets opgeslagen.",
+  "Ainda nada foi guardado.",
+  "Nic jeszcze nie zapisano."
+ ],
+ "Dans ton parc, {} a déjà cette adresse": [
+  "In your roster, {} already has this address",
+  "In deinem Bestand hat {} schon diese Adresse",
+  "En tu parque, {} ya tiene esta dirección",
+  "Nel tuo parco, {} ha già questo indirizzo",
+  "In je park heeft {} dit adres al",
+  "No teu parque, {} já tem este endereço",
+  "W twoim taborze {} ma już ten adres"
+ ],
+ "Loco lue, adresse {}": [
+  "Loco read, address {}",
+  "Lok ausgelesen, Adresse {}",
+  "Locomotora leída, dirección {}",
+  "Loco letta, indirizzo {}",
+  "Loc uitgelezen, adres {}",
+  "Locomotiva lida, endereço {}",
+  "Odczytano lokomotywę, adres {}"
+ ],
+ "Enregistrement en cours": [
+  "Saving",
+  "Wird gespeichert",
+  "Guardando",
+  "Salvataggio in corso",
+  "Bezig met opslaan",
+  "A guardar",
+  "Zapisywanie"
+ ],
+ "Je vérifie que c’est la même loco": [
+  "Checking that it is the same loco",
+  "Ich prüfe, ob es dieselbe Lok ist",
+  "Compruebo que es la misma locomotora",
+  "Controllo che sia la stessa loco",
+  "Ik controleer of het dezelfde loc is",
+  "A verificar se é a mesma locomotiva",
+  "Sprawdzam, czy to ta sama lokomotywa"
+ ],
+ "Les autres réglages sont bien enregistrés.": [
+  "The other settings were saved.",
+  "Die anderen Werte wurden gespeichert.",
+  "Los otros ajustes sí se han guardado.",
+  "Le altre impostazioni sono state salvate.",
+  "De andere instellingen zijn wel opgeslagen.",
+  "Os outros ajustes foram guardados.",
+  "Pozostałe ustawienia zostały zapisane."
+ ],
+ "Rien n’a été enregistré.": [
+  "Nothing was saved.",
+  "Es wurde nichts gespeichert.",
+  "No se ha guardado nada.",
+  "Non è stato salvato nulla.",
+  "Er is niets opgeslagen.",
+  "Nada foi guardado.",
+  "Nic nie zapisano."
+ ],
+ "{} réglages enregistrés et vérifiés": [
+  "{} settings saved and checked",
+  "{} Werte gespeichert und geprüft",
+  "{} ajustes guardados y comprobados",
+  "{} impostazioni salvate e verificate",
+  "{} instellingen opgeslagen en gecontroleerd",
+  "{} ajustes guardados e verificados",
+  "Zapisano i sprawdzono ustawienia: {}"
+ ],
+ "Réglage enregistré et vérifié": [
+  "Setting saved and checked",
+  "Wert gespeichert und geprüft",
+  "Ajuste guardado y comprobado",
+  "Impostazione salvata e verificata",
+  "Instelling opgeslagen en gecontroleerd",
+  "Ajuste guardado e verificado",
+  "Ustawienie zapisane i sprawdzone"
+ ],
+ "Ce n’est plus la même loco": [
+  "This is no longer the same loco",
+  "Das ist nicht mehr dieselbe Lok",
+  "Ya no es la misma locomotora",
+  "Non è più la stessa loco",
+  "Dit is niet meer dezelfde loc",
+  "Já não é a mesma locomotiva",
+  "To już nie ta sama lokomotywa"
+ ],
+ "Relis la loco posée sur la voie, puis recommence.": [
+  "Read the loco on the track again, then retry.",
+  "Lies die Lok auf dem Gleis neu aus und versuche es erneut.",
+  "Vuelve a leer la locomotora de la vía y repite.",
+  "Rileggi la loco sul binario, poi riprova.",
+  "Lees de loc op het spoor opnieuw uit en probeer opnieuw.",
+  "Volta a ler a locomotiva na via e tenta de novo.",
+  "Odczytaj ponownie lokomotywę na torze i spróbuj jeszcze raz."
+ ],
+ "Pas de réponse : cette CV n’existe pas dans ce décodeur, ou la loco fait mal contact.": [
+  "No response: this CV does not exist in this decoder, or the loco has poor contact.",
+  "Keine Antwort: Diese CV gibt es in diesem Decoder nicht, oder die Lok hat schlechten Kontakt.",
+  "Sin respuesta: esta CV no existe en este decodificador o la locomotora hace mal contacto.",
+  "Nessuna risposta: questa CV non esiste in questo decoder, o la loco fa cattivo contatto.",
+  "Geen antwoord: deze CV bestaat niet in deze decoder, of de loc maakt slecht contact.",
+  "Sem resposta: esta CV não existe neste descodificador, ou a locomotiva faz mau contacto.",
+  "Brak odpowiedzi: tej CV nie ma w dekoderze albo lokomotywa słabo styka."
+ ],
+ "Lecture…": [
+  "Reading…",
+  "Wird ausgelesen…",
+  "Leyendo…",
+  "Lettura…",
+  "Uitlezen…",
+  "A ler…",
+  "Odczyt…"
+ ],
+ "Enregistrement…": [
+  "Saving…",
+  "Wird gespeichert…",
+  "Guardando…",
+  "Salvataggio…",
+  "Opslaan…",
+  "A guardar…",
+  "Zapisywanie…"
+ ],
+ "CV{} vaut {}.": [
+  "CV{} is {}.",
+  "CV{} ist {}.",
+  "La CV{} vale {}.",
+  "La CV{} vale {}.",
+  "CV{} is {}.",
+  "A CV{} vale {}.",
+  "CV{} ma wartość {}."
+ ],
+ "CV{} vaut maintenant {}.": [
+  "CV{} is now {}.",
+  "CV{} ist jetzt {}.",
+  "La CV{} vale ahora {}.",
+  "La CV{} ora vale {}.",
+  "CV{} is nu {}.",
+  "A CV{} vale agora {}.",
+  "CV{} ma teraz wartość {}."
+ ],
+ "C’est vérifié.": [
+  "Checked.",
+  "Geprüft.",
+  "Comprobado.",
+  "Verificato.",
+  "Gecontroleerd.",
+  "Verificado.",
+  "Sprawdzono."
+ ],
+ "Elle ne se modifie pas.": [
+  "It cannot be changed.",
+  "Sie lässt sich nicht ändern.",
+  "No se puede cambiar.",
+  "Non si può modificare.",
+  "Deze kan niet worden gewijzigd.",
+  "Não se pode alterar.",
+  "Nie można jej zmienić."
+ ],
+ "Cette CV ne se modifie pas.": [
+  "This CV cannot be changed.",
+  "Diese CV lässt sich nicht ändern.",
+  "Esta CV no se puede cambiar.",
+  "Questa CV non si può modificare.",
+  "Deze CV kan niet worden gewijzigd.",
+  "Esta CV não se pode alterar.",
+  "Tej CV nie można zmienić."
+ ],
+ "Relis la loco pour voir son adresse.": [
+  "Read the loco again to see its address.",
+  "Lies die Lok neu aus, um ihre Adresse zu sehen.",
+  "Vuelve a leer la locomotora para ver su dirección.",
+  "Rileggi la loco per vedere il suo indirizzo.",
+  "Lees de loc opnieuw uit om het adres te zien.",
+  "Volta a ler a locomotiva para ver o endereço.",
+  "Odczytaj ponownie, aby zobaczyć adres."
+ ],
+ "Touche Enregistrer pour remettre {}.": [
+  "Tap Save to set {} back.",
+  "Tippe auf Speichern, um {} zurückzusetzen.",
+  "Toca Guardar para volver a {}.",
+  "Tocca Salva per rimettere {}.",
+  "Tik op Opslaan om {} terug te zetten.",
+  "Toca em Guardar para repor {}.",
+  "Dotknij Zapisz, aby przywrócić {}."
+ ],
+ "Les CV reçues seront proposées quand tu liras la loco dans Réglages CV.": [
+  "The received CVs will be suggested when you read the loco in CV settings.",
+  "Die erhaltenen CVs werden vorgeschlagen, wenn du die Lok in den CV-Einstellungen ausliest.",
+  "Las CV recibidas se propondrán cuando leas la locomotora en los ajustes de CV.",
+  "Le CV ricevute saranno proposte quando leggerai la loco nelle impostazioni CV.",
+  "De ontvangen CV’s worden voorgesteld als je de loc uitleest bij de CV-instellingen.",
+  "As CV recebidas serão propostas quando leres a locomotiva nos ajustes de CV.",
+  "Otrzymane CV zostaną zaproponowane przy odczycie lokomotywy w ustawieniach CV."
+ ],
+ "Rien n’est écrit dans tes locos.": [
+  "Nothing is written to your locos.",
+  "In deine Loks wird nichts geschrieben.",
+  "No se escribe nada en tus locomotoras.",
+  "Nulla viene scritto nelle tue loco.",
+  "Er wordt niets in je locs geschreven.",
+  "Nada é escrito nas tuas locomotivas.",
+  "Nic nie jest zapisywane w lokomotywach."
+ ],
+ "Tes affichages et tes réglages de cet appareil sont effacés.": [
+  "The layouts and settings on this device are erased.",
+  "Die Ansichten und Einstellungen dieses Geräts werden gelöscht.",
+  "Se borran las vistas y los ajustes de este dispositivo.",
+  "Le viste e le impostazioni di questo dispositivo vengono cancellate.",
+  "De weergaven en instellingen op dit apparaat worden gewist.",
+  "As vistas e os ajustes deste dispositivo são apagados.",
+  "Widoki i ustawienia na tym urządzeniu zostaną usunięte."
+ ],
+ "Les locos, leurs photos et les comptes restent sur le Raspberry.": [
+  "The locos, their photos and the accounts stay on the Raspberry.",
+  "Die Loks, ihre Fotos und die Konten bleiben auf dem Raspberry.",
+  "Las locomotoras, sus fotos y las cuentas se quedan en la Raspberry.",
+  "Le loco, le loro foto e gli account restano sul Raspberry.",
+  "De locs, hun foto’s en de accounts blijven op de Raspberry.",
+  "As locomotivas, as suas fotos e as contas ficam no Raspberry.",
+  "Lokomotywy, ich zdjęcia i konta pozostają na Raspberry."
+ ],
+ "Le parc est commun : chaque appareil voit les mêmes locos.": [
+  "The roster is shared: every device sees the same locos.",
+  "Der Bestand ist gemeinsam: Jedes Gerät sieht dieselben Loks.",
+  "El parque es común: cada dispositivo ve las mismas locomotoras.",
+  "Il parco è comune: ogni dispositivo vede le stesse loco.",
+  "Het park is gedeeld: elk apparaat ziet dezelfde locs.",
+  "O parque é comum: cada dispositivo vê as mesmas locomotivas.",
+  "Tabor jest wspólny: każde urządzenie widzi te same lokomotywy."
+ ],
+ "Le Raspberry ne répond pas. Réessaie.": [
+  "The Raspberry is not responding. Try again.",
+  "Der Raspberry antwortet nicht. Versuche es noch einmal.",
+  "La Raspberry no responde. Inténtalo de nuevo.",
+  "Il Raspberry non risponde. Riprova.",
+  "De Raspberry reageert niet. Probeer het opnieuw.",
+  "O Raspberry não responde. Tenta de novo.",
+  "Raspberry nie odpowiada. Spróbuj ponownie."
+ ],
+ "Trop d’essais. Attends {} secondes.": [
+  "Too many attempts. Wait {} seconds.",
+  "Zu viele Versuche. Warte {} Sekunden.",
+  "Demasiados intentos. Espera {} segundos.",
+  "Troppi tentativi. Aspetta {} secondi.",
+  "Te veel pogingen. Wacht {} seconden.",
+  "Demasiadas tentativas. Espera {} segundos.",
+  "Za dużo prób. Poczekaj {} s."
+ ],
+ "Aucun. Mets-en un pour avoir tes droits d’admin.": [
+  "None. Set one to get your admin rights.",
+  "Keiner. Lege einen fest, um deine Admin-Rechte zu bekommen.",
+  "Ninguno. Pon uno para tener tus derechos de administrador.",
+  "Nessuno. Impostane uno per avere i diritti di admin.",
+  "Geen. Stel er een in om je adminrechten te krijgen.",
+  "Nenhum. Define um para teres os teus direitos de admin.",
+  "Brak. Ustaw kod, aby mieć uprawnienia administratora."
+ ],
+ "Un admin a toujours un code.": [
+  "An admin always has a code.",
+  "Ein Admin hat immer einen Code.",
+  "Un administrador siempre tiene un código.",
+  "Un admin ha sempre un codice.",
+  "Een admin heeft altijd een code.",
+  "Um admin tem sempre um código.",
+  "Administrator zawsze ma kod."
+ ],
+ "Code admin oublié ?": [
+  "Forgot the admin code?",
+  "Admin-Code vergessen?",
+  "¿Olvidaste el código de administrador?",
+  "Codice admin dimenticato?",
+  "Admincode vergeten?",
+  "Esqueceste o código de admin?",
+  "Nie pamiętasz kodu administratora?"
+ ],
+ "Un autre admin peut l’enlever.": [
+  "Another admin can remove it.",
+  "Ein anderer Admin kann ihn entfernen.",
+  "Otro administrador puede quitarlo.",
+  "Un altro admin può toglierlo.",
+  "Een andere admin kan hem verwijderen.",
+  "Outro admin pode removê-lo.",
+  "Inny administrator może go usunąć."
+ ],
+ "Sinon, mets sur la carte SD du Raspberry un fichier lokab-oubli.txt avec ton nom dedans, puis rallume-le.": [
+  "Otherwise, put a file named lokab-oubli.txt containing your name on the Raspberry’s SD card, then switch it back on.",
+  "Sonst lege auf die SD-Karte des Raspberry eine Datei lokab-oubli.txt mit deinem Namen darin und schalte ihn wieder ein.",
+  "Si no, pon en la tarjeta SD de la Raspberry un archivo lokab-oubli.txt con tu nombre dentro y vuelve a encenderla.",
+  "Altrimenti metti sulla scheda SD del Raspberry un file lokab-oubli.txt con il tuo nome, poi riaccendilo.",
+  "Zet anders op de SD-kaart van de Raspberry een bestand lokab-oubli.txt met je naam erin en zet hem weer aan.",
+  "Senão, põe no cartão SD do Raspberry um ficheiro lokab-oubli.txt com o teu nome e volta a ligá-lo.",
+  "W przeciwnym razie umieść na karcie SD Raspberry plik lokab-oubli.txt ze swoim imieniem i włącz go ponownie."
+ ],
+ "Un code de 4 à 8 chiffres": [
+  "A code of 4 to 8 digits",
+  "Ein Code mit 4 bis 8 Ziffern",
+  "Un código de 4 a 8 cifras",
+  "Un codice da 4 a 8 cifre",
+  "Een code van 4 tot 8 cijfers",
+  "Um código de 4 a 8 algarismos",
+  "Kod od 4 do 8 cyfr"
+ ],
+ "L’admin doit avoir un code.": [
+  "The admin must have a code.",
+  "Der Admin muss einen Code haben.",
+  "El administrador debe tener un código.",
+  "L’admin deve avere un codice.",
+  "De admin moet een code hebben.",
+  "O admin tem de ter um código.",
+  "Administrator musi mieć kod."
+ ],
+ "Il y a déjà trop de comptes.": [
+  "There are already too many accounts.",
+  "Es gibt schon zu viele Konten.",
+  "Ya hay demasiadas cuentas.",
+  "Ci sono già troppi account.",
+  "Er zijn al te veel accounts.",
+  "Já há demasiadas contas.",
+  "Jest już za dużo kont."
+ ],
+ "Code enregistré.": [
+  "Code saved.",
+  "Code gespeichert.",
+  "Código guardado.",
+  "Codice salvato.",
+  "Code opgeslagen.",
+  "Código guardado.",
+  "Kod zapisany."
+ ],
+ "Tes autres appareils le demanderont.": [
+  "Your other devices will ask for it.",
+  "Deine anderen Geräte fragen danach.",
+  "Tus otros dispositivos lo pedirán.",
+  "Gli altri tuoi dispositivi lo chiederanno.",
+  "Je andere apparaten vragen erom.",
+  "Os teus outros dispositivos vão pedi-lo.",
+  "Twoje inne urządzenia o niego poproszą."
+ ],
+ "Ton code actuel": [
+  "Your current code",
+  "Dein aktueller Code",
+  "Tu código actual",
+  "Il tuo codice attuale",
+  "Je huidige code",
+  "O teu código atual",
+  "Twój obecny kod"
+ ],
+ "Le nouveau, de 4 à 8 chiffres": [
+  "The new one, 4 to 8 digits",
+  "Der neue, 4 bis 8 Ziffern",
+  "El nuevo, de 4 a 8 cifras",
+  "Il nuovo, da 4 a 8 cifre",
+  "De nieuwe, 4 tot 8 cijfers",
+  "O novo, de 4 a 8 algarismos",
+  "Nowy, od 4 do 8 cyfr"
+ ],
+ "Enlever ton code": [
+  "Remove your code",
+  "Deinen Code entfernen",
+  "Quitar tu código",
+  "Togli il tuo codice",
+  "Je code verwijderen",
+  "Remover o teu código",
+  "Usuń swój kod"
+ ],
+ "Sans code, tout le monde peut entrer dans ton compte.": [
+  "Without a code, anyone can enter your account.",
+  "Ohne Code kann jeder in dein Konto.",
+  "Sin código, cualquiera puede entrar en tu cuenta.",
+  "Senza codice, chiunque può entrare nel tuo account.",
+  "Zonder code kan iedereen in je account.",
+  "Sem código, qualquer pessoa pode entrar na tua conta.",
+  "Bez kodu każdy może wejść na twoje konto."
+ ],
+ "{} peut entrer sans code. Il est invité jusqu’à ce que tu le repasses admin.": [
+  "{} can enter without a code, as a guest until you make them admin again.",
+  "{} kann ohne Code rein, als Gast, bis du den Admin-Status zurückgibst.",
+  "{} puede entrar sin código, como invitado hasta que le devuelvas los derechos.",
+  "{} può entrare senza codice, come ospite finché non ridai i diritti admin.",
+  "{} kan zonder code naar binnen, als gast tot je de adminrechten teruggeeft.",
+  "{} pode entrar sem código, como convidado até voltares a dar direitos de admin.",
+  "{} może wejść bez kodu, jako gość, dopóki nie przywrócisz uprawnień."
+ ],
+ "{} doit d’abord mettre un code.": [
+  "{} must set a code first.",
+  "{} muss zuerst einen Code festlegen.",
+  "{} debe poner primero un código.",
+  "{} deve prima impostare un codice.",
+  "{} moet eerst een code instellen.",
+  "{} tem de definir primeiro um código.",
+  "{} musi najpierw ustawić kod."
+ ],
+ "Garde au moins un admin avec un code.": [
+  "Keep at least one admin with a code.",
+  "Behalte mindestens einen Admin mit Code.",
+  "Deja al menos un administrador con código.",
+  "Tieni almeno un admin con un codice.",
+  "Houd minstens één admin met een code.",
+  "Mantém pelo menos um admin com código.",
+  "Zostaw co najmniej jednego administratora z kodem."
+ ],
+ "Supprimer {}": [
+  "Delete {}",
+  "{} löschen",
+  "Eliminar {}",
+  "Elimina {}",
+  "{} verwijderen",
+  "Eliminar {}",
+  "Usuń {}"
+ ],
+ "Ses affichages et ses réglages sont effacés, et ses appareils sont déconnectés.": [
+  "Their layouts and settings are erased, and their devices are signed out.",
+  "Ansichten und Einstellungen werden gelöscht, die Geräte abgemeldet.",
+  "Se borran sus vistas y ajustes, y sus dispositivos se desconectan.",
+  "Le sue viste e impostazioni vengono cancellate e i suoi dispositivi scollegati.",
+  "De weergaven en instellingen worden gewist en de apparaten afgemeld.",
+  "As suas vistas e ajustes são apagados e os seus dispositivos desligados.",
+  "Widoki i ustawienia zostaną usunięte, a urządzenia wylogowane."
+ ],
+ "Les locos restent dans le parc.": [
+  "The locos stay in the roster.",
+  "Die Loks bleiben im Bestand.",
+  "Las locomotoras se quedan en el parque.",
+  "Le loco restano nel parco.",
+  "De locs blijven in het park.",
+  "As locomotivas ficam no parque.",
+  "Lokomotywy zostają w taborze."
+ ],
+ "Redonne ton code pour continuer.": [
+  "Enter your code again to continue.",
+  "Gib deinen Code noch einmal ein.",
+  "Vuelve a poner tu código para continuar.",
+  "Reinserisci il codice per continuare.",
+  "Voer je code opnieuw in om door te gaan.",
+  "Volta a pôr o teu código para continuar.",
+  "Podaj ponownie kod, aby kontynuować."
+ ],
+ "Touche ton nom pour continuer.": [
+  "Tap your name to continue.",
+  "Tippe auf deinen Namen, um fortzufahren.",
+  "Toca tu nombre para continuar.",
+  "Tocca il tuo nome per continuare.",
+  "Tik op je naam om door te gaan.",
+  "Toca no teu nome para continuar.",
+  "Dotknij swojego imienia, aby kontynuować."
+ ],
+ "Tout le monde conduit, arrête les trains, crée ses pupitres et voit les réglages des locos.": [
+  "Everyone drives, stops trains, creates their own panels and sees the loco settings.",
+  "Alle fahren, halten Züge an, bauen eigene Pulte und sehen die Einstellungen der Loks.",
+  "Todos conducen, paran los trenes, crean sus pupitres y ven los ajustes de las locos.",
+  "Tutti guidano, fermano i treni, creano i propri banchi e vedono le impostazioni delle loco.",
+  "Iedereen rijdt, stopt treinen, maakt eigen panelen en ziet de instellingen van de locs.",
+  "Todos conduzem, param os comboios, criam os seus painéis e veem os ajustes das locos.",
+  "Każdy prowadzi, zatrzymuje pociągi, tworzy własne pulpity i widzi ustawienia lokomotyw."
+ ],
+ "Seul un admin écrit les CV, modifie ou supprime une loco, change les photos, change la connexion et gère les comptes.": [
+  "Only an admin writes CVs, edits or deletes a loco, changes photos, changes the connection and manages accounts.",
+  "Nur ein Admin schreibt CV, ändert oder löscht Loks, ändert Fotos, wechselt die Verbindung und verwaltet Konten.",
+  "Solo un admin escribe las CV, edita o elimina una loco, cambia las fotos, cambia la conexión y gestiona las cuentas.",
+  "Solo un admin scrive i CV, modifica o elimina una loco, cambia le foto, cambia la connessione e gestisce gli account.",
+  "Alleen een beheerder schrijft CV, wijzigt of wist een loc, wijzigt foto’s, wijzigt de verbinding en beheert accounts.",
+  "Só um admin escreve os CV, edita ou elimina uma loco, muda as fotos, muda a ligação e gere as contas.",
+  "Tylko admin zapisuje CV, zmienia lub usuwa loko, zmienia zdjęcia, zmienia połączenie i zarządza kontami."
+ ],
+ "Valeurs de la dernière lecture faite par un admin.": [
+  "Values from the last reading made by an admin.",
+  "Werte der letzten Auslesung durch einen Admin.",
+  "Valores de la última lectura hecha por un admin.",
+  "Valori dell’ultima lettura fatta da un admin.",
+  "Waarden van de laatste uitlezing door een beheerder.",
+  "Valores da última leitura feita por um admin.",
+  "Wartości z ostatniego odczytu wykonanego przez admina."
+ ],
+ "Pas encore lus.": [
+  "Not read yet.",
+  "Noch nicht ausgelesen.",
+  "Aún no leídos.",
+  "Non ancora letti.",
+  "Nog niet uitgelezen.",
+  "Ainda não lidos.",
+  "Jeszcze nie odczytano."
+ ],
+ "Un admin doit lire cette loco dans Réglages CV.": [
+  "An admin must read this loco in CV settings.",
+  "Ein Admin muss diese Lok in den CV-Einstellungen auslesen.",
+  "Un admin debe leer esta loco en Ajustes CV.",
+  "Un admin deve leggere questa loco nelle Impostazioni CV.",
+  "Een beheerder moet deze loc uitlezen in CV-instellingen.",
+  "Um admin tem de ler esta loco nos Ajustes CV.",
+  "Admin musi odczytać tę lokomotywę w ustawieniach CV."
+ ],
+ "Seul un admin peut modifier cette loco.": [
+  "Only an admin can edit this loco.",
+  "Nur ein Admin kann diese Lok ändern.",
+  "Solo un admin puede modificar esta loco.",
+  "Solo un admin può modificare questa loco.",
+  "Alleen een beheerder kan deze loc wijzigen.",
+  "Só um admin pode modificar esta loco.",
+  "Tylko admin może zmienić tę lokomotywę."
+ ],
+ "Fret diesel": [
+  "Diesel freight",
+  "Diesel-Güterzug",
+  "Mercancías diésel",
+  "Merci diesel",
+  "Diesel goederen",
+  "Mercadorias diesel",
+  "Towarowy spalinowy"
+ ],
+ "Fret électrique": [
+  "Electric freight",
+  "Elektro-Güterzug",
+  "Mercancías eléctrico",
+  "Merci elettrico",
+  "Elektrisch goederen",
+  "Mercadorias elétrico",
+  "Towarowy elektryczny"
+ ],
+ "Commandes de locomotive": [
+  "Locomotive controls",
+  "Lok-Bedienelemente",
+  "Mandos de locomotora",
+  "Comandi della locomotiva",
+  "Locomotiefbediening",
+  "Comandos da locomotiva",
+  "Sterowanie lokomotywą"
+ ],
+ "Cadrans de locomotive": [
+  "Locomotive dials",
+  "Lok-Anzeigen",
+  "Relojes de locomotora",
+  "Quadranti della locomotiva",
+  "Locomotiefmeters",
+  "Mostradores da locomotiva",
+  "Zegary lokomotywy"
+ ],
+ "Pantographe": [
+  "Pantograph",
+  "Stromabnehmer",
+  "Pantógrafo",
+  "Pantografo",
+  "Pantograaf",
+  "Pantógrafo",
+  "Pantograf"
+ ],
+ "Veille": [
+  "Vigilance",
+  "Sifa",
+  "Vigilancia",
+  "Vigilante",
+  "Dodeman",
+  "Vigilância",
+  "Czuwak"
+ ],
+ "Voie": [
+  "Track",
+  "Gleis",
+  "Vía",
+  "Binario",
+  "Spoor",
+  "Via",
+  "Tor"
+ ],
+ "Lève d’abord le pantographe.": [
+  "Raise the pantograph first.",
+  "Hebe zuerst den Stromabnehmer.",
+  "Sube primero el pantógrafo.",
+  "Alza prima il pantografo.",
+  "Zet eerst de pantograaf omhoog.",
+  "Sobe primeiro o pantógrafo.",
+  "Najpierw podnieś pantograf."
+ ],
+ "Démarre d’abord le moteur.": [
+  "Start the engine first.",
+  "Starte zuerst den Motor.",
+  "Arranca primero el motor.",
+  "Avvia prima il motore.",
+  "Start eerst de motor.",
+  "Liga primeiro o motor.",
+  "Najpierw uruchom silnik."
+ ],
+ "Selon la vitesse, km/h ou mph": [
+  "From the speed unit, km/h or mph",
+  "Nach Tempo-Einheit, km/h oder mph",
+  "Según la velocidad, km/h o mph",
+  "Secondo la velocità, km/h o mph",
+  "Volgens de snelheid, km/u of mph",
+  "Conforme a velocidade, km/h ou mph",
+  "Wg prędkości, km/h lub mph"
+ ],
+ "tr/min": [
+  "rpm",
+  "U/min",
+  "rpm",
+  "giri/min",
+  "tpm",
+  "rpm",
+  "obr/min"
+ ],
+ "Arrêté": [
+  "Stopped",
+  "Aus",
+  "Parado",
+  "Spento",
+  "Uit",
+  "Parado",
+  "Zatrzymany"
+ ],
+ "Levé": [
+  "Raised",
+  "Oben",
+  "Subido",
+  "Alzato",
+  "Omhoog",
+  "Subido",
+  "Podniesiony"
+ ],
+ "Baissé": [
+  "Lowered",
+  "Unten",
+  "Bajado",
+  "Abbassato",
+  "Omlaag",
+  "Descido",
+  "Opuszczony"
+ ],
+ "Coupée": [
+  "Off",
+  "Aus",
+  "Apagada",
+  "Spenta",
+  "Uit",
+  "Desligada",
+  "Wyłączony"
+ ],
+ "Active": [
+  "On",
+  "Aktiv",
+  "Activa",
+  "Attiva",
+  "Aan",
+  "Ativa",
+  "Włączony"
+ ],
+ "Touche ici !": [
+  "Tap here!",
+  "Hier tippen!",
+  "¡Toca aquí!",
+  "Tocca qui!",
+  "Tik hier!",
+  "Toca aqui!",
+  "Dotknij tu!"
+ ],
+ "Régime moteur": [
+  "Engine speed",
+  "Motordrehzahl",
+  "Régimen del motor",
+  "Regime motore",
+  "Motortoerental",
+  "Rotação do motor",
+  "Obroty silnika"
+ ],
+ "Puissance de la voie": [
+  "Track power",
+  "Gleisleistung",
+  "Potencia de la vía",
+  "Potenza del binario",
+  "Spoorvermogen",
+  "Potência da via",
+  "Moc w torze"
+ ],
+ "Température de la Z21": [
+  "Z21 temperature",
+  "Temperatur der Z21",
+  "Temperatura de la Z21",
+  "Temperatura della Z21",
+  "Temperatuur van de Z21",
+  "Temperatura da Z21",
+  "Temperatura Z21"
+ ],
+ "Traction et frein, un seul levier": [
+  "Traction and brake, single lever",
+  "Fahren und Bremsen, ein Hebel",
+  "Tracción y freno, una sola palanca",
+  "Trazione e freno, una sola leva",
+  "Tractie en rem, één hendel",
+  "Tração e freio, uma só alavanca",
+  "Jazda i hamulec, jedna dźwignia"
+ ],
+ "Régime moteur, diesel": [
+  "Engine speed, diesel",
+  "Motordrehzahl, Diesel",
+  "Régimen del motor, diésel",
+  "Regime motore, diesel",
+  "Motortoerental, diesel",
+  "Rotação do motor, diesel",
+  "Obroty silnika, spalinowa"
+ ],
+ "Ampèremètre, mesuré": [
+  "Ammeter, measured",
+  "Amperemeter, gemessen",
+  "Amperímetro, medido",
+  "Amperometro, misurato",
+  "Ampèremeter, gemeten",
+  "Amperímetro, medido",
+  "Amperomierz, pomiar"
+ ],
+ "Voltmètre, mesuré": [
+  "Voltmeter, measured",
+  "Voltmeter, gemessen",
+  "Voltímetro, medido",
+  "Voltmetro, misurato",
+  "Voltmeter, gemeten",
+  "Voltímetro, medido",
+  "Woltomierz, pomiar"
+ ],
+ "Puissance, mesurée": [
+  "Power, measured",
+  "Leistung, gemessen",
+  "Potencia, medida",
+  "Potenza, misurata",
+  "Vermogen, gemeten",
+  "Potência, medida",
+  "Moc, pomiar"
+ ],
+ "Température de la Z21, mesurée": [
+  "Z21 temperature, measured",
+  "Temperatur der Z21, gemessen",
+  "Temperatura de la Z21, medida",
+  "Temperatura della Z21, misurata",
+  "Temperatuur van de Z21, gemeten",
+  "Temperatura da Z21, medida",
+  "Temperatura Z21, pomiar"
+ ],
+ "Moteur diesel, marche et arrêt": [
+  "Diesel engine, on and off",
+  "Dieselmotor, ein und aus",
+  "Motor diésel, marcha y paro",
+  "Motore diesel, acceso e spento",
+  "Dieselmotor, aan en uit",
+  "Motor diesel, ligar e desligar",
+  "Silnik spalinowy, start i stop"
+ ],
+ "Pantographe, levé et baissé": [
+  "Pantograph, up and down",
+  "Stromabnehmer, oben und unten",
+  "Pantógrafo, subir y bajar",
+  "Pantografo, su e giù",
+  "Pantograaf, op en neer",
+  "Pantógrafo, subir e descer",
+  "Pantograf, góra i dół"
+ ],
+ "Klaxon, à maintenir": [
+  "Horn, hold",
+  "Horn, halten",
+  "Bocina, mantener",
+  "Tromba, tenere premuto",
+  "Hoorn, ingedrukt houden",
+  "Buzina, manter",
+  "Syrena, przytrzymaj"
+ ],
+ "Veille, avec arrêt automatique": [
+  "Vigilance, with automatic stop",
+  "Sifa, mit automatischem Halt",
+  "Vigilancia, con parada automática",
+  "Vigilante, con arresto automatico",
+  "Dodeman, met automatische stop",
+  "Vigilância, com paragem automática",
+  "Czuwak, z automatycznym zatrzymaniem"
+ ],
+ "Pantographe baissé.": [
+  "Pantograph lowered.",
+  "Stromabnehmer unten.",
+  "Pantógrafo bajado.",
+  "Pantografo abbassato.",
+  "Pantograaf omlaag.",
+  "Pantógrafo descido.",
+  "Pantograf opuszczony."
+ ],
+ "Pantographe levé": [
+  "Pantograph raised",
+  "Stromabnehmer oben",
+  "Pantógrafo subido",
+  "Pantografo alzato",
+  "Pantograaf omhoog",
+  "Pantógrafo subido",
+  "Pantograf podniesiony"
+ ],
+ "Plus de traction.": [
+  "No more traction.",
+  "Keine Zugkraft mehr.",
+  "Sin tracción.",
+  "Niente trazione.",
+  "Geen tractie meer.",
+  "Sem tração.",
+  "Brak napędu."
+ ],
+ "Moteur arrêté.": [
+  "Engine stopped.",
+  "Motor aus.",
+  "Motor parado.",
+  "Motore spento.",
+  "Motor uit.",
+  "Motor desligado.",
+  "Silnik zatrzymany."
+ ],
+ "Moteur démarré": [
+  "Engine started",
+  "Motor gestartet",
+  "Motor en marcha",
+  "Motore avviato",
+  "Motor gestart",
+  "Motor ligado",
+  "Silnik uruchomiony"
+ ],
+ "Cette loco suit une autre loco.": [
+  "This loco follows another loco.",
+  "Diese Lok folgt einer anderen.",
+  "Esta loco sigue a otra.",
+  "Questa loco segue un’altra.",
+  "Deze loc volgt een andere.",
+  "Esta loco segue outra.",
+  "Ta lokomotywa jedzie za inną."
+ ],
+ "Coupe celle de tête.": [
+  "Switch off the lead one.",
+  "Schalte die führende ab.",
+  "Apaga la de cabeza.",
+  "Spegni quella di testa.",
+  "Schakel de voorste uit.",
+  "Desliga a da frente.",
+  "Wyłącz prowadzącą."
+ ],
+ "Veille : pas de réponse.": [
+  "Vigilance: no response.",
+  "Sifa: keine Reaktion.",
+  "Vigilancia: sin respuesta.",
+  "Vigilante: nessuna risposta.",
+  "Dodeman: geen reactie.",
+  "Vigilância: sem resposta.",
+  "Czuwak: brak reakcji."
+ ],
+ "Freinage d’urgence.": [
+  "Emergency braking.",
+  "Notbremsung.",
+  "Frenado de emergencia.",
+  "Frenata di emergenza.",
+  "Noodremming.",
+  "Travagem de emergência.",
+  "Hamowanie awaryjne."
+ ],
+ "Veille active : touche une commande au moins toutes les 30 secondes.": [
+  "Vigilance on: touch a control at least every 30 seconds.",
+  "Sifa aktiv: berühre mindestens alle 30 Sekunden ein Bedienelement.",
+  "Vigilancia activa: toca un mando al menos cada 30 segundos.",
+  "Vigilante attivo: tocca un comando almeno ogni 30 secondi.",
+  "Dodeman aan: raak minstens elke 30 seconden een bediening aan.",
+  "Vigilância ativa: toca num comando pelo menos a cada 30 segundos.",
+  "Czuwak włączony: dotknij sterowania co najmniej co 30 sekund."
+ ],
+ "Veille coupée": [
+  "Vigilance off",
+  "Sifa aus",
+  "Vigilancia apagada",
+  "Vigilante spento",
+  "Dodeman uit",
+  "Vigilância desligada",
+  "Czuwak wyłączony"
+ ],
+ "Charbon, vapeur": [
+  "Coal, steam",
+  "Kohle, Dampf",
+  "Carbón, vapor",
+  "Carbone, vapore",
+  "Kolen, stoom",
+  "Carvão, vapor",
+  "Węgiel, para"
+ ],
+ "Feu": [
+  "Fire",
+  "Feuer",
+  "Fuego",
+  "Fuoco",
+  "Vuur",
+  "Fogo",
+  "Ogień"
+ ],
+ "Eau": [
+  "Water",
+  "Wasser",
+  "Agua",
+  "Acqua",
+  "Water",
+  "Água",
+  "Woda"
+ ],
+ "Charbon": [
+  "Coal",
+  "Kohle",
+  "Carbón",
+  "Carbone",
+  "Kolen",
+  "Carvão",
+  "Węgiel"
+ ],
+ "Injecteur": [
+  "Injector",
+  "Injektor",
+  "Inyector",
+  "Iniettore",
+  "Injecteur",
+  "Injetor",
+  "Inżektor"
+ ],
+ "Chauffeur": [
+  "Fireman",
+  "Heizer",
+  "Fogonero",
+  "Fuochista",
+  "Stoker",
+  "Fogueiro",
+  "Palacz"
+ ],
+ "Ouvert": [
+  "Open",
+  "Offen",
+  "Abierto",
+  "Aperto",
+  "Open",
+  "Aberto",
+  "Otwarty"
+ ],
+ "Fermé": [
+  "Closed",
+  "Zu",
+  "Cerrado",
+  "Chiuso",
+  "Dicht",
+  "Fechado",
+  "Zamknięty"
+ ],
+ "Manuel": [
+  "Manual",
+  "Manuell",
+  "Manual",
+  "Manuale",
+  "Handmatig",
+  "Manual",
+  "Ręcznie"
+ ],
+ "Automatique": [
+  "Automatic",
+  "Automatisch",
+  "Automático",
+  "Automatico",
+  "Automatisch",
+  "Automático",
+  "Automat"
+ ],
+ "Feu du foyer, charbon": [
+  "Firebox fire, coal",
+  "Feuer in der Büchse, Kohle",
+  "Fuego del hogar, carbón",
+  "Fuoco del forno, carbone",
+  "Vuur in de vuurkist, kolen",
+  "Fogo da fornalha, carvão",
+  "Ogień w palenisku, węgiel"
+ ],
+ "Niveau d’eau, charbon": [
+  "Water level, coal",
+  "Wasserstand, Kohle",
+  "Nivel de agua, carbón",
+  "Livello dell’acqua, carbone",
+  "Waterpeil, kolen",
+  "Nível de água, carvão",
+  "Poziom wody, węgiel"
+ ],
+ "Pelle à charbon": [
+  "Coal shovel",
+  "Kohlenschaufel",
+  "Pala de carbón",
+  "Pala da carbone",
+  "Kolenschop",
+  "Pá de carvão",
+  "Łopata do węgla"
+ ],
+ "Injecteur d’eau": [
+  "Water injector",
+  "Wasserinjektor",
+  "Inyector de agua",
+  "Iniettore d’acqua",
+  "Waterinjecteur",
+  "Injetor de água",
+  "Inżektor wody"
+ ],
+ "Chauffeur, automatique ou manuel": [
+  "Fireman, automatic or manual",
+  "Heizer, automatisch oder manuell",
+  "Fogonero, automático o manual",
+  "Fuochista, automatico o manuale",
+  "Stoker, automatisch of handmatig",
+  "Fogueiro, automático ou manual",
+  "Palacz, automat lub ręcznie"
+ ],
+ "L’eau baisse : ouvre l’injecteur.": [
+  "Water is low: open the injector.",
+  "Das Wasser sinkt: öffne den Injektor.",
+  "Baja el agua: abre el inyector.",
+  "L’acqua cala: apri l’iniettore.",
+  "Het water zakt: open de injecteur.",
+  "A água está a baixar: abre o injetor.",
+  "Woda opada: otwórz inżektor."
+ ],
+ "Le feu baisse : ajoute du charbon.": [
+  "The fire is low: add coal.",
+  "Das Feuer lässt nach: leg Kohle nach.",
+  "Baja el fuego: echa carbón.",
+  "Il fuoco cala: aggiungi carbone.",
+  "Het vuur zakt: gooi er kolen op.",
+  "O fogo está a baixar: junta carvão.",
+  "Ogień słabnie: dorzuć węgla."
+ ],
+ "Le chauffeur s’occupe de l’eau.": [
+  "The fireman takes care of the water.",
+  "Der Heizer kümmert sich um das Wasser.",
+  "El fogonero se ocupa del agua.",
+  "Il fuochista pensa all’acqua.",
+  "De stoker zorgt voor het water.",
+  "O fogueiro trata da água.",
+  "Palacz pilnuje wody."
+ ],
+ "Touche « Chauffeur » pour le faire toi-même.": [
+  "Tap “Fireman” to do it yourself.",
+  "Tippe auf „Heizer“, um es selbst zu tun.",
+  "Toca «Fogonero» para hacerlo tú.",
+  "Tocca «Fuochista» per farlo tu.",
+  "Tik op ‘Stoker’ om het zelf te doen.",
+  "Toca em «Fogueiro» para o fazeres tu.",
+  "Dotknij „Palacz”, aby robić to samemu."
+ ],
+ "La chaudière est pleine.": [
+  "The boiler is full.",
+  "Der Kessel ist voll.",
+  "La caldera está llena.",
+  "La caldaia è piena.",
+  "De ketel is vol.",
+  "A caldeira está cheia.",
+  "Kocioł jest pełny."
+ ],
+ "À toi de chauffer : garde du feu, de l’eau et de la pression.": [
+  "You are the fireman: keep up fire, water and pressure.",
+  "Du heizt: halte Feuer, Wasser und Druck.",
+  "Te toca: mantén fuego, agua y presión.",
+  "Tocca a te: tieni fuoco, acqua e pressione.",
+  "Jij stookt: houd vuur, water en druk op peil.",
+  "És tu a aquecer: mantém fogo, água e pressão.",
+  "Teraz ty palisz: pilnuj ognia, wody i ciśnienia."
+ ],
+ "Le chauffeur s’occupe du feu et de l’eau.": [
+  "The fireman takes care of the fire and water.",
+  "Der Heizer kümmert sich um Feuer und Wasser.",
+  "El fogonero se ocupa del fuego y del agua.",
+  "Il fuochista pensa a fuoco e acqua.",
+  "De stoker zorgt voor vuur en water.",
+  "O fogueiro trata do fogo e da água.",
+  "Palacz pilnuje ognia i wody."
+ ],
+ "Écran de cabine, vitesse à respecter": [
+  "Cab display, speed to keep",
+  "Führerstandsanzeige, erlaubte Geschwindigkeit",
+  "Pantalla de cabina, velocidad a respetar",
+  "Schermo di cabina, velocità da rispettare",
+  "Cabinescherm, toegestane snelheid",
+  "Ecrã de cabina, velocidade a respeitar",
+  "Ekran w kabinie, dozwolona prędkość"
+ ],
+ "Portes, ouvertes à l’arrêt": [
+  "Doors, open when stopped",
+  "Türen, offen nur im Stand",
+  "Puertas, abiertas en parada",
+  "Porte, aperte da fermo",
+  "Deuren, open bij stilstand",
+  "Portas, abertas em paragem",
+  "Drzwi, otwarte na postoju"
+ ],
+ "À respecter": [
+  "Speed limit",
+  "Erlaubt",
+  "Límite",
+  "Limite",
+  "Toegestaan",
+  "Limite",
+  "Dozwolona"
+ ],
+ "Vitesse": [
+  "Speed",
+  "Geschwindigkeit",
+  "Velocidad",
+  "Velocità",
+  "Snelheid",
+  "Velocidade",
+  "Prędkość"
+ ],
+ "Portes": [
+  "Doors",
+  "Türen",
+  "Puertas",
+  "Porte",
+  "Deuren",
+  "Portas",
+  "Drzwi"
+ ],
+ "Ouvertes": [
+  "Open",
+  "Offen",
+  "Abiertas",
+  "Aperte",
+  "Open",
+  "Abertas",
+  "Otwarte"
+ ],
+ "Fermées": [
+  "Closed",
+  "Zu",
+  "Cerradas",
+  "Chiuse",
+  "Dicht",
+  "Fechadas",
+  "Zamknięte"
+ ],
+ "Portes ouvertes": [
+  "Doors open",
+  "Türen offen",
+  "Puertas abiertas",
+  "Porte aperte",
+  "Deuren open",
+  "Portas abertas",
+  "Drzwi otwarte"
+ ],
+ "Portes fermées": [
+  "Doors closed",
+  "Türen zu",
+  "Puertas cerradas",
+  "Porte chiuse",
+  "Deuren dicht",
+  "Portas fechadas",
+  "Drzwi zamknięte"
+ ],
+ "Trop vite": [
+  "Too fast",
+  "Zu schnell",
+  "Demasiado rápido",
+  "Troppo veloce",
+  "Te snel",
+  "Depressa demais",
+  "Za szybko"
+ ],
+ "Freinage d’urgence": [
+  "Emergency braking",
+  "Notbremsung",
+  "Frenado de emergencia",
+  "Frenata d’emergenza",
+  "Noodremming",
+  "Travagem de emergência",
+  "Hamowanie awaryjne"
+ ],
+ "Pantographe baissé": [
+  "Pantograph down",
+  "Stromabnehmer unten",
+  "Pantógrafo bajado",
+  "Pantografo abbassato",
+  "Stroomafnemer omlaag",
+  "Pantógrafo em baixo",
+  "Pantograf opuszczony"
+ ],
+ "Moteur arrêté": [
+  "Engine off",
+  "Motor aus",
+  "Motor parado",
+  "Motore spento",
+  "Motor uit",
+  "Motor desligado",
+  "Silnik wyłączony"
+ ],
+ "En marche": [
+  "Running",
+  "In Fahrt",
+  "En marcha",
+  "In marcia",
+  "Rijdt",
+  "Em marcha",
+  "W ruchu"
+ ],
+ "À l’arrêt": [
+  "Stopped",
+  "Im Stand",
+  "Parado",
+  "Fermo",
+  "Stilstaand",
+  "Parado",
+  "Na postoju"
+ ],
+ "Ferme d’abord les portes.": [
+  "Close the doors first.",
+  "Schließe zuerst die Türen.",
+  "Cierra primero las puertas.",
+  "Chiudi prima le porte.",
+  "Sluit eerst de deuren.",
+  "Fecha primeiro as portas.",
+  "Najpierw zamknij drzwi."
+ ],
+ "Les portes s’ouvrent seulement à l’arrêt.": [
+  "The doors only open when stopped.",
+  "Die Türen öffnen nur im Stand.",
+  "Las puertas solo se abren en parada.",
+  "Le porte si aprono solo da fermo.",
+  "De deuren gaan alleen open bij stilstand.",
+  "As portas só abrem em paragem.",
+  "Drzwi otwierają się tylko na postoju."
+ ],
+ "Ouvre les portes sur celle de tête.": [
+  "Open the doors on the lead loco.",
+  "Öffne die Türen an der ersten Lok.",
+  "Abre las puertas en la de cabeza.",
+  "Apri le porte su quella di testa.",
+  "Open de deuren op de voorste loc.",
+  "Abre as portas na da frente.",
+  "Otwórz drzwi na pierwszej."
+ ],
+ "Cette loco n’est plus dans le parc.": [
+  "This loco is no longer in the roster.",
+  "Diese Lok ist nicht mehr im Bestand.",
+  "Esta loco ya no está en el parque.",
+  "Questa loco non è più nel parco.",
+  "Deze loc staat niet meer in het park.",
+  "Esta loco já não está no parque.",
+  "Tej loko nie ma już w parku."
+ ],
+ "Mot de passe refusé. L’ancien réseau est remis.": [
+  "Password refused. The previous network is back.",
+  "Passwort abgelehnt. Das alte Netz ist wieder da.",
+  "Contraseña rechazada. Vuelve la red anterior.",
+  "Password rifiutata. Torna la rete di prima.",
+  "Wachtwoord geweigerd. Het oude netwerk is terug.",
+  "Palavra-passe recusada. A rede anterior voltou.",
+  "Hasło odrzucone. Wróciła poprzednia sieć."
+ ],
+ "Ce Wi-Fi ne répond plus. L’ancien réseau est remis.": [
+  "This Wi-Fi no longer answers. The previous network is back.",
+  "Dieses WLAN antwortet nicht mehr. Das alte Netz ist wieder da.",
+  "Este wifi ya no responde. Vuelve la red anterior.",
+  "Questo Wi-Fi non risponde più. Torna la rete di prima.",
+  "Deze wifi antwoordt niet meer. Het oude netwerk is terug.",
+  "Este Wi-Fi já não responde. A rede anterior voltou.",
+  "To Wi-Fi już nie odpowiada. Wróciła poprzednia sieć."
+ ],
+ "Ça n’a pas marché. L’ancien réseau est remis.": [
+  "That did not work. The previous network is back.",
+  "Das hat nicht geklappt. Das alte Netz ist wieder da.",
+  "No ha funcionado. Vuelve la red anterior.",
+  "Non ha funzionato. Torna la rete di prima.",
+  "Dat lukte niet. Het oude netwerk is terug.",
+  "Não funcionou. A rede anterior voltou.",
+  "Nie udało się. Wróciła poprzednia sieć."
+ ],
+ "Une recherche est déjà en cours. Attends un peu.": [
+  "A search is already running. Wait a moment.",
+  "Eine Suche läuft schon. Warte kurz.",
+  "Ya hay una búsqueda en curso. Espera un poco.",
+  "Una ricerca è già in corso. Aspetta un po’.",
+  "Er loopt al een zoekactie. Wacht even.",
+  "Já há uma procura em curso. Espera um pouco.",
+  "Wyszukiwanie już trwa. Poczekaj chwilę."
+ ],
+ "Ce Wi-Fi n’est pas possible. Refais une recherche.": [
+  "This Wi-Fi cannot be used. Search again.",
+  "Dieses WLAN geht nicht. Suche noch einmal.",
+  "Este wifi no es posible. Busca otra vez.",
+  "Questo Wi-Fi non è possibile. Cerca di nuovo.",
+  "Deze wifi kan niet. Zoek opnieuw.",
+  "Este Wi-Fi não é possível. Procura outra vez.",
+  "Tego Wi-Fi nie da się użyć. Wyszukaj ponownie."
+ ],
+ "Le Raspberry n’est pas encore préparé pour ça.": [
+  "The Raspberry is not set up for this yet.",
+  "Der Raspberry ist dafür noch nicht vorbereitet.",
+  "La Raspberry aún no está preparada para esto.",
+  "Il Raspberry non è ancora pronto per questo.",
+  "De Raspberry is hier nog niet op voorbereid.",
+  "O Raspberry ainda não está preparado para isto.",
+  "Raspberry nie jest jeszcze na to przygotowane."
+ ],
+ "Wi-Fi de la centrale": [
+  "Command station Wi-Fi",
+  "WLAN der Zentrale",
+  "Wifi de la central",
+  "Wi-Fi della centrale",
+  "Wifi van de centrale",
+  "Wi-Fi da central",
+  "Wi-Fi centrali"
+ ],
+ "Le Raspberry regarde…": [
+  "The Raspberry is looking…",
+  "Der Raspberry schaut nach…",
+  "La Raspberry está mirando…",
+  "Il Raspberry sta guardando…",
+  "De Raspberry kijkt…",
+  "O Raspberry está a ver…",
+  "Raspberry sprawdza…"
+ ],
+ "Aucun Wi-Fi choisi": [
+  "No Wi-Fi chosen",
+  "Kein WLAN gewählt",
+  "Ningún wifi elegido",
+  "Nessun Wi-Fi scelto",
+  "Geen wifi gekozen",
+  "Nenhum Wi-Fi escolhido",
+  "Nie wybrano Wi-Fi"
+ ],
+ "Changement en cours": [
+  "Changing",
+  "Wechsel läuft",
+  "Cambiando",
+  "Cambio in corso",
+  "Bezig met wisselen",
+  "A mudar",
+  "Trwa zmiana"
+ ],
+ "Pas relié": [
+  "Not connected",
+  "Nicht verbunden",
+  "No conectado",
+  "Non collegato",
+  "Niet verbonden",
+  "Não ligado",
+  "Niepołączone"
+ ],
+ "Cacher": [
+  "Hide",
+  "Verbergen",
+  "Ocultar",
+  "Nascondi",
+  "Verbergen",
+  "Esconder",
+  "Ukryj"
+ ],
+ "Voir le mot de passe": [
+  "Show password",
+  "Passwort zeigen",
+  "Ver contraseña",
+  "Mostra password",
+  "Wachtwoord tonen",
+  "Ver palavra-passe",
+  "Pokaż hasło"
+ ],
+ "Mot de passe": [
+  "Password",
+  "Passwort",
+  "Contraseña",
+  "Password",
+  "Wachtwoord",
+  "Palavra-passe",
+  "Hasło"
+ ],
+ "Seul un admin peut changer de Wi-Fi.": [
+  "Only an admin can change the Wi-Fi.",
+  "Nur ein Admin kann das WLAN ändern.",
+  "Solo un administrador puede cambiar el wifi.",
+  "Solo un admin può cambiare il Wi-Fi.",
+  "Alleen een beheerder kan de wifi wijzigen.",
+  "Só um administrador pode mudar o Wi-Fi.",
+  "Tylko administrator może zmienić Wi-Fi."
+ ],
+ "Recherche des Wi-Fi…": [
+  "Searching for Wi-Fi…",
+  "Suche nach WLANs…",
+  "Buscando redes wifi…",
+  "Ricerca dei Wi-Fi…",
+  "Zoeken naar wifi…",
+  "A procurar redes Wi-Fi…",
+  "Szukam sieci Wi-Fi…"
+ ],
+ "Le Raspberry change de Wi-Fi…": [
+  "The Raspberry is changing Wi-Fi…",
+  "Der Raspberry wechselt das WLAN…",
+  "La Raspberry cambia de wifi…",
+  "Il Raspberry cambia Wi-Fi…",
+  "De Raspberry wisselt van wifi…",
+  "O Raspberry está a mudar de Wi-Fi…",
+  "Raspberry zmienia Wi-Fi…"
+ ],
+ "Chercher encore": [
+  "Search again",
+  "Noch einmal suchen",
+  "Buscar otra vez",
+  "Cerca ancora",
+  "Opnieuw zoeken",
+  "Procurar outra vez",
+  "Szukaj ponownie"
+ ],
+ "Sans doute ta centrale": [
+  "Probably your command station",
+  "Wohl deine Zentrale",
+  "Seguramente tu central",
+  "Probabilmente la tua centrale",
+  "Waarschijnlijk je centrale",
+  "Talvez a tua central",
+  "Pewnie twoja centrala"
+ ],
+ "Protection pas prise en charge": [
+  "Security not supported",
+  "Verschlüsselung nicht unterstützt",
+  "Protección no compatible",
+  "Protezione non supportata",
+  "Beveiliging niet ondersteund",
+  "Proteção não suportada",
+  "Nieobsługiwane zabezpieczenie"
+ ],
+ "Sans mot de passe": [
+  "No password",
+  "Ohne Passwort",
+  "Sin contraseña",
+  "Senza password",
+  "Zonder wachtwoord",
+  "Sem palavra-passe",
+  "Bez hasła"
+ ],
+ "Mot de passe enregistré": [
+  "Password saved",
+  "Passwort gespeichert",
+  "Contraseña guardada",
+  "Password salvata",
+  "Wachtwoord opgeslagen",
+  "Palavra-passe guardada",
+  "Hasło zapisane"
+ ],
+ "Mot de passe demandé": [
+  "Password needed",
+  "Passwort nötig",
+  "Pide contraseña",
+  "Password richiesta",
+  "Wachtwoord nodig",
+  "Pede palavra-passe",
+  "Wymaga hasła"
+ ],
+ "Aucun Wi-Fi trouvé.": [
+  "No Wi-Fi found.",
+  "Kein WLAN gefunden.",
+  "No se ha encontrado ningún wifi.",
+  "Nessun Wi-Fi trovato.",
+  "Geen wifi gevonden.",
+  "Nenhum Wi-Fi encontrado.",
+  "Nie znaleziono Wi-Fi."
+ ],
+ "Rapproche le Raspberry de la centrale, puis cherche encore.": [
+  "Move the Raspberry closer to the command station, then search again.",
+  "Stell den Raspberry näher an die Zentrale und suche noch einmal.",
+  "Acerca la Raspberry a la central y busca otra vez.",
+  "Avvicina il Raspberry alla centrale, poi cerca ancora.",
+  "Zet de Raspberry dichter bij de centrale en zoek opnieuw.",
+  "Aproxima o Raspberry da central e procura outra vez.",
+  "Przysuń Raspberry do centrali i szukaj ponownie."
+ ],
+ "Wi-Fi relié et mot de passe enregistré": [
+  "Wi-Fi connected and password saved",
+  "WLAN verbunden und Passwort gespeichert",
+  "Wifi conectado y contraseña guardada",
+  "Wi-Fi collegato e password salvata",
+  "Wifi verbonden en wachtwoord opgeslagen",
+  "Wi-Fi ligado e palavra-passe guardada",
+  "Wi-Fi połączone, hasło zapisane"
+ ],
+ "Recherche terminée": [
+  "Search finished",
+  "Suche beendet",
+  "Búsqueda terminada",
+  "Ricerca finita",
+  "Zoeken klaar",
+  "Procura terminada",
+  "Wyszukiwanie zakończone"
+ ],
+ "Réessaie.": [
+  "Try again.",
+  "Versuch es noch einmal.",
+  "Inténtalo otra vez.",
+  "Riprova.",
+  "Probeer opnieuw.",
+  "Tenta outra vez.",
+  "Spróbuj ponownie."
+ ],
+ "Wi-Fi relié, mais aucune centrale ne répond dessus.": [
+  "Wi-Fi connected, but no command station answers on it.",
+  "WLAN verbunden, aber dort antwortet keine Zentrale.",
+  "Wifi conectado, pero ninguna central responde en él.",
+  "Wi-Fi collegato, ma nessuna centrale risponde.",
+  "Wifi verbonden, maar er antwoordt geen centrale.",
+  "Wi-Fi ligado, mas nenhuma central responde nele.",
+  "Wi-Fi połączone, ale żadna centrala tam nie odpowiada."
+ ],
+ "Relier ce Wi-Fi": [
+  "Connect to this Wi-Fi",
+  "Mit diesem WLAN verbinden",
+  "Conectar este wifi",
+  "Collega questo Wi-Fi",
+  "Verbind met deze wifi",
+  "Ligar a este Wi-Fi",
+  "Połącz z tym Wi-Fi"
+ ],
+ "Relier": [
+  "Connect",
+  "Verbinden",
+  "Conectar",
+  "Collega",
+  "Verbinden",
+  "Ligar",
+  "Połącz"
+ ],
+ "Ce Wi-Fi n’a pas de mot de passe.": [
+  "This Wi-Fi has no password.",
+  "Dieses WLAN hat kein Passwort.",
+  "Este wifi no tiene contraseña.",
+  "Questo Wi-Fi non ha password.",
+  "Deze wifi heeft geen wachtwoord.",
+  "Este Wi-Fi não tem palavra-passe.",
+  "To Wi-Fi nie ma hasła."
+ ],
+ "Afficher le mot de passe": [
+  "Show the password",
+  "Passwort anzeigen",
+  "Mostrar la contraseña",
+  "Mostra la password",
+  "Wachtwoord weergeven",
+  "Mostrar a palavra-passe",
+  "Pokaż hasło"
+ ],
+ "Il est déjà enregistré : laisse vide pour le garder.": [
+  "It is already saved: leave empty to keep it.",
+  "Es ist schon gespeichert: leer lassen, um es zu behalten.",
+  "Ya está guardada: déjalo vacío para conservarla.",
+  "È già salvata: lascia vuoto per tenerla.",
+  "Het is al opgeslagen: laat leeg om het te houden.",
+  "Já está guardada: deixa vazio para a manter.",
+  "Jest już zapisane: zostaw puste, aby je zachować."
+ ],
+ "Voir celui qui est enregistré": [
+  "Show the saved one",
+  "Das gespeicherte zeigen",
+  "Ver la guardada",
+  "Mostra quella salvata",
+  "Toon het opgeslagen wachtwoord",
+  "Ver a que está guardada",
+  "Pokaż zapisane"
+ ],
+ "Il est écrit sous la Z21 ou sur son routeur Wi-Fi.": [
+  "It is written under the Z21 or on its Wi-Fi router.",
+  "Es steht unter der Z21 oder auf ihrem WLAN-Router.",
+  "Está escrita bajo la Z21 o en su router wifi.",
+  "È scritta sotto la Z21 o sul suo router Wi-Fi.",
+  "Het staat onder de Z21 of op de wifi-router.",
+  "Está escrita por baixo da Z21 ou no router Wi-Fi.",
+  "Jest zapisane pod Z21 lub na jej routerze Wi-Fi."
+ ],
+ "Si ça échoue, l’ancien réseau est remis.": [
+  "If it fails, the previous network comes back.",
+  "Wenn es nicht klappt, kommt das alte Netz zurück.",
+  "Si falla, vuelve la red anterior.",
+  "Se non riesce, torna la rete di prima.",
+  "Lukt het niet, dan komt het oude netwerk terug.",
+  "Se falhar, a rede anterior volta.",
+  "Jeśli się nie uda, wróci poprzednia sieć."
+ ],
+ "Le mot de passe a entre 8 et 63 caractères, sans accent.": [
+  "The password has 8 to 63 characters, no accents.",
+  "Das Passwort hat 8 bis 63 Zeichen, ohne Akzente.",
+  "La contraseña tiene de 8 a 63 caracteres, sin acentos.",
+  "La password ha da 8 a 63 caratteri, senza accenti.",
+  "Het wachtwoord heeft 8 tot 63 tekens, zonder accenten.",
+  "A palavra-passe tem de 8 a 63 caracteres, sem acentos.",
+  "Hasło ma od 8 do 63 znaków, bez znaków diakrytycznych."
+ ],
+ "Aucun mot de passe enregistré pour ce Wi-Fi.": [
+  "No password saved for this Wi-Fi.",
+  "Kein Passwort für dieses WLAN gespeichert.",
+  "No hay contraseña guardada para este wifi.",
+  "Nessuna password salvata per questo Wi-Fi.",
+  "Geen wachtwoord opgeslagen voor deze wifi.",
+  "Nenhuma palavra-passe guardada para este Wi-Fi.",
+  "Brak zapisanego hasła dla tego Wi-Fi."
+ ],
+ "Lokab n’a pas encore le droit de changer le Wi-Fi du Raspberry.": [
+  "Lokab is not yet allowed to change the Raspberry’s Wi-Fi.",
+  "Lokab darf das WLAN des Raspberry noch nicht ändern.",
+  "Lokab aún no puede cambiar el wifi de la Raspberry.",
+  "Lokab non può ancora cambiare il Wi-Fi del Raspberry.",
+  "Lokab mag de wifi van de Raspberry nog niet wijzigen.",
+  "O Lokab ainda não pode mudar o Wi-Fi do Raspberry.",
+  "Lokab nie może jeszcze zmieniać Wi-Fi w Raspberry."
+ ],
+ "Il faut l’activer une fois sur le Raspberry.": [
+  "It must be enabled once on the Raspberry.",
+  "Das muss einmal am Raspberry freigeschaltet werden.",
+  "Hay que activarlo una vez en la Raspberry.",
+  "Va attivato una volta sul Raspberry.",
+  "Dat moet één keer op de Raspberry worden aangezet.",
+  "É preciso ativá-lo uma vez no Raspberry.",
+  "Trzeba to raz włączyć na Raspberry."
+ ],
+ "Déconnecter": [
+  "Disconnect",
+  "Trennen",
+  "Desconectar",
+  "Scollega",
+  "Verbinding verbreken",
+  "Desligar",
+  "Rozłącz"
+ ],
+ "Reconnecter": [
+  "Reconnect",
+  "Neu verbinden",
+  "Volver a conectar",
+  "Ricollega",
+  "Opnieuw verbinden",
+  "Voltar a ligar",
+  "Połącz ponownie"
+ ],
+ "Oublier ce Wi-Fi": [
+  "Forget this Wi-Fi",
+  "Dieses WLAN vergessen",
+  "Olvidar este wifi",
+  "Dimentica questo Wi-Fi",
+  "Deze wifi vergeten",
+  "Esquecer este Wi-Fi",
+  "Zapomnij to Wi-Fi"
+ ],
+ "Oublier ce Wi-Fi ?": [
+  "Forget this Wi-Fi?",
+  "Dieses WLAN vergessen?",
+  "¿Olvidar este wifi?",
+  "Dimenticare questo Wi-Fi?",
+  "Deze wifi vergeten?",
+  "Esquecer este Wi-Fi?",
+  "Zapomnieć to Wi-Fi?"
+ ],
+ "Oublier": [
+  "Forget",
+  "Vergessen",
+  "Olvidar",
+  "Dimentica",
+  "Vergeten",
+  "Esquecer",
+  "Zapomnij"
+ ],
+ "Déconnexion…": [
+  "Disconnecting…",
+  "Wird getrennt…",
+  "Desconectando…",
+  "Scollegamento…",
+  "Verbinding verbreken…",
+  "A desligar…",
+  "Rozłączanie…"
+ ],
+ "Chercher un Wi-Fi": [
+  "Search for a Wi-Fi",
+  "WLAN suchen",
+  "Buscar un wifi",
+  "Cerca un Wi-Fi",
+  "Wifi zoeken",
+  "Procurar um Wi-Fi",
+  "Szukaj Wi-Fi"
+ ],
+ "Pas vu": [
+  "Not seen",
+  "Nicht gesehen",
+  "No visto",
+  "Non visto",
+  "Niet gezien",
+  "Não visto",
+  "Niewidoczne"
+ ],
+ "Wi-Fi déconnecté": [
+  "Wi-Fi disconnected",
+  "WLAN getrennt",
+  "Wifi desconectado",
+  "Wi-Fi scollegato",
+  "Wifi verbroken",
+  "Wi-Fi desligado",
+  "Wi-Fi rozłączone"
+ ],
+ "Wi-Fi oublié": [
+  "Wi-Fi forgotten",
+  "WLAN vergessen",
+  "Wifi olvidado",
+  "Wi-Fi dimenticato",
+  "Wifi vergeten",
+  "Wi-Fi esquecido",
+  "Wi-Fi zapomniane"
+ ],
+ "Ça n’a pas marché.": [
+  "That did not work.",
+  "Das hat nicht geklappt.",
+  "No ha funcionado.",
+  "Non ha funzionato.",
+  "Dat lukte niet.",
+  "Não funcionou.",
+  "Nie udało się."
+ ],
+ "Son mot de passe sera effacé du Raspberry.": [
+  "Its password will be erased from the Raspberry.",
+  "Das Passwort wird vom Raspberry gelöscht.",
+  "Su contraseña se borrará de la Raspberry.",
+  "La sua password sarà cancellata dal Raspberry.",
+  "Het wachtwoord wordt van de Raspberry gewist.",
+  "A palavra-passe será apagada do Raspberry.",
+  "Jego hasło zostanie usunięte z Raspberry."
+ ],
+ "Pour y revenir, il faudra le retaper.": [
+  "To come back, you will have to type it again.",
+  "Um zurückzukehren, musst du es neu eingeben.",
+  "Para volver, habrá que escribirla otra vez.",
+  "Per tornarci dovrai riscriverla.",
+  "Om terug te gaan moet je het opnieuw typen.",
+  "Para voltar, será preciso escrevê-la outra vez.",
+  "Aby wrócić, trzeba będzie wpisać je ponownie."
+ ],
+ "La centrale ne sera plus reliée tant que tu n’auras pas choisi un autre Wi-Fi.": [
+  "The command station will stay disconnected until you choose another Wi-Fi.",
+  "Die Zentrale bleibt getrennt, bis du ein anderes WLAN wählst.",
+  "La central no estará conectada hasta que elijas otro wifi.",
+  "La centrale resterà scollegata finché non scegli un altro Wi-Fi.",
+  "De centrale blijft los tot je een andere wifi kiest.",
+  "A central ficará desligada até escolheres outro Wi-Fi.",
+  "Centrala będzie rozłączona, dopóki nie wybierzesz innego Wi-Fi."
+ ],
+ "Le Wi-Fi du Raspberry peut se couper un moment, puis il revient.": [
+  "The Raspberry’s Wi-Fi may drop for a moment, then it comes back.",
+  "Das WLAN des Raspberry kann kurz ausfallen und kommt dann wieder.",
+  "El wifi de la Raspberry puede cortarse un momento y luego vuelve.",
+  "Il Wi-Fi del Raspberry può interrompersi un momento, poi torna.",
+  "De wifi van de Raspberry kan even wegvallen en komt dan terug.",
+  "O Wi-Fi do Raspberry pode cair um momento e depois volta.",
+  "Wi-Fi Raspberry może na chwilę zniknąć, potem wróci."
+ ],
+ "Si cet appareil ne se reconnecte pas seul, choisis-le dans ses réglages Wi-Fi.": [
+  "If this device does not reconnect by itself, choose it in its Wi-Fi settings.",
+  "Wenn sich dieses Gerät nicht selbst verbindet, wähle es in den WLAN-Einstellungen.",
+  "Si este aparato no se reconecta solo, elígelo en sus ajustes de wifi.",
+  "Se questo dispositivo non si ricollega da solo, sceglilo nelle sue impostazioni Wi-Fi.",
+  "Verbindt dit apparaat niet vanzelf, kies het dan in de wifi-instellingen.",
+  "Se este aparelho não se ligar sozinho, escolhe-o nas definições de Wi-Fi.",
+  "Jeśli to urządzenie nie połączy się samo, wybierz je w ustawieniach Wi-Fi."
+ ],
+ "Le Wi-Fi du Raspberry peut se couper quelques secondes pendant la recherche.": [
+  "The Raspberry’s Wi-Fi may drop for a few seconds during the search.",
+  "Das WLAN des Raspberry kann während der Suche einige Sekunden ausfallen.",
+  "El wifi de la Raspberry puede cortarse unos segundos durante la búsqueda.",
+  "Il Wi-Fi del Raspberry può interrompersi qualche secondo durante la ricerca.",
+  "De wifi van de Raspberry kan tijdens het zoeken enkele seconden wegvallen.",
+  "O Wi-Fi do Raspberry pode cair alguns segundos durante a procura.",
+  "Wi-Fi Raspberry może zniknąć na kilka sekund podczas szukania."
+ ],
+ "Le Wi-Fi du Raspberry se coupe environ une minute, puis revient.": [
+  "The Raspberry’s Wi-Fi drops for about a minute, then comes back.",
+  "Das WLAN des Raspberry fällt etwa eine Minute aus und kommt dann wieder.",
+  "El wifi de la Raspberry se corta un minuto y luego vuelve.",
+  "Il Wi-Fi del Raspberry si interrompe circa un minuto, poi torna.",
+  "De wifi van de Raspberry valt ongeveer een minuut weg en komt dan terug.",
+  "O Wi-Fi do Raspberry cai cerca de um minuto e depois volta.",
+  "Wi-Fi Raspberry znika na około minutę, potem wraca."
+ ],
+ "Wi-Fi du Raspberry": [
+  "Raspberry Wi-Fi",
+  "WLAN des Raspberry",
+  "Wifi de la Raspberry",
+  "Wi-Fi del Raspberry",
+  "Wifi van de Raspberry",
+  "Wi-Fi do Raspberry",
+  "Wi-Fi Raspberry"
+ ],
+ "C’est celui que tes appareils rejoignent pour ouvrir Lokab.": [
+  "It is the one your devices join to open Lokab.",
+  "Damit verbinden sich deine Geräte, um Lokab zu öffnen.",
+  "Es el que usan tus aparatos para abrir Lokab.",
+  "È quello che i tuoi dispositivi usano per aprire Lokab.",
+  "Hiermee verbinden je apparaten om Lokab te openen.",
+  "É aquele a que os teus aparelhos se ligam para abrir o Lokab.",
+  "Z nim łączą się twoje urządzenia, aby otworzyć Lokab."
+ ],
+ "Le Wi-Fi change…": [
+  "The Wi-Fi is changing…",
+  "Das WLAN wird geändert…",
+  "El wifi está cambiando…",
+  "Il Wi-Fi sta cambiando…",
+  "De wifi verandert…",
+  "O Wi-Fi está a mudar…",
+  "Wi-Fi się zmienia…"
+ ],
+ "Nouveau Wi-Fi enregistré": [
+  "New Wi-Fi saved",
+  "Neues WLAN gespeichert",
+  "Nuevo wifi guardado",
+  "Nuovo Wi-Fi salvato",
+  "Nieuwe wifi opgeslagen",
+  "Novo Wi-Fi guardado",
+  "Nowe Wi-Fi zapisane"
+ ],
+ "Remets maintenant tes appareils sur ce Wi-Fi, dans leurs réglages.": [
+  "Now put your devices back on this Wi-Fi, in their settings.",
+  "Verbinde deine Geräte jetzt in den Einstellungen mit diesem WLAN.",
+  "Ahora vuelve a conectar tus aparatos a este wifi, en sus ajustes.",
+  "Ora ricollega i tuoi dispositivi a questo Wi-Fi, nelle impostazioni.",
+  "Zet je apparaten nu weer op deze wifi, in hun instellingen.",
+  "Agora volta a ligar os teus aparelhos a este Wi-Fi, nas definições.",
+  "Teraz połącz swoje urządzenia z tym Wi-Fi w ich ustawieniach."
+ ],
+ "Cette page se remet en route toute seule.": [
+  "This page starts again by itself.",
+  "Diese Seite läuft von selbst weiter.",
+  "Esta página se pone en marcha sola.",
+  "Questa pagina riparte da sola.",
+  "Deze pagina gaat vanzelf weer verder.",
+  "Esta página recomeça sozinha.",
+  "Ta strona wznowi się sama."
+ ],
+ "Nom": [
+  "Name",
+  "Name",
+  "Nombre",
+  "Nome",
+  "Naam",
+  "Nome",
+  "Nazwa"
+ ],
+ "Appareils reliés": [
+  "Devices connected",
+  "Verbundene Geräte",
+  "Aparatos conectados",
+  "Dispositivi collegati",
+  "Verbonden apparaten",
+  "Aparelhos ligados",
+  "Połączone urządzenia"
+ ],
+ "Canal": [
+  "Channel",
+  "Kanal",
+  "Canal",
+  "Canale",
+  "Kanaal",
+  "Canal",
+  "Kanał"
+ ],
+ "Il suit celui de la centrale": [
+  "It follows the command station’s",
+  "Er folgt dem der Zentrale",
+  "Sigue al de la central",
+  "Segue quello della centrale",
+  "Het volgt dat van de centrale",
+  "Segue o da central",
+  "Taki sam jak kanał centrali"
+ ],
+ "Compris": [
+  "Got it",
+  "Verstanden",
+  "Entendido",
+  "Ho capito",
+  "Begrepen",
+  "Percebi",
+  "Rozumiem"
+ ],
+ "Modifier": [
+  "Edit",
+  "Ändern",
+  "Modificar",
+  "Modifica",
+  "Wijzigen",
+  "Alterar",
+  "Zmień"
+ ],
+ "Ce nom n’est pas possible.": [
+  "This name cannot be used.",
+  "Dieser Name geht nicht.",
+  "Este nombre no es posible.",
+  "Questo nome non è possibile.",
+  "Deze naam kan niet.",
+  "Este nome não é possível.",
+  "Tej nazwy nie można użyć."
+ ],
+ "Choisis-en un autre.": [
+  "Choose another one.",
+  "Wähle einen anderen.",
+  "Elige otro.",
+  "Scegline un altro.",
+  "Kies een andere.",
+  "Escolhe outro.",
+  "Wybierz inną."
+ ],
+ "L’ancien Wi-Fi est remis.": [
+  "The previous Wi-Fi is back.",
+  "Das alte WLAN ist wieder da.",
+  "Vuelve el wifi anterior.",
+  "Torna il Wi-Fi di prima.",
+  "De oude wifi is terug.",
+  "O Wi-Fi anterior voltou.",
+  "Wróciło poprzednie Wi-Fi."
+ ],
+ "Modifier le Wi-Fi du Raspberry": [
+  "Edit the Raspberry’s Wi-Fi",
+  "WLAN des Raspberry ändern",
+  "Modificar el wifi de la Raspberry",
+  "Modifica il Wi-Fi del Raspberry",
+  "Wifi van de Raspberry wijzigen",
+  "Alterar o Wi-Fi do Raspberry",
+  "Zmień Wi-Fi Raspberry"
+ ],
+ "Entre 8 et 63 caractères, sans accent.": [
+  "8 to 63 characters, no accents.",
+  "8 bis 63 Zeichen, ohne Akzente.",
+  "De 8 a 63 caracteres, sin acentos.",
+  "Da 8 a 63 caratteri, senza accenti.",
+  "8 tot 63 tekens, zonder accenten.",
+  "De 8 a 63 caracteres, sem acentos.",
+  "Od 8 do 63 znaków, bez znaków diakrytycznych."
+ ],
+ "Note bien le nom et le mot de passe avant de continuer.": [
+  "Write down the name and password before you go on.",
+  "Schreib dir Name und Passwort auf, bevor du weitermachst.",
+  "Apunta el nombre y la contraseña antes de seguir.",
+  "Annota nome e password prima di continuare.",
+  "Schrijf naam en wachtwoord op voordat je verdergaat.",
+  "Anota o nome e a palavra-passe antes de continuar.",
+  "Zapisz nazwę i hasło, zanim przejdziesz dalej."
+ ],
+ "Tous les appareils seront coupés, celui-ci aussi.": [
+  "All devices will be disconnected, this one too.",
+  "Alle Geräte werden getrennt, auch dieses.",
+  "Se cortarán todos los aparatos, este también.",
+  "Tutti i dispositivi saranno scollegati, anche questo.",
+  "Alle apparaten worden losgekoppeld, ook dit.",
+  "Todos os aparelhos serão desligados, este também.",
+  "Wszystkie urządzenia zostaną rozłączone, to też."
+ ],
+ "Il faudra les remettre sur le nouveau Wi-Fi.": [
+  "You will have to put them on the new Wi-Fi.",
+  "Du musst sie mit dem neuen WLAN verbinden.",
+  "Habrá que conectarlos al nuevo wifi.",
+  "Andranno ricollegati al nuovo Wi-Fi.",
+  "Je moet ze op de nieuwe wifi zetten.",
+  "Será preciso ligá-los ao novo Wi-Fi.",
+  "Trzeba będzie połączyć je z nowym Wi-Fi."
+ ],
+ "En cas d’oubli, branche le Raspberry à ta box avec un câble : Lokab s’ouvre alors depuis la maison.": [
+  "If you forget it, plug the Raspberry into your router with a cable: Lokab then opens from your home network.",
+  "Falls du es vergisst, verbinde den Raspberry per Kabel mit deinem Router: Dann öffnet sich Lokab im Heimnetz.",
+  "Si lo olvidas, conecta la Raspberry a tu router con un cable: Lokab se abrirá desde casa.",
+  "Se lo dimentichi, collega il Raspberry al router con un cavo: Lokab si apre dalla rete di casa.",
+  "Vergeten? Sluit de Raspberry met een kabel aan op je router: dan opent Lokab via je thuisnetwerk.",
+  "Se te esqueceres, liga o Raspberry ao router com um cabo: o Lokab abre então a partir de casa.",
+  "Jeśli zapomnisz, podłącz Raspberry kablem do routera: Lokab otworzy się z sieci domowej."
+ ],
+ "Enregistrer": [
+  "Save",
+  "Speichern",
+  "Guardar",
+  "Salva",
+  "Opslaan",
+  "Guardar",
+  "Zapisz"
+ ],
+ "Donne un nom plus court.": [
+  "Give a shorter name.",
+  "Gib einen kürzeren Namen ein.",
+  "Pon un nombre más corto.",
+  "Dai un nome più corto.",
+  "Geef een kortere naam.",
+  "Dá um nome mais curto.",
+  "Podaj krótszą nazwę."
+ ],
+ "Ce nom est déjà celui du Wi-Fi de la centrale.": [
+  "The command station’s Wi-Fi already has this name.",
+  "So heißt schon das WLAN der Zentrale.",
+  "Ese nombre ya es el del wifi de la central.",
+  "Questo nome è già quello del Wi-Fi della centrale.",
+  "Zo heet de wifi van de centrale al.",
+  "Esse nome já é o do Wi-Fi da central.",
+  "Tak nazywa się już Wi-Fi centrali."
+ ],
+ "Rien n’a changé.": [
+  "Nothing has changed.",
+  "Nichts geändert.",
+  "No ha cambiado nada.",
+  "Non è cambiato nulla.",
+  "Er is niets gewijzigd.",
+  "Nada mudou.",
+  "Nic się nie zmieniło."
+ ],
+ "Glisse pour choisir une loco": [
+  "Swipe to choose a loco",
+  "Wischen, um eine Lok zu wählen",
+  "Desliza para elegir una loco",
+  "Scorri per scegliere una loco",
+  "Veeg om een loc te kiezen",
+  "Desliza para escolher uma loco",
+  "Przesuń, aby wybrać lokomotywę"
+ ],
+ "Depuis la maison": [
+  "From home",
+  "Von zu Hause",
+  "Desde casa",
+  "Da casa",
+  "Vanuit huis",
+  "A partir de casa",
+  "Z domu"
+ ],
+ "Le câble est branché.": [
+  "The cable is plugged in.",
+  "Das Kabel ist angeschlossen.",
+  "El cable está conectado.",
+  "Il cavo è collegato.",
+  "De kabel is aangesloten.",
+  "O cabo está ligado.",
+  "Kabel jest podłączony."
+ ],
+ "Tout appareil relié à ta box peut ouvrir Lokab, sans changer de Wi-Fi.": [
+  "Any device on your home router can open Lokab without switching Wi-Fi.",
+  "Jedes Gerät an deinem Router kann Lokab öffnen, ohne das WLAN zu wechseln.",
+  "Cualquier aparato conectado a tu router puede abrir Lokab sin cambiar de wifi.",
+  "Ogni dispositivo collegato al tuo router può aprire Lokab senza cambiare Wi-Fi.",
+  "Elk apparaat op je router kan Lokab openen zonder van wifi te wisselen.",
+  "Qualquer aparelho ligado ao teu router pode abrir o Lokab sem mudar de Wi-Fi.",
+  "Każde urządzenie w sieci domowej może otworzyć Lokab bez zmiany Wi-Fi."
+ ],
+ "Si elle ne s’ouvre pas": [
+  "If it does not open",
+  "Falls sie sich nicht öffnet",
+  "Si no se abre",
+  "Se non si apre",
+  "Als het niet opent",
+  "Se não abrir",
+  "Jeśli się nie otwiera"
+ ],
+ "Elles marchent chez toi, pas depuis Internet.": [
+  "They work at your home, not from the Internet.",
+  "Sie funktionieren bei dir zu Hause, nicht aus dem Internet.",
+  "Funcionan en tu casa, no desde Internet.",
+  "Funzionano a casa tua, non da Internet.",
+  "Ze werken bij jou thuis, niet via internet.",
+  "Funcionam em tua casa, não a partir da Internet.",
+  "Działają u ciebie w domu, nie z Internetu."
+ ],
+ "Aucun câble.": [
+  "No cable.",
+  "Kein Kabel.",
+  "Sin cable.",
+  "Nessun cavo.",
+  "Geen kabel.",
+  "Sem cabo.",
+  "Brak kabla."
+ ],
+ "Relie le Raspberry à ta box avec un câble réseau : Lokab s’ouvrira aussi depuis le Wi-Fi de la maison.": [
+  "Connect the Raspberry to your router with a network cable: Lokab will also open from your home Wi-Fi.",
+  "Verbinde den Raspberry per Netzwerkkabel mit deinem Router: Dann öffnet sich Lokab auch über dein WLAN zu Hause.",
+  "Conecta la Raspberry a tu router con un cable de red: Lokab se abrirá también desde el wifi de casa.",
+  "Collega il Raspberry al router con un cavo di rete: Lokab si aprirà anche dal Wi-Fi di casa.",
+  "Sluit de Raspberry met een netwerkkabel aan op je router: dan opent Lokab ook via de wifi thuis.",
+  "Liga o Raspberry ao router com um cabo de rede: o Lokab abrirá também a partir do Wi-Fi de casa.",
+  "Podłącz Raspberry do routera kablem sieciowym: Lokab otworzy się także z domowego Wi-Fi."
+ ],
+ "Connexion chiffrée": [
+  "Encrypted connection",
+  "Verschlüsselte Verbindung",
+  "Conexión cifrada",
+  "Connessione cifrata",
+  "Versleutelde verbinding",
+  "Ligação cifrada",
+  "Połączenie szyfrowane"
+ ],
+ "Personne ne peut lire ton code sur le réseau.": [
+  "Nobody can read your code on the network.",
+  "Niemand kann deinen Code im Netz mitlesen.",
+  "Nadie puede leer tu código en la red.",
+  "Nessuno può leggere il tuo codice sulla rete.",
+  "Niemand kan je code op het netwerk lezen.",
+  "Ninguém pode ler o teu código na rede.",
+  "Nikt nie odczyta twojego kodu w sieci."
+ ],
+ "Ton code et tes mots de passe voyagent cachés.": [
+  "Your code and passwords travel hidden.",
+  "Dein Code und deine Passwörter werden verborgen übertragen.",
+  "Tu código y tus contraseñas viajan ocultos.",
+  "Il tuo codice e le tue password viaggiano nascosti.",
+  "Je code en wachtwoorden worden verborgen verstuurd.",
+  "O teu código e as tuas palavras-passe viajam escondidos.",
+  "Twój kod i hasła są przesyłane w ukryciu."
+ ],
+ "Ouvrir": [
+  "Open",
+  "Öffnen",
+  "Abrir",
+  "Apri",
+  "Openen",
+  "Abrir",
+  "Otwórz"
+ ],
+ "La première fois, le navigateur affiche un avertissement, parce que c’est ton Raspberry qui fabrique le cadenas.": [
+  "The first time, the browser shows a warning, because your Raspberry makes the padlock itself.",
+  "Beim ersten Mal zeigt der Browser eine Warnung, weil dein Raspberry das Schloss selbst erstellt.",
+  "La primera vez, el navegador muestra un aviso, porque es tu Raspberry quien crea el candado.",
+  "La prima volta il browser mostra un avviso, perché il lucchetto lo crea il tuo Raspberry.",
+  "De eerste keer toont de browser een waarschuwing, omdat je Raspberry het slotje zelf maakt.",
+  "Na primeira vez, o navegador mostra um aviso, porque é o teu Raspberry que cria o cadeado.",
+  "Za pierwszym razem przeglądarka pokaże ostrzeżenie, bo kłódkę tworzy twój Raspberry."
+ ],
+ "Accepte, puis entre de nouveau.": [
+  "Accept, then sign in again.",
+  "Akzeptiere sie und melde dich neu an.",
+  "Acepta y vuelve a entrar.",
+  "Accetta, poi entra di nuovo.",
+  "Accepteer en meld je opnieuw aan.",
+  "Aceita e entra de novo.",
+  "Zaakceptuj i zaloguj się ponownie."
+ ],
+ "Chercher la centrale": [
+  "Find the command station",
+  "Zentrale suchen",
+  "Buscar la central",
+  "Cerca la centrale",
+  "Centrale zoeken",
+  "Procurar a central",
+  "Szukaj centrali"
+ ],
+ "Recherche de la centrale…": [
+  "Looking for the command station…",
+  "Zentrale wird gesucht…",
+  "Buscando la central…",
+  "Ricerca della centrale…",
+  "Centrale zoeken…",
+  "A procurar a central…",
+  "Szukanie centrali…"
+ ],
+ "Centrale compatible Z21": [
+  "Z21-compatible command station",
+  "Z21-kompatible Zentrale",
+  "Central compatible con Z21",
+  "Centrale compatibile Z21",
+  "Z21-compatibele centrale",
+  "Central compatível com Z21",
+  "Centrala zgodna z Z21"
+ ],
+ "Aucune centrale trouvée.": [
+  "No command station found.",
+  "Keine Zentrale gefunden.",
+  "No se ha encontrado ninguna central.",
+  "Nessuna centrale trovata.",
+  "Geen centrale gevonden.",
+  "Nenhuma central encontrada.",
+  "Nie znaleziono centrali."
+ ],
+ "Vérifie qu’elle est allumée et sur le même réseau que le Raspberry.": [
+  "Check that it is on and on the same network as the Raspberry.",
+  "Prüfe, ob sie eingeschaltet und im selben Netz wie der Raspberry ist.",
+  "Comprueba que está encendida y en la misma red que la Raspberry.",
+  "Controlla che sia accesa e sulla stessa rete del Raspberry.",
+  "Controleer of ze aanstaat en op hetzelfde netwerk zit als de Raspberry.",
+  "Verifica se está ligada e na mesma rede que o Raspberry.",
+  "Sprawdź, czy jest włączona i w tej samej sieci co Raspberry."
+ ],
+ "Lokab parle aux centrales Z21 et à celles qui utilisent le même langage, en Wi-Fi ou par le câble de ta box.": [
+  "Lokab talks to Z21 command stations and those using the same language, over Wi-Fi or through your router’s cable.",
+  "Lokab spricht mit Z21-Zentralen und solchen, die dieselbe Sprache nutzen, per WLAN oder über das Kabel deines Routers.",
+  "Lokab habla con las centrales Z21 y con las que usan el mismo lenguaje, por wifi o por el cable de tu router.",
+  "Lokab parla con le centrali Z21 e con quelle che usano lo stesso linguaggio, in Wi-Fi o via cavo dal router.",
+  "Lokab praat met Z21-centrales en met centrales die dezelfde taal gebruiken, via wifi of via de kabel van je router.",
+  "O Lokab fala com as centrais Z21 e com as que usam a mesma linguagem, por Wi-Fi ou pelo cabo do teu router.",
+  "Lokab rozmawia z centralami Z21 i tymi, które używają tego samego języka, przez Wi-Fi lub kabel routera."
+ ],
+ "Mise à jour": [
+  "Update",
+  "Aktualisierung",
+  "Actualización",
+  "Aggiornamento",
+  "Update",
+  "Atualização",
+  "Aktualizacja"
+ ],
+ "Version installée": [
+  "Installed version",
+  "Installierte Version",
+  "Versión instalada",
+  "Versione installata",
+  "Geïnstalleerde versie",
+  "Versão instalada",
+  "Zainstalowana wersja"
+ ],
+ "Seul un admin installe les mises à jour.": [
+  "Only an admin installs updates.",
+  "Nur ein Admin installiert Aktualisierungen.",
+  "Solo un admin instala las actualizaciones.",
+  "Solo un admin installa gli aggiornamenti.",
+  "Alleen een admin installeert updates.",
+  "Só um admin instala as atualizações.",
+  "Tylko administrator instaluje aktualizacje."
+ ],
+ "Lokab n’a pas encore le droit de se mettre à jour.": [
+  "Lokab is not allowed to update itself yet.",
+  "Lokab darf sich noch nicht selbst aktualisieren.",
+  "Lokab aún no tiene permiso para actualizarse.",
+  "Lokab non ha ancora il permesso di aggiornarsi.",
+  "Lokab mag zichzelf nog niet updaten.",
+  "O Lokab ainda não tem permissão para se atualizar.",
+  "Lokab nie ma jeszcze prawa się aktualizować."
+ ],
+ "Installation en cours…": [
+  "Installing…",
+  "Installation läuft…",
+  "Instalando…",
+  "Installazione in corso…",
+  "Bezig met installeren…",
+  "A instalar…",
+  "Trwa instalacja…"
+ ],
+ "Ne coupe pas le courant.": [
+  "Do not turn off the power.",
+  "Schalte den Strom nicht aus.",
+  "No cortes la corriente.",
+  "Non togliere la corrente.",
+  "Schakel de stroom niet uit.",
+  "Não desligues a corrente.",
+  "Nie wyłączaj zasilania."
+ ],
+ "Lokab redémarre et revient tout seul, en une minute environ.": [
+  "Lokab restarts and comes back by itself, in about a minute.",
+  "Lokab startet neu und ist nach etwa einer Minute von selbst wieder da.",
+  "Lokab se reinicia y vuelve solo, en un minuto aproximadamente.",
+  "Lokab si riavvia e torna da solo, in circa un minuto.",
+  "Lokab herstart en komt vanzelf terug, na ongeveer een minuut.",
+  "O Lokab reinicia e volta sozinho, em cerca de um minuto.",
+  "Lokab uruchomi się ponownie i wróci sam, po około minucie."
+ ],
+ "Par Internet": [
+  "Over the Internet",
+  "Über das Internet",
+  "Por Internet",
+  "Via Internet",
+  "Via internet",
+  "Pela Internet",
+  "Przez Internet"
+ ],
+ "Le Raspberry doit être relié à ta box par câble.": [
+  "The Raspberry must be connected to your router by cable.",
+  "Der Raspberry muss per Kabel mit deinem Router verbunden sein.",
+  "La Raspberry debe estar conectada a tu router por cable.",
+  "Il Raspberry deve essere collegato al router via cavo.",
+  "De Raspberry moet met een kabel op je router zitten.",
+  "O Raspberry tem de estar ligado ao router por cabo.",
+  "Raspberry musi być podłączony kablem do routera."
+ ],
+ "Il ne cherche que quand tu appuies.": [
+  "It only looks when you press.",
+  "Er sucht nur, wenn du drückst.",
+  "Solo busca cuando pulsas.",
+  "Cerca solo quando premi.",
+  "Hij zoekt alleen als je drukt.",
+  "Só procura quando carregas.",
+  "Szuka tylko wtedy, gdy naciśniesz."
+ ],
+ "Nouvelle version": [
+  "New version",
+  "Neue Version",
+  "Nueva versión",
+  "Nuova versione",
+  "Nieuwe versie",
+  "Nova versão",
+  "Nowa wersja"
+ ],
+ "Lokab est à jour.": [
+  "Lokab is up to date.",
+  "Lokab ist aktuell.",
+  "Lokab está al día.",
+  "Lokab è aggiornato.",
+  "Lokab is up-to-date.",
+  "O Lokab está atualizado.",
+  "Lokab jest aktualny."
+ ],
+ "Recherche en cours…": [
+  "Looking…",
+  "Suche läuft…",
+  "Buscando…",
+  "Ricerca in corso…",
+  "Bezig met zoeken…",
+  "A procurar…",
+  "Szukanie…"
+ ],
+ "Installer": [
+  "Install",
+  "Installieren",
+  "Instalar",
+  "Installa",
+  "Installeren",
+  "Instalar",
+  "Zainstaluj"
+ ],
+ "Chercher une mise à jour": [
+  "Look for an update",
+  "Nach Aktualisierung suchen",
+  "Buscar una actualización",
+  "Cerca un aggiornamento",
+  "Update zoeken",
+  "Procurar uma atualização",
+  "Szukaj aktualizacji"
+ ],
+ "Avec un fichier": [
+  "With a file",
+  "Mit einer Datei",
+  "Con un archivo",
+  "Con un file",
+  "Met een bestand",
+  "Com um ficheiro",
+  "Z pliku"
+ ],
+ "Sans câble : télécharge le fichier lokab.maj sur ton téléphone, reviens sur le Wi-Fi du Raspberry, puis choisis-le ici.": [
+  "Without a cable: download the lokab.maj file on your phone, go back to the Raspberry’s Wi-Fi, then choose it here.",
+  "Ohne Kabel: Lade die Datei lokab.maj auf dein Handy, geh zurück ins WLAN des Raspberry und wähle sie hier aus.",
+  "Sin cable: descarga el archivo lokab.maj en tu teléfono, vuelve al wifi de la Raspberry y elígelo aquí.",
+  "Senza cavo: scarica il file lokab.maj sul telefono, torna sul Wi-Fi del Raspberry e sceglilo qui.",
+  "Zonder kabel: download het bestand lokab.maj op je telefoon, ga terug naar de wifi van de Raspberry en kies het hier.",
+  "Sem cabo: descarrega o ficheiro lokab.maj no telemóvel, volta ao Wi-Fi do Raspberry e escolhe-o aqui.",
+  "Bez kabla: pobierz plik lokab.maj na telefon, wróć do Wi-Fi Raspberry i wybierz go tutaj."
+ ],
+ "Choisir le fichier": [
+  "Choose the file",
+  "Datei auswählen",
+  "Elegir el archivo",
+  "Scegli il file",
+  "Bestand kiezen",
+  "Escolher o ficheiro",
+  "Wybierz plik"
+ ],
+ "Version d’avant": [
+  "Previous version",
+  "Vorherige Version",
+  "Versión anterior",
+  "Versione precedente",
+  "Vorige versie",
+  "Versão anterior",
+  "Poprzednia wersja"
+ ],
+ "Revenir en arrière": [
+  "Go back",
+  "Zurückkehren",
+  "Volver atrás",
+  "Torna indietro",
+  "Teruggaan",
+  "Voltar atrás",
+  "Wróć"
+ ],
+ "Tes locos, tes comptes et tes réglages restent.": [
+  "Your locos, accounts and settings stay.",
+  "Deine Loks, Konten und Einstellungen bleiben.",
+  "Tus locos, cuentas y ajustes se conservan.",
+  "Le tue loco, gli account e le impostazioni restano.",
+  "Je locs, accounts en instellingen blijven.",
+  "As tuas locos, contas e definições ficam.",
+  "Twoje lokomotywy, konta i ustawienia zostają."
+ ],
+ "Remettre": [
+  "Restore",
+  "Wiederherstellen",
+  "Restaurar",
+  "Ripristina",
+  "Terugzetten",
+  "Repor",
+  "Przywróć"
+ ],
+ "Chaque mise à jour est signée.": [
+  "Every update is signed.",
+  "Jede Aktualisierung ist signiert.",
+  "Cada actualización está firmada.",
+  "Ogni aggiornamento è firmato.",
+  "Elke update is ondertekend.",
+  "Cada atualização é assinada.",
+  "Każda aktualizacja jest podpisana."
+ ],
+ "Un fichier modifié par quelqu’un d’autre est refusé.": [
+  "A file changed by someone else is refused.",
+  "Eine von anderen veränderte Datei wird abgelehnt.",
+  "Un archivo modificado por otra persona se rechaza.",
+  "Un file modificato da altri viene rifiutato.",
+  "Een bestand dat iemand anders heeft gewijzigd, wordt geweigerd.",
+  "Um ficheiro alterado por outra pessoa é recusado.",
+  "Plik zmieniony przez kogoś innego jest odrzucany."
+ ],
+ "Si la nouvelle version ne démarre pas, l’ancienne revient toute seule.": [
+  "If the new version does not start, the old one comes back by itself.",
+  "Startet die neue Version nicht, kommt die alte von selbst zurück.",
+  "Si la nueva versión no arranca, la anterior vuelve sola.",
+  "Se la nuova versione non parte, quella vecchia torna da sola.",
+  "Als de nieuwe versie niet start, komt de oude vanzelf terug.",
+  "Se a nova versão não arrancar, a antiga volta sozinha.",
+  "Jeśli nowa wersja się nie uruchomi, stara wróci sama."
+ ],
+ "Ce fichier n’est pas une mise à jour de Lokab.": [
+  "This file is not a Lokab update.",
+  "Diese Datei ist keine Lokab-Aktualisierung.",
+  "Este archivo no es una actualización de Lokab.",
+  "Questo file non è un aggiornamento di Lokab.",
+  "Dit bestand is geen Lokab-update.",
+  "Este ficheiro não é uma atualização do Lokab.",
+  "Ten plik nie jest aktualizacją Lokab."
+ ],
+ "Ce fichier ne vient pas de Lokab, ou il a été modifié.": [
+  "This file does not come from Lokab, or it was changed.",
+  "Diese Datei stammt nicht von Lokab oder wurde verändert.",
+  "Este archivo no viene de Lokab, o ha sido modificado.",
+  "Questo file non viene da Lokab, o è stato modificato.",
+  "Dit bestand komt niet van Lokab of is gewijzigd.",
+  "Este ficheiro não vem do Lokab, ou foi alterado.",
+  "Ten plik nie pochodzi z Lokab lub został zmieniony."
+ ],
+ "Il est refusé.": [
+  "It is refused.",
+  "Sie wird abgelehnt.",
+  "Se rechaza.",
+  "Viene rifiutato.",
+  "Het wordt geweigerd.",
+  "Foi recusado.",
+  "Został odrzucony."
+ ],
+ "Cette version est déjà installée, ou plus ancienne.": [
+  "This version is already installed, or older.",
+  "Diese Version ist schon installiert oder älter.",
+  "Esta versión ya está instalada, o es más antigua.",
+  "Questa versione è già installata, o è più vecchia.",
+  "Deze versie is al geïnstalleerd, of ouder.",
+  "Esta versão já está instalada, ou é mais antiga.",
+  "Ta wersja jest już zainstalowana lub starsza."
+ ],
+ "Pas d’Internet.": [
+  "No Internet.",
+  "Kein Internet.",
+  "Sin Internet.",
+  "Niente Internet.",
+  "Geen internet.",
+  "Sem Internet.",
+  "Brak Internetu."
+ ],
+ "Vérifie le câble entre le Raspberry et ta box.": [
+  "Check the cable between the Raspberry and your router.",
+  "Prüfe das Kabel zwischen Raspberry und Router.",
+  "Comprueba el cable entre la Raspberry y tu router.",
+  "Controlla il cavo tra il Raspberry e il router.",
+  "Controleer de kabel tussen de Raspberry en je router.",
+  "Verifica o cabo entre o Raspberry e o router.",
+  "Sprawdź kabel między Raspberry a routerem."
+ ],
+ "Aucune mise à jour publiée pour l’instant.": [
+  "No update published yet.",
+  "Noch keine Aktualisierung veröffentlicht.",
+  "Todavía no hay ninguna actualización publicada.",
+  "Nessun aggiornamento pubblicato per ora.",
+  "Nog geen update gepubliceerd.",
+  "Ainda não há nenhuma atualização publicada.",
+  "Nie opublikowano jeszcze żadnej aktualizacji."
+ ],
+ "Lokab {} est installé": [
+  "Lokab {} is installed",
+  "Lokab {} ist installiert",
+  "Lokab {} está instalado",
+  "Lokab {} è installato",
+  "Lokab {} is geïnstalleerd",
+  "O Lokab {} está instalado",
+  "Lokab {} jest zainstalowany"
+ ],
+ "La nouvelle version n’a pas démarré.": [
+  "The new version did not start.",
+  "Die neue Version ist nicht gestartet.",
+  "La nueva versión no ha arrancado.",
+  "La nuova versione non è partita.",
+  "De nieuwe versie is niet gestart.",
+  "A nova versão não arrancou.",
+  "Nowa wersja się nie uruchomiła."
+ ],
+ "L’ancienne est remise.": [
+  "The old one is back.",
+  "Die alte ist wieder da.",
+  "Se ha restaurado la anterior.",
+  "Quella vecchia è stata ripristinata.",
+  "De oude is teruggezet.",
+  "A antiga foi reposta.",
+  "Przywrócono starą."
+ ],
+ "Une loco utilise cette photo.": [
+  "A loco uses this photo.",
+  "Eine Lok nutzt dieses Foto.",
+  "Una loco usa esta foto.",
+  "Una loco usa questa foto.",
+  "Een loc gebruikt deze foto.",
+  "Uma loco usa esta foto.",
+  "Lokomotywa używa tego zdjęcia."
+ ],
+ "Change d’abord sa photo.": [
+  "Change its photo first.",
+  "Ändere zuerst ihr Foto.",
+  "Cambia primero su foto.",
+  "Cambia prima la sua foto.",
+  "Wijzig eerst de foto ervan.",
+  "Muda primeiro a foto dela.",
+  "Najpierw zmień jej zdjęcie."
+ ],
+ "sur {}": [
+  "of {}",
+  "von {}",
+  "de {}",
+  "su {}",
+  "van {}",
+  "de {}",
+  "z {}"
+ ]
+}

@@ -1,0 +1,518 @@
+0	{}: {} s om tot {} te komen.
+1	{}: zoals eerst
+2	{}: standaard hersteld
+3	{} × {} vakjes
+5	{} is de code vergeten.
+6	{} heeft een eigen scherm. Kies de loc in de lijst bovenaan.
+7	{} toegevoegd
+8	{} bestuurt deze trein. Neem eerst de besturing over.
+9	{} rijdt. Neem de besturing over
+10	laatste {} seconden
+11	{} wordt {}
+12	{} rijdt nooit sneller dan dit, welk commando ook. Gaat hij harder, dan remt hij vanzelf.
+13	{} eigen
+14	{} personen online
+15	{} kan zonder code binnen en een nieuwe kiezen.
+16	{} van 7 plaatsen bezet
+17	{} verbonden
+19	{} verwijderd
+20	{} seconden
+21	{} gewist
+22	{} gewist
+23	{} stuurt je {}
+25	{}, zonder afbeelding
+26	1, heel lang
+28	10 keer sneller
+29	2 keer sneller
+31	20, heel kort
+32	5 keer sneller
+33	Rechts
+34	rechts van de afbeelding
+36	Links
+37	links van de afbeelding
+38	stilstaand
+40	vanaf {}%
+41	vanaf 80%
+42	Stel dit ook in de decoder in, anders kan de loc vreemd reageren.
+43	Optrekken
+44	Optrekken en remmen
+45	Versnelt
+46	Versnellen
+47	Versnellen, vasthouden
+48	Accessoire
+49	Actief
+50	Actie
+51	Admin
+52	Adres
+53	Adres (1 tot 9999)
+54	adres {}
+57	Kort adres: CV1 = {}
+59	Lang adres: CV17 = {}, CV18 = {}
+60	Scherm
+61	Standaardscherm hersteld
+62	Snelheidsweergave
+63	Scherm ontvangen
+64	Schermen
+65	Getoond bij vol gas
+66	Toevoegen
+67	Toevoegen: {}
+68	{} toevoegen
+69	Aan collectie toevoegen
+71	Tijd toevoegen
+72	Loc toevoegen
+73	Lamp toevoegen
+75	Gaat aan, dan uit
+78	Annuleren
+79	Mijn wijzigingen wissen
+80	Uiterlijk
+81	Oproep, vergrendeling of Wi-Fi kwijt
+82	stopt na {} s
+83	Stop over
+84	Alle treinen stoppen
+85	Stop, volle rem
+86	Stop {} voor je hem wist.
+87	Stop eerst je treinen.
+88	Stop de loc voor je van rijrichting wisselt.
+89	Stop de loc voor je het adres of type wijzigt of hem uitschakelt.
+90	achteruit
+91	Achteruit
+92	Koppeling
+93	Koppelen met
+96	Geen tijd genoteerd.
+97	Geen, en dat hoeft niet
+99	Geen
+100	Nog geen labels.
+101	Geen label op deze loc
+102	Geen loc
+103	Geen loc gevonden. Probeer een ander nummer of label.
+104	vandaag om {}
+105	Auto
+107	Andere snelheid
+108	Vooruit
+109	Voorkant van de loc
+110	Voor en achter
+111	met {}
+112	Balk
+113	Snelheidsbalk
+114	Welkom
+115	Functieblok
+116	Hallo {}
+117	Verander een instelling: de oude en nieuwe waarde verschijnen hier.
+118	Knop {} van elke loc
+121	Cabine
+122	Cabine van {} vervangen
+123	Loccabine
+124	Cabine, {}
+126	Wijzerplaat
+127	Snelheidsklok
+128	Cabinemeters
+129	Dit account is gewist.
+131	Dat is niet de juiste code.
+132	Deze naam is al bezet.
+133	Deze naam is al bezet. Tik hem aan in de lijst of kies een andere.
+135	Dit voertuig heeft geen motor.
+136	Centrale {}
+138	Centrale en uiterlijk
+139	Centrale niet verbonden
+140	Dit scherm is leeg.
+141	Dit scherm heeft geen STOP. “Alles stoppen” blijft bovenaan.
+142	Dit apparaat
+143	Deze verzending is beschadigd.
+145	Deze afbeelding gaat niet open. Probeer een JPEG of PNG.
+146	Deze loc staat alleen op het spoor
+147	Iedereen krijgt een kopie. Past iemand die aan, dan blijft de jouwe gelijk.
+149	Typ om een naam te wijzigen. Een label wissen haalt het van alle locs.
+150	Wijzigen
+151	Ander scherm
+152	Ander account
+153	Andere loc, {}
+155	Stoomketel
+156	Zoeken
+157	Cijfers
+159	Kies eerst je naam
+160	Rijtijdklok
+161	Ronde timen
+162	Licht
+163	Bel
+164	Code
+166	Code verwijderd
+167	Code opgeslagen
+168	Bediening
+169	Bediening en instellingen
+170	Zoals de loc
+173	Beginnen
+174	Maatschappij, spoorwegbedrijf
+175	Accounts
+176	Wijzermeter
+177	Snelheidsmeter
+178	Rijden
+179	Rijden zonder naar het scherm te kijken
+180	bestuurt {}
+185	Verbinding
+187	Kopie gemaakt: {}. Het model blijft intact.
+188	Kopiëren
+189	Kopiëren en bewerken
+190	Kleur
+191	Kleur van de regelaar
+192	Uit
+194	Stroom uit
+195	Stroom
+196	Spoorspanning
+197	Spanning op het spoor
+198	Curve
+199	Snelheidscurve
+200	stand {}
+201	Stand {}
+202	Standen
+203	Standen 0 tot 8
+204	Rijstappen
+205	Maken
+207	Labels maken of wissen
+209	Cilinders
+210	Van {}
+212	4 tot 8 cijfers
+213	Decoder
+214	staat al op het scherm
+218	Verzoek verstuurd.
+219	Gevraagd op een nieuw apparaat
+220	Sommige knoppen zijn te klein voor deze grote vakjes.
+221	Zodra een admin je code verwijdert, kun je zonder code binnen.
+223	Details
+224	Twee locs
+226	Geef de maximumsnelheid op.
+227	Geef een maatschappij of nummer op.
+228	Geef een snelheid op.
+229	Gegevens
+230	Zacht
+231	Duur (seconden)
+232	Liggend scherm
+233	Staand scherm
+236	Typ je naam.
+238	Wissen
+239	Trek- en remkracht
+240	Kracht en remmen
+242	Bij Motorola gaat het adres van 1 tot 255.
+243	Nog een keer
+244	Weghalen
+245	{} weghalen
+246	Effen achtergrond weghalen
+247	Code verwijderen
+249	Naam opslaan
+250	Bestand opslaan
+252	Voer een adres van 1 tot 9999 in
+253	Binnen
+254	Verstuurd naar {}
+255	Versturen
+260	Labels
+261	Europa
+263	Alleen F0
+264	Fabrikant
+265	Laat eerst de loc rijden en kom dan hier terug.
+268	Sluiten
+269	Bestand {} opgeslagen
+270	Bestand {} klaar
+271	Bestand ontvangen
+272	Functies
+273	functies F0 tot F4
+274	Functies, {}
+275	Kracht van het optrekken
+276	Remkracht
+277	Sterk
+278	Sterk
+279	Rem
+280	Rem {}%
+281	Locrem
+282	Treinrem
+284	Remmen
+285	Noodremming: wacht tot alles stilstaat.
+286	Remt
+287	Remmen
+288	Remmen, vasthouden
+289	Goederen Europa
+290	Goederen VS
+291	Houd minstens één voertuig actief.
+292	Houd minstens één loc in de collectie.
+293	Links of rechts
+294	Sleep om te verplaatsen, trek aan de hoek om te vergroten of verkleinen.
+295	Kraan
+296	Boven of onder
+297	Echte tijd
+298	gisteren om {}
+299	Klok
+300	Offline
+301	Offline. Komt aan bij de volgende verbinding.
+302	Pictogram
+304	Er is een naam nodig.
+305	Hier staat al een knop.
+306	Afbeelding
+307	Afbeeldingen
+309	Rijrichtinghendel
+310	Gast
+311	Ik ben mijn code vergeten
+312	nooit ingelogd
+313	Meters
+314	Hoorn
+315	km/u, geschat
+316	Adres {} is al van {}.
+317	Het adres gaat van 1 tot 9999.
+319	Staat de centrale aan?
+321	De centrale is niet verbonden. Open Verbinding.
+323	De loc moet net kruipen bij de eerste stap
+324	De loc gaat er nooit overheen. 0 voor geen limiet
+325	De eerste keer
+326	Het spoor is spanningsloos
+328	De Z21
+329	Taal
+330	op {}/{} om {}
+331	De code heeft 4 tot 8 cijfers.
+332	Er staat nog spanning op het spoor. Verlichting en geluid blijven aan.
+335	De collectie is leeg. Voeg je eerste loc toe.
+337	Het paneel heeft 7 plaatsen. Haal eerst een functie weg.
+338	Opbergen in
+339	De Raspberry
+341	De Raspberry roept {} aan…
+352	Licht
+353	Traag
+354	Traag, gemiddeld, snel (1 tot 126)
+356	De twee codes zijn verschillend.
+357	De wielen komen op de stippellijn. Sleep elke lamp op haar plek.
+360	Cabinehendels
+361	Hendels en meters van het scherm Cabine
+362	Vrij
+363	Snelheidslimiet
+365	Loc en spoor
+366	Locomotief
+367	Betrokken locs
+368	Lengte van het model (mm)
+369	Echte lengte (m)
+370	Lamp {}, {}
+373	Rijregelaar
+374	Regelaar op stand 4
+375	Regelaar op stand 8
+376	Snelheidsregelaar
+377	Tractie- en remhendel
+378	Rijcontroller
+379	Rijcontroller 8 standen
+380	Rangeren
+384	Menu
+385	Zet eerst de omkeerhendel op vooruit of achteruit.
+386	Code instellen
+387	Model
+388	Basismodel. Het potlood maakt er een eigen kopie van.
+389	Decodermodel
+390	Basismodellen
+392	{} bewerken
+393	Dit scherm bewerken
+394	Collectie bewerken
+395	Min en plus
+396	Trager
+397	Mijn paneel
+398	Op paneel tonen
+400	Motor
+401	Motorola: adres van 1 tot 255, en {}.
+402	Gemiddeld
+403	mph, geschat
+404	Gedempt
+405	Niet toevoegen
+407	reageert niet
+408	Neutraal
+410	Volledige naam
+411	Naam van F{}
+412	Naam van het label
+414	Naam opgeslagen
+416	Naam en kleine afbeelding
+417	Functienamen
+418	Normaal
+419	Noteer de tijd van één rondje over je baan bij een of meer snelheden. Twee gekoppelde locs rijden dan even snel, ook met verschillende motoren.
+420	Notities
+421	Nieuw hier
+423	Nieuw scherm
+424	Nieuw label
+425	Nummer
+426	Nummer, maatschappij, label
+429	{} openen
+432	Ontvangen bestand openen
+433	Lege pagina
+435	Collectie
+436	Delen
+437	Delen
+438	{} delen
+439	Beginnen met
+440	Te weinig plaats hier. Verklein of verwijder een knop.
+443	Nog geen account
+445	niet verbonden
+446	Maak admin
+447	Maak gast
+449	Zolang ingedrukt
+450	Een bepaalde tijd
+451	Eigen
+452	Nog niemand anders heeft een account.
+453	Koplampen
+454	Knoppen plaatsen
+455	Geen plaats meer. Verklein of verwijder een knop.
+456	Hoger: hij trekt trager op
+457	Hoger: hij stopt verder
+458	Sneller
+459	Gewicht (g)
+460	Dienstgewicht (t)
+461	Poort
+462	Procent
+463	Voor alle locs
+464	Voor een loc rug aan rug gekoppeld
+467	Keteldruk
+468	Keteldruk
+469	Remdruk
+470	Paneel
+472	Wanneer de lamp brandt
+473	Vier locs
+475	Wie rijdt?
+476	Wie mag wat
+477	Verlaten
+478	Wat
+480	Snel
+482	Minimale boogstraal (mm)
+483	Ontvangen
+484	Artikelnummer
+485	Instellingen
+486	CV-instellingen
+488	Instellingen hersteld. De oude plek is al bezet.
+489	Functies instellen
+490	Regulator
+491	Stoomregulator
+495	Los eerst de noodrem.
+499	{} terugzetten
+500	Resetten
+501	Standaard herstellen
+503	Stroom herstellen
+504	Hernoemen
+505	Hervatten
+507	Verwijderen
+508	Terug
+511	Nog niets.
+512	Nog niets. Kopieer een basismodel om te beginnen.
+514	rijdt {}
+515	Brandt in beide richtingen
+516	Brandt bij achteruit
+517	Brandt bij vooruit
+518	Zonder
+519	Geen pictogram
+520	Geen STOP op het scherm
+521	Opgeslagen {}
+523	Secties
+525	Richting omgekeerd in dubbeltractie
+528	Alleen een admin kan accounts wijzigen of wissen.
+529	Alleen een admin kan dat.
+530	Alleen {}
+531	Als deze telefoon verdwijnt
+533	Trekfluit
+536	Donker
+537	Stabiel
+538	STOP
+539	STOP van de loc
+540	Wissen
+541	op dit apparaat
+544	Op je Z21 START zou elke andere loc op de rails dezelfde instellingen krijgen.
+545	US-rangeerloc
+547	Grootte
+548	Grootte van de vakjes
+549	Tijd (seconden)
+550	Rondetijd
+551	Remtijd
+552	Voltooid
+553	Jouw schermen
+554	Jouw aangepaste cabines
+556	Aan de fluit trekken
+557	Titel
+558	Jouw code
+559	Jouw naam
+560	Tik op je naam om je instellingen terug te halen.
+561	Tik om toe te voegen
+562	Altijd
+563	Ronde klaar, stop op {} s
+565	Alle treinen staan stil
+566	Alles wissen
+567	Alles stoppen
+568	Alles is zoals bij het openen
+569	Iedereen
+571	Hele collectie ({})
+572	Alle
+573	Alle functies
+574	Tractie
+575	Tractie {}%
+576	Tractie en rem
+578	Tractie, rem
+579	Trein
+580	Drie snelheden
+582	Jij bent {}
+583	Je bent admin.
+584	Je bent gast.
+585	Je bent de eerste, dus jij wordt de admin.
+586	Je bent de enige admin. Vergeet je je code, dan moet je die resetten via de SD-kaart van de Raspberry.
+587	Je bent alleen op het netwerk
+588	Je wijzigt alleen {}.
+589	Je kunt ermee rijden, maar ze niet wijzigen. Kopieer ze om eigen versies te maken.
+591	Type voertuig
+593	Een code van 4 tot 8 cijfers, als je wilt
+594	Een inactief voertuig blijft in de collectie, maar niet in de rijlijst
+595	Eén functie
+596	Eén loc
+597	Nood
+598	Waarde {} ({})
+599	Stoom
+600	Franse stoom
+601	US-stoom
+602	Controleer de rails en herstel dan de stroom. De locs blijven stilstaan.
+605	Snelheid (1 tot 126)
+606	Niet te overschrijden snelheid
+607	Getoonde snelheid bij vol gas
+608	Middensnelheid
+609	Startsnelheid
+610	Snelheid van de loc
+611	Snelheid in cijfers
+612	Opgelegde snelheid
+613	Maximumsnelheid
+614	Bekijken
+616	gezien {}
+617	gisteren gezien
+619	Wagon
+620	Wi-Fi thuis
+622	Stijl
+623	Eenheid
+624	Kracht
+625	Schaal
+626	Schaalverdeling
+627	Weergaveduur
+628	Vorm van de meter
+629	Maximum van de meter
+630	Kloksnelheid
+631	Rode zone
+632	online
+633	Online
+634	verbonden
+635	{} is admin
+636	{} is gast
+637	{} toegevoegd aan de collectie
+638	{} opgeslagen
+640	Dit apparaat herkent je vanzelf. Je panelen volgen je op je andere apparaten.
+642	De treinen van deze persoon staan stil.
+643	met een code
+644	inactief
+645	alle locs
+646	vóór {}
+647	{} per s
+648	max. {}, ingesteld op de locpagina
+649	max. {}
+650	{} onbekende knop overgeslagen.
+651	{} onbekende knoppen overgeslagen.
+652	{} en {}
+653	{} bij {} vakjes
+654	CV17, CV18 en CV29
+655	CV1 en CV29
+656	Delen ({})
+657	Trein {}
+658	{} loc
+659	{} locs
+660	{} bij {}: stopt in {} s, {} in HO, volle rem. Nood: {} s, {}.
+661	{} bij {}: stopt in {} s, {} in HO, volle rem.
+662	{} bij {}: stopt in {} s, volle rem.
+664	{} niet verbonden

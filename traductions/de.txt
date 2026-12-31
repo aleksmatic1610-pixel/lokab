@@ -1,0 +1,518 @@
+0	{}: {} s bis {}.
+1	{}: wie vorher
+2	{}: Original zurück
+3	{} × {} Felder
+5	{} hat den Code vergessen.
+6	{} hat eine eigene Ansicht. Wähle sie oben in der Liste.
+7	{} hinzugefügt
+8	{} fährt diesen Zug. Übernimm zuerst die Steuerung.
+9	{} fährt. Übernehmen
+10	Letzte {} Sekunden
+11	{} wird {}
+12	{} fährt nie schneller als das, egal was befohlen wird. Ist sie schneller, bremst sie von selbst.
+13	{} eigene
+14	{} Personen online
+15	{} kann ohne Code rein und einen neuen wählen.
+16	{} von 7 Plätzen belegt
+17	{} verbunden
+19	{} entfernt
+20	{} Sekunden
+21	{} gelöscht
+22	{} gelöscht
+23	{} schickt dir {}
+25	{}, ohne Bild
+26	1, sehr lang
+28	10-mal schneller
+29	2-mal schneller
+31	20, sehr kurz
+32	5-mal schneller
+33	Rechts
+34	rechts im Bild
+36	Links
+37	links im Bild
+38	im Stand
+40	ab {} %
+41	ab 80 %
+42	Auch im Decoder einstellen, sonst reagiert die Lok vielleicht falsch.
+43	Beschleunigung
+44	Anfahren und Bremsen
+45	Beschleunigt
+46	Schneller
+47	Beschleunigen, halten
+48	Zubehör
+49	Aktiv
+50	Aktion
+51	Admin
+52	Adresse
+53	Adresse (1 bis 9999)
+54	Adresse {}
+57	Kurze Adresse: CV1 auf {}
+59	Lange Adresse: CV17 auf {}, CV18 auf {}
+60	Ansicht
+61	Originalansicht zurück
+62	Tempoanzeige
+63	Ansicht erhalten
+64	Ansichten
+65	Angezeigt bei vollem Fahrregler
+66	Hinzufügen
+67	Hinzufügen: {}
+68	{} hinzufügen
+69	Zum Bestand
+71	Zeit hinzufügen
+72	Lok hinzufügen
+73	Licht hinzufügen
+75	An, dann aus
+78	Abbrechen
+79	Änderungen verwerfen
+80	Aussehen
+81	Anruf, Sperre oder Wi-Fi weg
+82	Halt nach {} s
+83	Halt in
+84	Alle Züge anhalten
+85	Halt, volle Bremse
+86	Halte {} an, bevor du sie löschst.
+87	Halte zuerst deine Züge an.
+88	Halte die Lok an, bevor du die Richtung wechselst.
+89	Halte die Lok an, bevor du Adresse oder Typ änderst oder sie deaktivierst.
+90	hinten
+91	Hinten
+92	Kupplung
+93	Koppeln mit
+96	Noch keine Zeit notiert.
+97	Keiner, und das ist auch nicht nötig
+99	Keine
+100	Noch keine Schlagwörter.
+101	Kein Schlagwort an dieser Lok
+102	Keine Lok
+103	Keine passende Lok. Versuch eine andere Nummer oder ein anderes Schlagwort.
+104	heute um {}
+105	Auto
+107	Anderes Tempo
+108	Vorwärts
+109	Front der Lok
+110	Vorne und hinten
+111	mit {}
+112	Balken
+113	Tempobalken
+114	Willkommen
+115	Funktionsblock
+116	Hallo {}
+117	Ändere einen Wert: Hier siehst du alt und neu.
+118	Taste {} jeder Lok
+121	Führerstand
+122	Führerstand von {} ersetzt
+123	Führerstand der Lok
+124	Führerstand, {}
+126	Rundinstrument
+127	Rundtacho
+128	Führerstandinstrumente
+129	Dieses Konto wurde gelöscht.
+131	Das ist nicht der richtige Code.
+132	Der Name ist schon vergeben.
+133	Der Name ist schon vergeben. Tipp ihn in der Liste an oder wähle einen anderen.
+135	Dieses Fahrzeug hat keinen Motor.
+136	Zentrale {}
+138	Zentrale und Aussehen
+139	Zentrale nicht verbunden
+140	Diese Ansicht ist leer.
+141	Diese Ansicht hat kein STOP. Oben bleibt „Alles anhalten“.
+142	Dieses Gerät
+143	Diese Sendung ist beschädigt.
+145	Dieses Bild lässt sich nicht öffnen. Versuch ein JPEG oder PNG.
+146	Diese Lok ist allein auf dem Gleis
+147	Jeder bekommt eine Kopie. Ändert er sie, bleibt deine gleich.
+149	Zum Umbenennen einfach tippen. Löschen entfernt das Schlagwort von allen Loks.
+150	Ändern
+151	Ansicht wechseln
+152	Konto wechseln
+153	Lok wechseln, {}
+155	Kessel
+156	Suchen
+157	Ziffern
+159	Wähle zuerst deinen Namen
+160	Fahrzeituhr
+161	Runde stoppen
+162	Hell
+163	Glocke
+164	Code
+166	Code entfernt
+167	Code gespeichert
+168	Bedienelemente
+169	Bedienung und Einstellungen
+170	Wie die Lok
+173	Anfangen
+174	Bahngesellschaft
+175	Konten
+176	Zeigerinstrument
+177	Tachometer
+178	Fahren
+179	Fahren ohne auf den Bildschirm zu schauen
+180	fährt {}
+185	Verbindung
+187	Kopie erstellt: {}. Die Vorlage bleibt unverändert.
+188	Kopieren
+189	Kopieren und ändern
+190	Farbe
+191	Farbe des Fahrreglers
+192	Aus
+194	Strom abschalten
+195	Strom
+196	Gleisstrom
+197	Gleisspannung
+198	Kurve
+199	Tempokurve
+200	Fahrstufe {}
+201	Fahrstufe {}
+202	Stufen
+203	Stufen 0 bis 8
+204	Fahrstufen
+205	Erstellen
+207	Schlagwörter anlegen oder löschen
+209	Zylinder
+210	Von {}
+212	4 bis 8 Ziffern
+213	Decoder
+214	wird schon gezeigt
+218	Anfrage gesendet.
+219	Auf neuem Gerät abgefragt
+220	Manche Elemente sind zu klein für diese großen Felder.
+221	Sobald ein Admin deinen Code entfernt, kommst du ohne Code rein.
+223	Details
+224	Zwei Loks
+226	Gib die Höchstgeschwindigkeit an.
+227	Gib eine Gesellschaft oder Nummer an.
+228	Gib ein Tempo an.
+229	Daten
+230	Sanft
+231	Dauer (Sekunden)
+232	Querformat
+233	Hochformat
+236	Schreib deinen Namen.
+238	Löschen
+239	Zug- und Bremskraft
+240	Kraft und Bremse
+242	Bei Motorola geht die Adresse von 1 bis 255.
+243	Noch einmal
+244	Entfernen
+245	{} entfernen
+246	Einfarbigen Grund entfernen
+247	Code entfernen
+249	Namen speichern
+250	Datei speichern
+252	Gib eine Adresse von 1 bis 9999 ein
+253	Rein
+254	An {} gesendet
+255	Senden
+260	Schlagwörter
+261	Europa
+263	Nur F0
+264	Hersteller
+265	Lass zuerst die Lok fahren, dann komm zurück.
+268	Schließen
+269	Datei {} gespeichert
+270	Datei {} bereit
+271	Datei erhalten
+272	Funktionen
+273	Funktionen F0 bis F4
+274	Funktionen, {}
+275	Stärke der Beschleunigung
+276	Bremsstärke
+277	Stark
+278	Stark
+279	Bremse
+280	Bremse {} %
+281	Lokbremse
+282	Zugbremse
+284	Bremsen
+285	Notbremsung: Warte den Stillstand ab.
+286	Bremst
+287	Bremsen
+288	Bremsen, halten
+289	Güterzug Europa
+290	Güterzug US
+291	Lass mindestens ein Fahrzeug aktiv.
+292	Lass mindestens eine Lok im Bestand.
+293	Links oder rechts
+294	Zum Verschieben ziehen, Größe an der Ecke ändern.
+295	Kran
+296	Oben oder unten
+297	Echte Uhrzeit
+298	gestern um {}
+299	Uhr
+300	Offline
+301	Offline. Kommt bei der nächsten Verbindung an.
+302	Symbol
+304	Ein Name fehlt.
+305	Hier liegt schon ein Element.
+306	Bild
+307	Bilder
+309	Richtungsschalter
+310	Gast
+311	Code vergessen
+312	nie verbunden
+313	Anzeigen
+314	Horn
+315	km/h, geschätzt
+316	Die Adresse {} gehört schon {}.
+317	Die Adresse geht von 1 bis 9999.
+319	Ist die Zentrale eingeschaltet?
+321	Die Zentrale ist nicht verbunden. Öffne Verbindung.
+323	Die Lok soll bei Stufe 1 gerade so anfahren
+324	Die Lok wird nie schneller. 0 für kein Limit
+325	Beim ersten Mal
+326	Das Gleis ist stromlos
+328	Die Z21
+329	Sprache
+330	am {}.{}. um {}
+331	Der Code hat 4 bis 8 Ziffern.
+332	Am Gleis liegt noch Strom. Licht und Sound bleiben an.
+335	Der Bestand ist leer. Füg deine erste Lok hinzu.
+337	Das Pult hat 7 Plätze. Entferne zuerst eine Funktion.
+338	Einordnen in
+339	Der Raspberry
+341	Der Raspberry ruft {}…
+352	Leicht
+353	Langsam
+354	Langsam, mittel, schnell (1 bis 126)
+356	Die zwei Codes sind verschieden.
+357	Die Räder stehen auf der gestrichelten Linie. Zieh jedes Licht an seinen Platz.
+360	Führerstandhebel
+361	Hebel und Instrumente der Ansicht Führerstand
+362	Frei
+363	Tempolimit
+365	Lok und Gleis
+366	Lokomotive
+367	Betroffene Loks
+368	Modelllänge (mm)
+369	Vorbildlänge (m)
+370	Licht {}, {}
+373	Fahrregler
+374	Regler auf Stufe 4
+375	Regler auf Stufe 8
+376	Fahrregler
+377	Fahr- und Bremshebel
+378	Fahrschalter
+379	8-Stufen-Fahrschalter
+380	Rangieren
+384	Menü
+385	Stell zuerst die Richtung auf vorwärts oder rückwärts.
+386	Code setzen
+387	Modell
+388	Grundvorlage. Der Stift macht daraus deine Kopie.
+389	Decodermodell
+390	Grundvorlagen
+392	{} ändern
+393	Ansicht ändern
+394	Bestand ändern
+395	Minus und Plus
+396	Langsamer
+397	Mein Pult
+398	Auf dem Pult zeigen
+400	Motor
+401	Motorola: Adresse 1 bis 255, und {}.
+402	Mittel
+403	mph, geschätzt
+404	Stumm
+405	Nicht hinzufügen
+407	antwortet nicht
+408	Neutral
+410	Voller Name
+411	Name von F{}
+412	Name des Schlagworts
+414	Name gespeichert
+416	Name und kleines Bild
+417	Funktionsnamen
+418	Normal
+419	Notiere die Zeit für eine Anlagenrunde bei einem oder mehreren Tempos. Zwei gekoppelte Loks fahren dann gleich schnell, auch mit verschiedenen Motoren.
+420	Notizen
+421	Neu hier
+423	Neue Ansicht
+424	Neues Schlagwort
+425	Nummer
+426	Nummer, Bahn, Schlagwort
+429	{} öffnen
+432	Erhaltene Datei öffnen
+433	Leere Seite
+435	Bestand
+436	Teilen
+437	Teilen
+438	{} teilen
+439	Start mit
+440	Hier ist zu wenig Platz. Verkleinere oder entferne ein Element.
+443	Noch kein Konto
+445	nicht verbunden
+446	Zum Admin
+447	Zum Gast
+449	Beim Drücken
+450	Für eine Dauer
+451	Eigene
+452	Sonst hat noch niemand ein Konto.
+453	Licht
+454	Elemente platzieren
+455	Kein Platz mehr. Verkleinere oder entferne ein Element.
+456	Höher: Sie fährt träger an
+457	Höher: Sie hält später
+458	Schneller
+459	Gewicht (g)
+460	Dienstgewicht (t)
+461	Port
+462	Prozent
+463	Für alle Loks
+464	Für eine Lok Rücken an Rücken gekoppelt
+467	Kesseldruck
+468	Kesseldruck
+469	Bremsdruck
+470	Pult
+472	Wann das Licht angeht
+473	Vier Loks
+475	Wer fährt?
+476	Wer darf was
+477	Verlassen
+478	Was
+480	Schnell
+482	Mindestradius (mm)
+483	Erhalten
+484	Referenz
+485	Einstellungen
+486	CV-Werte
+488	Werte zurückgesetzt. Der alte Platz ist schon belegt.
+489	Funktionen einstellen
+490	Regler
+491	Dampfregler
+495	Löse zuerst die Notbremse.
+499	{} zurücksetzen
+500	Auf null setzen
+501	Original zurück
+503	Strom wieder an
+504	Umbenennen
+505	Zurück
+507	Entfernen
+508	Zurück
+511	Noch nichts.
+512	Noch nichts. Kopiere zum Start eine Grundvorlage.
+514	fährt {}
+515	Leuchtet in beide Richtungen
+516	Leuchtet bei Rückwärtsfahrt
+517	Leuchtet bei Vorwärtsfahrt
+518	Ohne
+519	Ohne Symbol
+520	Kein STOP auf dem Schirm
+521	Gesichert {}
+523	Abschnitte
+525	Richtung in Mehrfachtraktion umgekehrt
+528	Nur ein Admin kann Konten ändern oder löschen.
+529	Das kann nur ein Admin.
+530	Nur {}
+531	Wenn dieses Handy verschwindet
+533	Zugpfeife
+536	Dunkel
+537	Stabil
+538	STOP
+539	Lok-STOP
+540	Löschen
+541	auf diesem Gerät
+544	Bei deiner Z21 START bekäme jede andere Lok auf den Gleisen dieselben Werte.
+545	US-Rangierlok
+547	Größe
+548	Feldgröße
+549	Zeit (Sekunden)
+550	Rundenzeit
+551	Bremszeit
+552	Fertig
+553	Deine Ansichten
+554	Deine geänderten Führerstände
+556	Pfeife ziehen
+557	Titel
+558	Dein Code
+559	Dein Name
+560	Tipp deinen Namen an, um dein Setup zu laden.
+561	Zum Hinzufügen tippen
+562	Immer
+563	Runde fertig, bei {} s stoppen
+565	Alle Züge stehen
+566	Alles verwerfen
+567	Alles anhalten
+568	Alles ist wie beim Öffnen
+569	Alle
+571	Ganzer Bestand ({})
+572	Alle
+573	Alle Funktionen
+574	Zugkraft
+575	Zugkraft {} %
+576	Fahren und Bremsen
+578	Fahren, Bremse
+579	Zug
+580	Drei Tempos
+582	Du bist {}
+583	Du bist Admin.
+584	Du bist Gast.
+585	Du bist die erste Person, also wirst du Admin.
+586	Du bist der einzige Admin. Vergisst du deinen Code, muss er über die SD-Karte des Raspberry zurückgesetzt werden.
+587	Du bist allein im Netz
+588	Du änderst nur {}.
+589	Du kannst damit fahren, sie aber nicht ändern. Kopiere sie für eigene.
+591	Fahrzeugtyp
+593	Code mit 4 bis 8 Ziffern, wenn du willst
+594	Ein inaktives Fahrzeug bleibt im Bestand, fehlt aber in der Fahrliste
+595	Eine Funktion
+596	Eine Lok
+597	Notfall
+598	Wert {} ({})
+599	Dampf
+600	Dampf FR
+601	Dampf US
+602	Prüf die Gleise, dann schalte den Strom ein. Die Loks bleiben stehen.
+605	Tempo (1 bis 126)
+606	Nicht zu überschreitendes Tempo
+607	Anzeige bei Vollgas
+608	Mittleres Tempo
+609	Anfahrtempo
+610	Tempo der Lok
+611	Tempo in Ziffern
+612	Festes Tempo
+613	Höchsttempo
+614	Ansehen
+616	gesehen {}
+617	gestern gesehen
+619	Wagen
+620	Heim-Wi-Fi
+622	Stil
+623	Einheit
+624	Stärke
+625	Skala
+626	Teilung
+627	Anzeigedauer
+628	Form der Anzeige
+629	Maximum der Anzeige
+630	Tempo der Uhr
+631	Roter Bereich
+632	online
+633	Online
+634	verbunden
+635	{} ist Admin
+636	{} ist Gast
+637	{} zum Bestand hinzugefügt
+638	{} gespeichert
+640	Dieses Gerät erkennt dich von selbst. Deine Pulte folgen dir auf andere Geräte.
+642	Die Züge dieser Person stehen.
+643	mit Code
+644	inaktiv
+645	alle Loks
+646	vor {}
+647	{} pro s
+648	max. {}, im Lokblatt eingestellt
+649	max. {}
+650	{} unbekanntes Element ausgelassen.
+651	{} unbekannte Elemente ausgelassen.
+652	{} und {}
+653	{} von {} Feldern
+654	CV17, CV18 und CV29
+655	CV1 und CV29
+656	Teilen ({})
+657	Zug {}
+658	{} Lok
+659	{} Loks
+660	{} bei {}: Halt in {} s, {} in HO, volle Bremse. Notfall: {} s, {}.
+661	{} bei {}: Halt in {} s, {} in HO, volle Bremse.
+662	{} bei {}: Halt in {} s, volle Bremse.
+664	{} nicht verbunden

@@ -1,0 +1,518 @@
+0	{} : {} s pour monter à {}.
+1	{} : comme avant
+2	{} : origine remise
+3	{} × {} cases
+5	{} a oublié son code.
+6	{} a son propre affichage. Choisis-la dans la liste du haut.
+7	{} ajouté
+8	{} conduit ce train. Prends d’abord la conduite.
+9	{} conduit. Prendre la conduite
+10	{} dernières secondes
+11	{} devient {}
+12	{} ne dépasse pas cette vitesse, quelle que soit la commande. Si elle roule plus vite, elle freine toute seule.
+13	{} perso
+14	{} personnes en ligne
+15	{} peut entrer sans code et en choisir un nouveau.
+16	{} places prises sur 7
+17	{} reliée
+19	{} retiré
+20	{} secondes
+21	{} supprimé
+22	{} supprimée
+23	{} t’envoie {}
+25	{}, sans image
+26	1, très long
+28	10 fois plus vite
+29	2 fois plus vite
+31	20, très court
+32	5 fois plus vite
+33	À droite
+34	à droite de l’image
+36	À gauche
+37	à gauche de l’image
+38	à l’arrêt
+40	à partir de {} %
+41	à partir de 80 %
+42	À régler aussi dans le décodeur, sinon la loco peut mal réagir.
+43	Accélération
+44	Accélération et freinage
+45	Accélère
+46	Accélérer
+47	Accélérer, à maintenir
+48	Accessoire
+49	Actif
+50	Action
+51	Admin
+52	Adresse
+53	Adresse (1 à 9999)
+54	adresse {}
+57	Adresse courte : CV1 à {}
+59	Adresse longue : CV17 à {}, CV18 à {}
+60	Affichage
+61	Affichage d’origine remis
+62	Affichage de la vitesse
+63	Affichage reçu
+64	Affichages
+65	Affichée quand la manette est à fond
+66	Ajouter
+67	Ajouter : {}
+68	Ajouter {}
+69	Ajouter au parc
+71	Ajouter un temps
+72	Ajouter une loco
+73	Ajouter une lumière
+75	Allume, puis éteint
+78	Annuler
+79	Annuler mes modifs
+80	Apparence
+81	Appel, verrouillage ou Wi-Fi perdu
+82	arrêt après {} s
+83	Arrêt dans
+84	Arrêt de tous les trains
+85	Arrêt, frein à fond
+86	Arrête {} avant de la supprimer.
+87	Arrête d’abord tes trains.
+88	Arrête la loco avant de changer de sens.
+89	Arrête la loco avant de changer son adresse, son type ou de la désactiver.
+90	arrière
+91	Arrière
+92	Attelage
+93	Atteler avec
+96	Aucun temps noté.
+97	Aucun, et ce n’est pas obligatoire
+99	Aucune
+100	Aucune étiquette pour l’instant.
+101	Aucune étiquette sur cette loco
+102	Aucune loco
+103	Aucune loco ne correspond. Essaie un autre numéro ou une autre étiquette.
+104	aujourd’hui à {}
+105	Auto
+107	Autre vitesse
+108	Avant
+109	Avant de la loco
+110	Avant et arrière
+111	avec {}
+112	Barre
+113	Barre de vitesse
+114	Bienvenue
+115	Bloc de fonctions
+116	Bonjour {}
+117	Bouge un réglage : l’ancienne et la nouvelle valeur s’affichent ici.
+118	Bouton {} de chaque loco
+121	Cabine
+122	Cabine de {} remplacée
+123	Cabine de la loco
+124	Cabine, {}
+126	Cadran
+127	Cadran de vitesse
+128	Cadrans de cabine
+129	Ce compte a été supprimé.
+131	Ce n’est pas le bon code.
+132	Ce nom est déjà pris.
+133	Ce nom est déjà pris. Touche-le dans la liste, ou choisis-en un autre.
+135	Ce véhicule n’a pas de moteur.
+136	Centrale {}
+138	Centrale et apparence
+139	Centrale pas reliée
+140	Cet affichage est vide.
+141	Cet affichage n’a pas de STOP. Il reste « Tout arrêter » en haut.
+142	Cet appareil
+143	Cet envoi est abîmé.
+145	Cette image ne s’ouvre pas. Essaie un JPEG ou un PNG.
+146	Cette loco est seule sur la voie
+147	Chacun reçoit une copie. S’il la modifie, la tienne ne change pas.
+149	Change un nom en l’écrivant. Supprimer une étiquette l’enlève de toutes les locos.
+150	Changer
+151	Changer d’affichage
+152	Changer de compte
+153	Changer de loco, {}
+155	Chaudière
+156	Chercher
+157	Chiffres
+159	Choisis ton nom d’abord
+160	Chrono de marche
+161	Chronométrer un tour
+162	Clair
+163	Cloche
+164	Code
+166	Code enlevé
+167	Code enregistré
+168	Commandes
+169	Commandes et réglages
+170	Comme la loco
+173	Commencer
+174	Compagnie, chemin de fer
+175	Comptes
+176	Compteur à aiguille
+177	Compteur de vitesse
+178	Conduire
+179	Conduire sans regarder l’écran
+180	conduit {}
+185	Connexion
+187	Copie créée : {}. Le modèle reste intact.
+188	Copier
+189	Copier et modifier
+190	Couleur
+191	Couleur de la manette
+192	Coupé
+194	Couper le courant
+195	Courant
+196	Courant de la voie
+197	Courant sur la voie
+198	Courbe
+199	Courbe de vitesse
+200	cran {}
+201	Cran {}
+202	Crans
+203	Crans 0 à 8
+204	Crans de marche
+205	Créer
+207	Créer ou supprimer des étiquettes
+209	Cylindres
+210	De {}
+212	De 4 à 8 chiffres
+213	Décodeur
+214	déjà affichée
+218	Demande envoyée.
+219	Demandé sur un nouvel appareil
+220	Des commandes sont trop petites pour ces grandes cases.
+221	Dès qu’un admin enlève ton code, tu peux entrer sans code.
+223	Détails
+224	Deux locos
+226	Donne la vitesse maximale.
+227	Donne une compagnie ou un numéro.
+228	Donne une vitesse.
+229	Données
+230	Douce
+231	Durée (secondes)
+232	Écran horizontal
+233	Écran vertical
+236	Écris ton nom.
+238	Effacer
+239	Effort de traction et de freinage
+240	Effort et freinage
+242	En Motorola, l’adresse va de 1 à 255.
+243	Encore une fois
+244	Enlever
+245	Enlever {}
+246	Enlever le fond uni
+247	Enlever son code
+249	Enregistrer le nom
+250	Enregistrer un fichier
+252	Entre une adresse de 1 à 9999
+253	Entrer
+254	Envoyé à {}
+255	Envoyer
+260	Étiquettes
+261	Europe
+263	F0 seulement
+264	Fabricant
+265	Fais d’abord rouler la loco, puis reviens ici.
+268	Fermer
+269	Fichier {} enregistré
+270	Fichier {} prêt
+271	Fichier reçu
+272	Fonctions
+273	fonctions F0 à F4
+274	Fonctions, {}
+275	Force de l’accélération
+276	Force du frein
+277	Fort
+278	Forte
+279	Frein
+280	Frein {} %
+281	Frein de la loco
+282	Frein du train
+284	Freinage
+285	Freinage d’urgence : attends l’arrêt complet.
+286	Freine
+287	Freiner
+288	Freiner, à maintenir
+289	Fret Europe
+290	Fret US
+291	Garde au moins un véhicule actif.
+292	Garde au moins une loco dans le parc.
+293	Gauche ou droite
+294	Glisse-la pour la déplacer, tire son coin pour changer sa taille.
+295	Grue
+296	Haut ou bas
+297	Heure réelle
+298	hier à {}
+299	Horloge
+300	Hors ligne
+301	Hors ligne. Arrivera à sa prochaine connexion.
+302	Icône
+304	Il faut un nom.
+305	Il y a déjà une commande à cet endroit.
+306	Image
+307	Images
+309	Inverseur de marche
+310	Invité
+311	J’ai oublié mon code
+312	jamais connecté
+313	Jauges
+314	Klaxon
+315	km/h, estimés
+316	L’adresse {} est déjà celle de {}.
+317	L’adresse va de 1 à 9999.
+319	La centrale est-elle allumée ?
+321	La centrale n’est pas reliée. Ouvre Connexion.
+323	La loco doit juste avancer au premier pas
+324	La loco ne la dépasse jamais. 0 pour aucune limite
+325	La première fois
+326	La voie est sans courant
+328	La Z21
+329	Langue
+330	le {}/{} à {}
+331	Le code a 4 à 8 chiffres.
+332	Le courant est encore sur la voie. Les phares et les sons restent allumés.
+335	Le parc est vide. Ajoute ta première loco.
+337	Le pupitre a 7 places. Retire d’abord une fonction.
+338	Le ranger dans
+339	Le Raspberry
+341	Le Raspberry appelle {}…
+352	Léger
+353	Lent
+354	Lent, moyen, rapide (1 à 126)
+356	Les deux codes sont différents.
+357	Les roues vont sur la ligne pointillée. Glisse chaque lumière à sa place.
+360	Leviers de cabine
+361	Leviers et cadrans de l’affichage Cabine
+362	Libre
+363	Limite de vitesse
+365	Loco et voie
+366	Locomotive
+367	Locos concernées
+368	Longueur du modèle (mm)
+369	Longueur réelle (m)
+370	Lumière {}, {}
+373	Manette
+374	Manette au cran 4
+375	Manette au cran 8
+376	Manette de vitesse
+377	Manette traction et frein
+378	Manipulateur
+379	Manipulateur 8 crans
+380	Manœuvre
+384	Menu
+385	Mets d’abord l’inverseur sur avant ou arrière.
+386	Mettre un code
+387	Modèle
+388	Modèle de base. Le crayon en fait une copie à toi.
+389	Modèle du décodeur
+390	Modèles de base
+392	Modifier {}
+393	Modifier cet affichage
+394	Modifier le parc
+395	Moins et plus
+396	Moins vite
+397	Mon pupitre
+398	Montrer sur le pupitre
+400	Moteur
+401	Motorola : adresse de 1 à 255, et {}.
+402	Moyen
+403	mph, estimés
+404	Muet
+405	Ne pas ajouter
+407	ne répond pas
+408	Neutre
+410	Nom complet
+411	Nom de F{}
+412	Nom de l’étiquette
+414	Nom enregistré
+416	Nom et petite image
+417	Noms des fonctions
+418	Normale
+419	Note le temps d’un tour de réseau à une ou plusieurs vitesses. Deux locos attelées roulent alors à la même allure, même si leurs moteurs sont différents.
+420	Notes
+421	Nouveau ici
+423	Nouvel affichage
+424	Nouvelle étiquette
+425	Numéro
+426	Numéro, compagnie, étiquette
+429	Ouvrir {}
+432	Ouvrir un fichier reçu
+433	Page vide
+435	Parc
+436	Partage
+437	Partager
+438	Partager {}
+439	Partir de
+440	Pas assez de place ici. Réduis ou enlève une commande.
+443	Pas encore de compte
+445	pas reliée
+446	Passer admin
+447	Passer invité
+449	Pendant l’appui
+450	Pendant une durée
+451	Perso
+452	Personne d’autre n’a de compte pour l’instant.
+453	Phares
+454	Placer des commandes
+455	Plus de place. Réduis ou enlève une commande.
+456	Plus haut, elle démarre plus lentement
+457	Plus haut, elle s’arrête plus loin
+458	Plus vite
+459	Poids (g)
+460	Poids en service (t)
+461	Port
+462	Pour cent
+463	Pour toutes les locos
+464	Pour une loco attelée dos à dos
+467	Pression de chaudière
+468	Pression de la chaudière
+469	Pression des freins
+470	Pupitre
+472	Quand la lumière s’allume
+473	Quatre locos
+475	Qui conduit ?
+476	Qui peut faire quoi
+477	Quitter
+478	Quoi
+480	Rapide
+482	Rayon minimum (mm)
+483	Reçu
+484	Référence
+485	Réglages
+486	Réglages CV
+488	Réglages remis. Son ancienne place est déjà prise.
+489	Régler les fonctions
+490	Régulateur
+491	Régulateur vapeur
+495	Relâche d’abord le frein d’urgence.
+499	Remettre {}
+500	Remettre à zéro
+501	Remettre d’origine
+503	Remettre le courant
+504	Renommer
+505	Reprendre
+507	Retirer
+508	Retour
+511	Rien pour l’instant.
+512	Rien pour l’instant. Copie un modèle de base pour commencer.
+514	roule à {}
+515	S’allume dans les deux sens
+516	S’allume en marche arrière
+517	S’allume en marche avant
+518	Sans
+519	Sans icône
+520	Sans STOP à l’écran
+521	Sauvegardée {}
+523	Sections
+525	Sens inversé en unité multiple
+528	Seul un admin peut changer ou supprimer les comptes.
+529	Seul un admin peut faire ça.
+530	Seulement {}
+531	Si ce téléphone disparaît
+533	Sifflet à tirer
+536	Sombre
+537	Stable
+538	STOP
+539	STOP de la loco
+540	Supprimer
+541	sur cet appareil
+544	Sur ta Z21 START, toute autre loco posée sur les rails recevrait les mêmes réglages.
+545	Switcher US
+547	Taille
+548	Taille des cases
+549	Temps (secondes)
+550	Temps au tour
+551	Temps de freinage
+552	Terminé
+553	Tes affichages
+554	Tes cabines modifiées
+556	Tirer le sifflet
+557	Titre
+558	Ton code
+559	Ton nom
+560	Touche ton nom pour retrouver ta config.
+561	Toucher pour ajouter
+562	Toujours
+563	Tour fini, arrêter à {} s
+565	Tous les trains sont arrêtés
+566	Tout annuler
+567	Tout arrêter
+568	Tout est comme à l’ouverture
+569	Tout le monde
+571	Tout le parc ({})
+572	Toutes
+573	Toutes les fonctions
+574	Traction
+575	Traction {} %
+576	Traction et frein
+578	Traction, frein
+579	Train
+580	Trois vitesses
+582	Tu es {}
+583	Tu es admin.
+584	Tu es invité.
+585	Tu es la première personne, donc tu seras l’admin.
+586	Tu es le seul admin. Si tu oublies ton code, il faudra le remettre à zéro depuis la carte SD du Raspberry.
+587	Tu es seul sur le réseau
+588	Tu modifies seulement {}.
+589	Tu peux conduire avec, mais pas les changer. Copie-les pour faire les tiens.
+591	Type de véhicule
+593	Un code de 4 à 8 chiffres, si tu veux
+594	Un véhicule inactif reste au parc, mais pas dans la liste de conduite
+595	Une fonction
+596	Une loco
+597	Urgence
+598	Valeur {} ({})
+599	Vapeur
+600	Vapeur FR
+601	Vapeur US
+602	Vérifie les rails, puis remets le courant. Les locos resteront à l’arrêt.
+605	Vitesse (1 à 126)
+606	Vitesse à ne pas dépasser
+607	Vitesse affichée à fond
+608	Vitesse au milieu
+609	Vitesse de départ
+610	Vitesse de la loco
+611	Vitesse en chiffres
+612	Vitesse imposée
+613	Vitesse maximale
+614	Voir
+616	vu {}
+617	vu hier
+619	Wagon
+620	Wi-Fi de la maison
+622	Style
+623	Unité
+624	Force
+625	Échelle
+626	Graduations
+627	Durée affichée
+628	Forme de la jauge
+629	Maximum de la jauge
+630	Vitesse de l’heure
+631	Zone rouge
+632	en ligne
+633	En ligne
+634	reliée
+635	{} est admin
+636	{} est invité
+637	{} ajoutée au parc
+638	{} enregistrée
+640	Cet appareil te reconnaît tout seul. Tes pupitres te suivent sur tes autres appareils.
+642	Ses trains sont arrêtés.
+643	avec un code
+644	inactive
+645	toutes les locos
+646	avant {}
+647	{} par s
+648	{} au plus, réglé dans la fiche
+649	{} au plus
+650	{} commande inconnue laissée de côté.
+651	{} commandes inconnues laissées de côté.
+652	{} et {}
+653	{} sur {} cases
+654	CV17, CV18 et CV29
+655	CV1 et CV29
+656	Partage ({})
+657	Train {}
+658	{} loco
+659	{} locos
+660	{} à {} : arrêt en {} s, {} en HO, frein à fond. Urgence : {} s, {}.
+661	{} à {} : arrêt en {} s, {} en HO, frein à fond.
+662	{} à {} : arrêt en {} s, frein à fond.
+664	{} pas reliée

@@ -1,0 +1,18 @@
+#cloud-config
+# Lokab OS. Read at first start only. Login: lokab, password: Trains
+manage_resolv_conf: false
+hostname: "lokab"
+manage_etc_hosts: true
+timezone: "Europe/Paris"
+keyboard:
+  model: pc105
+  layout: "us"
+user:
+  name: "lokab"
+  shell: /bin/bash
+  lock_passwd: false
+  passwd: "@HACHE@"
+  sudo: null
+ssh_pwauth: true
+runcmd:
+  - [ bash, /boot/firmware/lokab/premier.sh ]

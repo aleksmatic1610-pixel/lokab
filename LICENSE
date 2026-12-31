@@ -1,0 +1,82 @@
+LOKAB LICENCE, version 1.0 (31 December 2026)
+Copyright (c) 2026 aleksmatic1610-pixel (https://github.com/aleksmatic1610-pixel/lokab)
+
+In this text, "Lokab" means the source code, the update files, the SD card
+images and the documentation published by the author, in whole or in part.
+"The author" is the copyright holder named above.
+
+YOU MAY, free of charge:
+1. download, install and use Lokab for yourself, at home or in your club,
+   for non-commercial purposes;
+2. read the code and change it for that same use;
+3. propose your changes to the author, including through a fork made on GitHub
+   for that purpose.
+
+YOU MAY NOT, without the author's written permission:
+1. republish, share or distribute Lokab, changed or not, in any form;
+2. sell it, rent it, or include it in a product or a paid service, including a
+   Raspberry Pi or an SD card sold with Lokab on it;
+3. remove this licence or the author's name.
+
+You may freely share the link to the author's page.
+
+CHANGES YOU PROPOSE. By proposing a change to the author, you confirm that you
+have the right to do so, and you allow the author, for free and permanently, to
+use, change, publish and sell it as part of Lokab, under any licence.
+
+THE AUTHOR keeps all other rights, including the right to sell Lokab or to
+publish it under another licence. If you break these rules, your permission ends.
+
+OTHER PEOPLE'S WORK. The Barlow fonts (pi/polices, SIL Open Font License 1.1)
+and, in the SD card images, Raspberry Pi OS and its programs keep their own
+licences. Nothing here restricts the rights those licences give you.
+
+NO WARRANTY. Lokab is provided "as is", without warranty of any kind. To the
+extent the law allows, the author is not liable for any damage, including to
+trains, decoders or command stations, arising from its use.
+
+If the two texts differ, the French one prevails.
+
+------------------------------------------------------------------------------
+
+LICENCE LOKAB, version 1.0 (31 décembre 2026)
+Copyright (c) 2026 aleksmatic1610-pixel (https://github.com/aleksmatic1610-pixel/lokab)
+
+Dans ce texte, « Lokab » désigne le code source, les fichiers de mise à jour,
+les images pour carte SD et la documentation publiés par l'auteur, en tout ou
+en partie. « L'auteur » est le titulaire des droits nommé ci-dessus.
+
+TU PEUX, gratuitement :
+1. télécharger, installer et utiliser Lokab pour toi, chez toi ou dans ton club,
+   sans but commercial ;
+2. lire le code et le modifier pour ce même usage ;
+3. proposer tes modifications à l'auteur, y compris par une copie (« fork »)
+   faite sur GitHub dans ce but.
+
+TU NE PEUX PAS, sans l'accord écrit de l'auteur :
+1. republier, partager ou distribuer Lokab, modifié ou non, sous quelque forme
+   que ce soit ;
+2. le vendre, le louer, ou l'inclure dans un produit ou un service payant, y
+   compris un Raspberry Pi ou une carte SD vendus avec Lokab dessus ;
+3. retirer cette licence ou le nom de l'auteur.
+
+Tu peux librement partager le lien vers la page de l'auteur.
+
+MODIFICATIONS PROPOSÉES. En proposant une modification à l'auteur, tu confirmes
+en avoir le droit, et tu l'autorises, gratuitement et sans limite de durée, à
+l'utiliser, la modifier, la publier et la vendre dans Lokab, sous toute licence.
+
+L'AUTEUR garde tous les autres droits, dont celui de vendre Lokab ou de le
+publier sous une autre licence. Si tu ne respectes pas ces règles, ton
+autorisation prend fin.
+
+TRAVAIL D'AUTRES PERSONNES. Les polices Barlow (pi/polices, SIL Open Font
+License 1.1) et, dans les images pour carte SD, Raspberry Pi OS et ses
+programmes gardent leurs propres licences. Rien ici ne limite les droits
+qu'elles te donnent.
+
+SANS GARANTIE. Lokab est fourni « tel quel », sans aucune garantie. Dans les
+limites permises par la loi, l'auteur n'est pas responsable des dommages liés à
+son utilisation, y compris aux trains, aux décodeurs ou aux centrales.
+
+Si les deux textes diffèrent, le texte français fait foi.

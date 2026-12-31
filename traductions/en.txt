@@ -1,0 +1,518 @@
+0	{}: {} s to reach {}.
+1	{}: as before
+2	{}: default restored
+3	{} × {} squares
+5	{} forgot their code.
+6	{} has its own screen. Pick the loco in the list at the top.
+7	{} added
+8	{} is driving this train. Take control first.
+9	{} is driving. Take control
+10	last {} seconds
+11	{} becomes {}
+12	{} never goes over this speed, whatever the command. If it runs faster, it brakes by itself.
+13	{} custom
+14	{} people online
+15	{} can get in without a code and pick a new one.
+16	{} of 7 slots used
+17	{} connected
+19	{} removed
+20	{} seconds
+21	{} deleted
+22	{} deleted
+23	{} sends you {}
+25	{}, no image
+26	1, very long
+28	10 times faster
+29	2 times faster
+31	20, very short
+32	5 times faster
+33	To the right
+34	to the right of the image
+36	To the left
+37	to the left of the image
+38	stopped
+40	from {}%
+41	from 80%
+42	Set this in the decoder too, or the loco may misbehave.
+43	Acceleration
+44	Acceleration and braking
+45	Speeding up
+46	Speed up
+47	Speed up, hold down
+48	Accessory
+49	Active
+50	Action
+51	Admin
+52	Address
+53	Address (1 to 9999)
+54	address {}
+57	Short address: CV1 = {}
+59	Long address: CV17 = {}, CV18 = {}
+60	Screen
+61	Default screen restored
+62	Speed display
+63	Screen received
+64	Screens
+65	Shown when the throttle is fully open
+66	Add
+67	Add: {}
+68	Add {}
+69	Add to roster
+71	Add a time
+72	Add a loco
+73	Add a light
+75	Turns on, then off
+78	Cancel
+79	Undo my changes
+80	Appearance
+81	Phone call, screen lock or Wi-Fi lost
+82	stops after {} s
+83	Stop in
+84	All trains stopping
+85	Stop, full brake
+86	Stop {} before deleting it.
+87	Stop your trains first.
+88	Stop the loco before changing direction.
+89	Stop the loco before changing its address or type, or disabling it.
+90	reverse
+91	Reverse
+92	Coupler
+93	Consist with
+96	No times recorded.
+97	None, and it’s optional
+99	None
+100	No tags yet.
+101	No tags on this loco
+102	No loco
+103	No loco matches. Try another number or tag.
+104	today at {}
+105	Auto
+107	Other speed
+108	Forward
+109	Front of the loco
+110	Front and rear
+111	with {}
+112	Bar
+113	Speed bar
+114	Welcome
+115	Function block
+116	Hello {}
+117	Change a setting: the old and new values show up here.
+118	Button {} on each loco
+121	Cab
+122	{} cab replaced
+123	Loco cab
+124	Cab, {}
+126	Dial
+127	Speed dial
+128	Cab gauges
+129	This account has been deleted.
+131	That’s not the right code.
+132	This name is taken.
+133	This name is taken. Tap it in the list, or pick another one.
+135	This vehicle has no motor.
+136	{} command station
+138	Station and appearance
+139	Station not connected
+140	This screen is empty.
+141	This screen has no STOP. “Stop all” is still at the top.
+142	This device
+143	This upload is damaged.
+145	This image won’t open. Try a JPEG or a PNG.
+146	This loco is alone on the track
+147	Everyone gets a copy. If they change it, yours stays the same.
+149	Rename by typing. Deleting a tag removes it from all locos.
+150	Change
+151	Switch screen
+152	Switch account
+153	Switch loco, {}
+155	Boiler
+156	Search
+157	Digits
+159	Pick your name first
+160	Running timer
+161	Time a lap
+162	Light
+163	Bell
+164	Code
+166	Code removed
+167	Code saved
+168	Controls
+169	Controls and settings
+170	Same as the loco
+173	Start
+174	Company, railway
+175	Accounts
+176	Needle gauge
+177	Speedometer
+178	Drive
+179	Drive without looking at the screen
+180	driving {}
+185	Connection
+187	Copy created: {}. The template is unchanged.
+188	Copy
+189	Copy and edit
+190	Colour
+191	Throttle colour
+192	Off
+194	Cut power
+195	Power
+196	Track power
+197	Power on the track
+198	Curve
+199	Speed curve
+200	notch {}
+201	Notch {}
+202	Notches
+203	Notches 0 to 8
+204	Running notches
+205	Create
+207	Create or delete tags
+209	Cylinders
+210	From {}
+212	4 to 8 digits
+213	Decoder
+214	already shown
+218	Request sent.
+219	Asked for on a new device
+220	Some controls are too small for these large squares.
+221	Once an admin removes your code, you can get in without one.
+223	Details
+224	Two locos
+226	Enter the top speed.
+227	Enter a company or a number.
+228	Enter a speed.
+229	Data
+230	Gentle
+231	Duration (seconds)
+232	Landscape screen
+233	Portrait screen
+236	Type your name.
+238	Clear
+239	Tractive and braking effort
+240	Effort and braking
+242	In Motorola, addresses go from 1 to 255.
+243	Once more
+244	Remove
+245	Remove {}
+246	Remove plain background
+247	Remove their code
+249	Save name
+250	Save a file
+252	Enter an address from 1 to 9999
+253	Enter
+254	Sent to {}
+255	Send
+260	Tags
+261	Europe
+263	F0 only
+264	Manufacturer
+265	Run the loco first, then come back here.
+268	Close
+269	File {} saved
+270	File {} ready
+271	File received
+272	Functions
+273	functions F0 to F4
+274	Functions, {}
+275	Acceleration strength
+276	Brake strength
+277	Strong
+278	Strong
+279	Brake
+280	Brake {}%
+281	Loco brake
+282	Train brake
+284	Braking
+285	Emergency braking: wait for a full stop.
+286	Braking
+287	Brake
+288	Brake, hold down
+289	Europe freight
+290	US freight
+291	Keep at least one vehicle active.
+292	Keep at least one loco in the roster.
+293	Left or right
+294	Drag to move it, pull its corner to resize it.
+295	Crane
+296	Up or down
+297	Real time
+298	yesterday at {}
+299	Clock
+300	Offline
+301	Offline. It will arrive next time they connect.
+302	Icon
+304	A name is required.
+305	There’s already a control here.
+306	Image
+307	Images
+309	Reverser lever
+310	Guest
+311	I forgot my code
+312	never signed in
+313	Gauges
+314	Horn
+315	km/h, estimated
+316	Address {} already belongs to {}.
+317	Addresses go from 1 to 9999.
+319	Is the command station on?
+321	The command station isn’t connected. Open Connection.
+323	The loco should just creep at the first step
+324	The loco never goes over it. 0 for no limit
+325	The first time
+326	Track power is off
+328	Z21
+329	Language
+330	on {}/{} at {}
+331	The code has 4 to 8 digits.
+332	The track still has power. Lights and sounds stay on.
+335	The roster is empty. Add your first loco.
+337	The panel has 7 slots. Remove a function first.
+338	Put it in
+339	The Raspberry
+341	The Raspberry is calling {}…
+352	Light
+353	Slow
+354	Slow, medium, fast (1 to 126)
+356	The two codes don’t match.
+357	Wheels go on the dotted line. Drag each light into place.
+360	Cab levers
+361	Levers and gauges of the Cab screen
+362	Free
+363	Speed limit
+365	Loco and track
+366	Locomotive
+367	Locos affected
+368	Model length (mm)
+369	Real length (m)
+370	Light {}, {}
+373	Throttle
+374	Throttle at notch 4
+375	Throttle at notch 8
+376	Speed throttle
+377	Power and brake handle
+378	Controller
+379	8-notch controller
+380	Shunting
+384	Menu
+385	Set the reverser to forward or reverse first.
+386	Set a code
+387	Template
+388	Built-in template. The pencil makes your own copy.
+389	Decoder model
+390	Built-in templates
+392	Edit {}
+393	Edit this screen
+394	Edit roster
+395	Minus and plus
+396	Slower
+397	My panel
+398	Show on panel
+400	Motor
+401	Motorola: address from 1 to 255, and {}.
+402	Medium
+403	mph, estimated
+404	Muted
+405	Don’t add
+407	not responding
+408	Neutral
+410	Full name
+411	Name of F{}
+412	Tag name
+414	Name saved
+416	Name and small image
+417	Function names
+418	Normal
+419	Record the time of one lap of your layout at one or more speeds. Two consisted locos then run at the same pace, even with different motors.
+420	Notes
+421	New here
+423	New screen
+424	New tag
+425	Number
+426	Number, company, tag
+429	Open {}
+432	Open a received file
+433	Empty page
+435	Roster
+436	Sharing
+437	Share
+438	Share {}
+439	Start from
+440	Not enough room here. Shrink or remove a control.
+443	No account yet
+445	not connected
+446	Make admin
+447	Make guest
+449	While pressed
+450	For a set time
+451	Custom
+452	No one else has an account yet.
+453	Headlights
+454	Place controls
+455	No room left. Shrink or remove a control.
+456	Higher means a slower start
+457	Higher means a longer stop
+458	Faster
+459	Weight (g)
+460	Weight in service (t)
+461	Port
+462	Per cent
+463	For all locos
+464	For a loco coupled back to back
+467	Boiler pressure
+468	Boiler pressure
+469	Brake pressure
+470	Panel
+472	When the light is on
+473	Four locos
+475	Who’s driving?
+476	Who can do what
+477	Leave
+478	What
+480	Fast
+482	Minimum radius (mm)
+483	Received
+484	Reference
+485	Settings
+486	CV settings
+488	Settings restored. Its old spot is already taken.
+489	Set up functions
+490	Regulator
+491	Steam regulator
+495	Release the emergency brake first.
+499	Restore {}
+500	Reset
+501	Restore default
+503	Restore power
+504	Rename
+505	Resume
+507	Remove
+508	Back
+511	Nothing yet.
+512	Nothing yet. Copy a built-in template to start.
+514	running at {}
+515	On in both directions
+516	On in reverse
+517	On going forward
+518	None
+519	No icon
+520	No STOP on screen
+521	Saved {}
+523	Sections
+525	Direction reversed in consist
+528	Only an admin can change or delete accounts.
+529	Only an admin can do that.
+530	Only {}
+531	If this phone disappears
+533	Pull whistle
+536	Dark
+537	Stable
+538	STOP
+539	Loco STOP
+540	Delete
+541	on this device
+544	On your Z21 START, any other loco on the rails would get the same settings.
+545	US switcher
+547	Size
+548	Square size
+549	Time (seconds)
+550	Lap time
+551	Braking time
+552	Finished
+553	Your screens
+554	Your modified cabs
+556	Pull the whistle
+557	Title
+558	Your code
+559	Your name
+560	Tap your name to get your setup back.
+561	Tap to add
+562	Always
+563	Lap done, stop at {} s
+565	All trains are stopped
+566	Undo all
+567	Stop all
+568	Everything is as when opened
+569	Everyone
+571	Whole roster ({})
+572	All
+573	All functions
+574	Power
+575	Power {}%
+576	Power and brake
+578	Power, brake
+579	Train
+580	Three speeds
+582	You are {}
+583	You are an admin.
+584	You are a guest.
+585	You’re the first person, so you’ll be the admin.
+586	You’re the only admin. If you forget your code, it must be reset from the Raspberry’s SD card.
+587	You’re alone on the network
+588	You’re only changing {}.
+589	You can drive with them, but not change them. Copy them to make your own.
+591	Vehicle type
+593	A 4 to 8 digit code, if you like
+594	An inactive vehicle stays in the roster, but not in the driving list
+595	One function
+596	One loco
+597	Emergency
+598	Value {} ({})
+599	Steam
+600	French steam
+601	US steam
+602	Check the rails, then restore power. Locos will stay stopped.
+605	Speed (1 to 126)
+606	Speed not to exceed
+607	Speed shown at full throttle
+608	Mid speed
+609	Start speed
+610	Loco speed
+611	Speed in digits
+612	Imposed speed
+613	Top speed
+614	View
+616	seen {}
+617	seen yesterday
+619	Wagon
+620	Home Wi-Fi
+622	Style
+623	Unit
+624	Strength
+625	Scale
+626	Graduations
+627	Display time
+628	Gauge shape
+629	Gauge maximum
+630	Clock speed
+631	Red zone
+632	online
+633	Online
+634	connected
+635	{} is admin
+636	{} is a guest
+637	{} added to the roster
+638	{} saved
+640	This device recognises you by itself. Your panels follow you to your other devices.
+642	Their trains are stopped.
+643	with a code
+644	inactive
+645	all locos
+646	before {}
+647	{} per s
+648	{} max, set on the loco page
+649	{} max
+650	{} unknown control left out.
+651	{} unknown controls left out.
+652	{} and {}
+653	{} by {} squares
+654	CV17, CV18 and CV29
+655	CV1 and CV29
+656	Sharing ({})
+657	Train {}
+658	{} loco
+659	{} locos
+660	{} at {}: stops in {} s, {} in HO, full brake. Emergency: {} s, {}.
+661	{} at {}: stops in {} s, {} in HO, full brake.
+662	{} at {}: stops in {} s, full brake.
+664	{} not connected

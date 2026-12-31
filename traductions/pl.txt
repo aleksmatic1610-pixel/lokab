@@ -1,0 +1,518 @@
+0	{}: {} s do {}.
+1	{}: jak przedtem
+2	{}: oryginał wrócił
+3	{} × {} pól
+5	{}: kod zapomniany.
+6	{} ma własny widok. Wybierz z listy u góry.
+7	Dodano: {}
+8	{} prowadzi ten pociąg. Najpierw przejmij sterowanie.
+9	{} prowadzi. Przejmij
+10	Ostatnie {} sekund
+11	{} to teraz {}
+12	{} nie przekroczy tej prędkości, bez względu na polecenie. Gdy jedzie szybciej, sama hamuje.
+13	{} własne
+14	Osoby online: {}
+15	{} może wejść bez kodu i wybrać nowy.
+16	Zajęte miejsca: {} z 7
+17	{}: połączono
+19	Zabrano: {}
+20	{} sekund
+21	Usunięto: {}
+22	Usunięto: {}
+23	{} wysyła ci {}
+25	{}, bez obrazka
+26	1, bardzo długo
+28	10 razy szybciej
+29	2 razy szybciej
+31	20, bardzo krótko
+32	5 razy szybciej
+33	W prawo
+34	z prawej obrazka
+36	W lewo
+37	z lewej obrazka
+38	na postoju
+40	od {} %
+41	od 80 %
+42	Ustaw też w dekoderze, inaczej loko może źle reagować.
+43	Przyspieszanie
+44	Rozpęd i hamowanie
+45	Przyspiesza
+46	Przyspiesz
+47	Przyspiesz, trzymaj
+48	Akcesorium
+49	Aktywny
+50	Akcja
+51	Admin
+52	Adres
+53	Adres (1 do 9999)
+54	adres {}
+57	Adres krótki: CV1 na {}
+59	Adres długi: CV17 na {}, CV18 na {}
+60	Widok
+61	Przywrócono oryginalny widok
+62	Wyświetlanie prędkości
+63	Odebrano widok
+64	Widoki
+65	Widoczne przy manetce na maksa
+66	Dodaj
+67	Dodaj: {}
+68	Dodaj {}
+69	Dodaj do taboru
+71	Dodaj czas
+72	Dodaj loko
+73	Dodaj światło
+75	Włącz, potem wyłącz
+78	Anuluj
+79	Cofnij zmiany
+80	Wygląd
+81	Telefon, blokada lub brak Wi-Fi
+82	stop po {} s
+83	Stop za
+84	Stop wszystkich pociągów
+85	Stop, pełny hamulec
+86	Zatrzymaj {} przed usunięciem.
+87	Najpierw zatrzymaj swoje pociągi.
+88	Zatrzymaj loko przed zmianą kierunku.
+89	Zatrzymaj loko, zanim zmienisz adres, typ lub ją wyłączysz.
+90	tył
+91	Tył
+92	Sprzęg
+93	Sprzęgnij z
+96	Brak zapisanych czasów.
+97	Brak i nie jest potrzebny
+99	Brak
+100	Na razie brak etykiet.
+101	Ta loko nie ma etykiet
+102	Brak loko
+103	Żadna loko nie pasuje. Spróbuj inny numer lub etykietę.
+104	dzisiaj o {}
+105	Auto
+107	Inna prędkość
+108	Przód
+109	Przód loko
+110	Przód i tył
+111	z {}
+112	Pasek
+113	Pasek prędkości
+114	Witaj
+115	Blok funkcji
+116	Cześć, {}
+117	Zmień ustawienie: tu zobaczysz starą i nową wartość.
+118	Przycisk {} każdej loko
+121	Kabina
+122	Zastąpiono kabinę: {}
+123	Kabina loko
+124	Kabina, {}
+126	Zegar
+127	Zegar prędkości
+128	Zegary w kabinie
+129	To konto zostało usunięte.
+131	To nie ten kod.
+132	Ta nazwa jest zajęta.
+133	Ta nazwa jest zajęta. Dotknij jej na liście lub wybierz inną.
+135	Ten pojazd nie ma silnika.
+136	Centrala {}
+138	Centrala i wygląd
+139	Centrala niepołączona
+140	Ten widok jest pusty.
+141	Ten widok nie ma STOP. U góry zostaje „Zatrzymaj wszystko”.
+142	To urządzenie
+143	Ta przesyłka jest uszkodzona.
+145	Nie można otworzyć obrazka. Spróbuj JPEG lub PNG.
+146	Ta loko jest sama na torze
+147	Każdy dostaje kopię. Jego zmiany nie zmienią twojej.
+149	Wpisz, by zmienić nazwę. Usunięcie etykiety zdejmuje ją ze wszystkich loko.
+150	Zmień
+151	Zmień widok
+152	Zmień konto
+153	Zmień loko, {}
+155	Kocioł
+156	Szukaj
+157	Cyfry
+159	Najpierw wybierz swoje imię
+160	Stoper jazdy
+161	Zmierz okrążenie
+162	Jasny
+163	Dzwon
+164	Kod
+166	Kod usunięty
+167	Kod zapisany
+168	Sterowanie
+169	Sterowanie i ustawienia
+170	Jak loko
+173	Zacznij
+174	Przewoźnik, kolej
+175	Konta
+176	Wskaźnik ze strzałką
+177	Prędkościomierz
+178	Prowadź
+179	Jazda bez patrzenia na ekran
+180	prowadzi {}
+185	Połączenie
+187	Utworzono kopię: {}. Wzór bez zmian.
+188	Kopiuj
+189	Kopiuj i edytuj
+190	Kolor
+191	Kolor manetki
+192	Wył.
+194	Wyłącz prąd
+195	Prąd
+196	Prąd w torze
+197	Zasilanie toru
+198	Krzywa
+199	Krzywa prędkości
+200	stopień {}
+201	Stopień {}
+202	Stopnie
+203	Stopnie 0 do 8
+204	Stopnie jazdy
+205	Utwórz
+207	Tworzenie i usuwanie etykiet
+209	Cylindry
+210	Od: {}
+212	Od 4 do 8 cyfr
+213	Dekoder
+214	już widoczny
+218	Wysłano prośbę.
+219	Wymagany na nowym urządzeniu
+220	Niektóre elementy są za małe na tak duże pola.
+221	Gdy admin usunie twój kod, wejdziesz bez kodu.
+223	Szczegóły
+224	Dwie loko
+226	Podaj prędkość maksymalną.
+227	Podaj przewoźnika lub numer.
+228	Podaj prędkość.
+229	Dane
+230	Łagodnie
+231	Czas (sekundy)
+232	Ekran poziomy
+233	Ekran pionowy
+236	Wpisz swoje imię.
+238	Skasuj
+239	Siła pociągowa i hamowania
+240	Siła i hamowanie
+242	W Motoroli adres to 1 do 255.
+243	Jeszcze raz
+244	Usuń
+245	Usuń {}
+246	Usuń jednolite tło
+247	Usuń kod
+249	Zapisz nazwę
+250	Zapisz plik
+252	Wpisz adres od 1 do 9999
+253	Wejdź
+254	Wysłano do: {}
+255	Wyślij
+260	Etykiety
+261	Europa
+263	Tylko F0
+264	Producent
+265	Najpierw rusz loko, potem wróć tutaj.
+268	Zamknij
+269	Zapisano plik {}
+270	Plik {} gotowy
+271	Odebrano plik
+272	Funkcje
+273	funkcje F0 do F4
+274	Funkcje, {}
+275	Siła przyspieszania
+276	Siła hamowania
+277	Mocno
+278	Mocna
+279	Hamulec
+280	Hamulec {} %
+281	Hamulec loko
+282	Hamulec pociągu
+284	Hamowanie
+285	Hamowanie nagłe: poczekaj na zatrzymanie.
+286	Hamuje
+287	Hamuj
+288	Hamuj, trzymaj
+289	Towarowy Europa
+290	Towarowy USA
+291	Zostaw co najmniej jeden aktywny pojazd.
+292	Zostaw w taborze co najmniej jedną loko.
+293	W lewo lub prawo
+294	Przeciągnij, by przesunąć. Ciągnij róg, by zmienić rozmiar.
+295	Dźwig
+296	Góra lub dół
+297	Czas rzeczywisty
+298	wczoraj o {}
+299	Zegar
+300	Offline
+301	Offline. Dotrze przy następnym połączeniu.
+302	Ikona
+304	Potrzebna nazwa.
+305	W tym miejscu już coś jest.
+306	Obrazek
+307	Obrazki
+309	Nawrotnik jazdy
+310	Gość
+311	Nie pamiętam kodu
+312	nigdy
+313	Wskaźniki
+314	Syrena
+315	km/h, szacunkowo
+316	Adres {} ma już {}.
+317	Adres to 1 do 9999.
+319	Czy centrala jest włączona?
+321	Centrala niepołączona. Otwórz Połączenie.
+323	Na 1. stopniu loko ma ledwo ruszać
+324	Loko nigdy jej nie przekroczy. 0 to brak limitu
+325	Za pierwszym razem
+326	Tor bez prądu
+328	Z21
+329	Język
+330	{}.{} o {}
+331	Kod ma od 4 do 8 cyfr.
+332	W torze nadal jest prąd. Światła i dźwięki działają.
+335	Tabor jest pusty. Dodaj pierwszą loko.
+337	Pulpit ma 7 miejsc. Najpierw usuń jedną funkcję.
+338	Odłóż do
+339	Raspberry
+341	Raspberry wywołuje {}…
+352	Lekko
+353	Wolno
+354	Wolno, średnio, szybko (1 do 126)
+356	Kody się różnią.
+357	Koła stoją na linii przerywanej. Przeciągnij każde światło na miejsce.
+360	Dźwignie w kabinie
+361	Dźwignie i zegary widoku Kabina
+362	Wolne
+363	Limit prędkości
+365	Loko i tor
+366	Lokomotywa
+367	Których loko dotyczy
+368	Długość modelu (mm)
+369	Długość oryginału (m)
+370	Światło {}, {}
+373	Manetka
+374	Manetka na stopniu 4
+375	Manetka na stopniu 8
+376	Manetka prędkości
+377	Nastawnik jazdy i hamulca
+378	Zadajnik
+379	Zadajnik 8-stopniowy
+380	Manewry
+384	Menu
+385	Najpierw ustaw nawrotnik w przód lub w tył.
+386	Ustaw kod
+387	Model
+388	Wzór podstawowy. Ołówek zrobi twoją kopię.
+389	Model dekodera
+390	Wzory podstawowe
+392	Edytuj {}
+393	Edytuj ten widok
+394	Edytuj tabor
+395	Minus i plus
+396	Wolniej
+397	Mój pulpit
+398	Pokaż na pulpicie
+400	Silnik
+401	Motorola: adres od 1 do 255 i {}.
+402	Średnio
+403	mph, szacunkowo
+404	Cisza
+405	Nie dodawaj
+407	nie odpowiada
+408	Luz
+410	Pełna nazwa
+411	Nazwa F{}
+412	Nazwa etykiety
+414	Zapisano nazwę
+416	Nazwa i mały obrazek
+417	Nazwy funkcji
+418	Normalna
+419	Zapisz czas okrążenia makiety przy jednej lub kilku prędkościach. Dwie sprzęgnięte loko pojadą wtedy równo, nawet z różnymi silnikami.
+420	Notatki
+421	Nowa osoba
+423	Nowy widok
+424	Nowa etykieta
+425	Numer
+426	Numer, kolej, etykieta
+429	Otwórz {}
+432	Otwórz odebrany plik
+433	Pusta strona
+435	Tabor
+436	Udostępnianie
+437	Udostępnij
+438	Udostępnij {}
+439	Zacznij od
+440	Za mało miejsca. Zmniejsz lub usuń element.
+443	Brak konta
+445	niepołączona
+446	Daj admina
+447	Zrób gościem
+449	Podczas wciskania
+450	Przez chwilę
+451	Własne
+452	Nikt inny nie ma jeszcze konta.
+453	Światła
+454	Rozmieść elementy
+455	Brak miejsca. Zmniejsz lub usuń element.
+456	Więcej: wolniej rusza
+457	Więcej: dalej staje
+458	Szybciej
+459	Masa (g)
+460	Masa służbowa (t)
+461	Port
+462	Procent
+463	Dla wszystkich loko
+464	Dla loko sprzęgniętej tyłem do tyłu
+467	Ciśnienie w kotle
+468	Ciśnienie w kotle
+469	Ciśnienie hamulców
+470	Pulpit
+472	Kiedy świeci
+473	Cztery loko
+475	Kto prowadzi?
+476	Kto co może
+477	Wyjdź
+478	Co
+480	Szybko
+482	Minimalny promień (mm)
+483	Odebrane
+484	Symbol
+485	Ustawienia
+486	Ustawienia CV
+488	Przywrócono. Dawne miejsce jest już zajęte.
+489	Ustaw funkcje
+490	Przepustnica
+491	Przepustnica pary
+495	Najpierw zwolnij hamulec nagły.
+499	Przywróć {}
+500	Wyzeruj
+501	Przywróć oryginał
+503	Włącz prąd
+504	Zmień nazwę
+505	Wróć
+507	Zabierz
+508	Wstecz
+511	Na razie nic.
+512	Na razie nic. Na początek skopiuj wzór podstawowy.
+514	jedzie {}
+515	Świeci w obu kierunkach
+516	Świeci przy jeździe w tył
+517	Świeci przy jeździe w przód
+518	Bez
+519	Bez ikony
+520	Brak STOP na ekranie
+521	Zapisano {}
+523	Sekcje
+525	Odwrócony kierunek w trakcji wielokrotnej
+528	Tylko admin może zmieniać i usuwać konta.
+529	To może tylko admin.
+530	Tylko {}
+531	Jeśli ten telefon zniknie
+533	Gwizdek na linkę
+536	Ciemny
+537	Stabilny
+538	STOP
+539	STOP loko
+540	Usuń
+541	na tym urządzeniu
+544	Na twojej Z21 START każda inna loko na torach dostałaby te same ustawienia.
+545	Manewrowa USA
+547	Rozmiar
+548	Rozmiar pól
+549	Czas (sekundy)
+550	Czas okrążenia
+551	Czas hamowania
+552	Koniec
+553	Twoje widoki
+554	Twoje zmienione kabiny
+556	Pociągnij gwizdek
+557	Tytuł
+558	Twój kod
+559	Twoje imię
+560	Dotknij swojego imienia, by wczytać ustawienia.
+561	Dotknij, by dodać
+562	Zawsze
+563	Okrążenie gotowe, stop przy {} s
+565	Wszystkie pociągi stoją
+566	Cofnij wszystko
+567	Zatrzymaj wszystko
+568	Wszystko jak przy otwarciu
+569	Wszyscy
+571	Cały tabor ({})
+572	Wszystkie
+573	Wszystkie funkcje
+574	Ciąg
+575	Ciąg {} %
+576	Jazda i hamulec
+578	Jazda, hamulec
+579	Pociąg
+580	Trzy prędkości
+582	To ty: {}
+583	Jesteś adminem.
+584	Jesteś gościem.
+585	To pierwsze konto, więc będziesz adminem.
+586	Jesteś jedynym adminem. Jeśli zapomnisz kodu, trzeba go zresetować z karty SD w Raspberry.
+587	W sieci tylko ty
+588	Zmieniasz tylko {}.
+589	Możesz nimi jeździć, ale ich nie zmienisz. Skopiuj je, by zrobić własne.
+591	Typ pojazdu
+593	Kod od 4 do 8 cyfr, jeśli chcesz
+594	Nieaktywny pojazd zostaje w taborze, ale nie na liście jazdy
+595	Jedna funkcja
+596	Jedna loko
+597	Alarm
+598	Wartość {} ({})
+599	Para
+600	Parowóz FR
+601	Parowóz USA
+602	Sprawdź tory, potem włącz prąd. Loko będą stały.
+605	Prędkość (1 do 126)
+606	Prędkość nie do przekroczenia
+607	Wskazanie na maksa
+608	Prędkość w połowie
+609	Prędkość startowa
+610	Prędkość loko
+611	Prędkość cyframi
+612	Prędkość narzucona
+613	Prędkość maksymalna
+614	Zobacz
+616	ostatnio {}
+617	ostatnio wczoraj
+619	Wagon
+620	Domowe Wi-Fi
+622	Styl
+623	Jednostka
+624	Siła
+625	Skala
+626	Podziałka
+627	Czas na skali
+628	Kształt wskaźnika
+629	Maksimum wskaźnika
+630	Tempo zegara
+631	Czerwone pole
+632	online
+633	Online
+634	połączona
+635	{} ma teraz rolę: admin
+636	{} ma teraz rolę: gość
+637	{}: dodano do taboru
+638	Zapisano: {}
+640	To urządzenie samo cię rozpozna. Twoje pulpity idą za tobą na inne urządzenia.
+642	Pociągi tej osoby stoją.
+643	z kodem
+644	nieaktywna
+645	wszystkie loko
+646	przed {}
+647	{} na s
+648	maks. {}, ustawione w karcie loko
+649	maks. {}
+650	Pominięto nieznane elementy: {}.
+651	Pominięto nieznane elementy: {}.
+652	{} i {}
+653	{} na {} polach
+654	CV17, CV18 i CV29
+655	CV1 i CV29
+656	Udostępnianie ({})
+657	Pociąg {}
+658	{} loko
+659	{} loko
+660	{} przy {}: stop w {} s, {} w HO, pełny hamulec. Nagłe: {} s, {}.
+661	{} przy {}: stop w {} s, {} w HO, pełny hamulec.
+662	{} przy {}: stop w {} s, pełny hamulec.
+664	{}: brak połączenia

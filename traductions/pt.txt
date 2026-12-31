@@ -1,0 +1,518 @@
+0	{}: {} s para subir até {}.
+1	{}: como antes
+2	{}: valor original reposto
+3	{} × {} casas
+5	{} esqueceu o seu código.
+6	{} tem o seu próprio ecrã. Escolhe-a na lista de cima.
+7	{} adicionado
+8	{} conduz este comboio. Assume primeiro o comando.
+9	{} conduz. Assumir o comando
+10	últimos {} segundos
+11	{} passa a {}
+12	{} não passa desta velocidade, seja qual for o comando. Se for mais depressa, trava sozinha.
+13	{} próprio
+14	{} pessoas online
+15	{} pode entrar sem código e escolher um novo.
+16	{} lugares ocupados de 7
+17	{} ligada
+19	{} retirado
+20	{} segundos
+21	{} eliminado
+22	{} eliminada
+23	{} envia-te {}
+25	{}, sem imagem
+26	1, muito longo
+28	10 vezes mais rápido
+29	2 vezes mais rápido
+31	20, muito curto
+32	5 vezes mais rápido
+33	À direita
+34	à direita da imagem
+36	À esquerda
+37	à esquerda da imagem
+38	parada
+40	a partir de {} %
+41	a partir de 80 %
+42	Ajusta também no descodificador, senão a loco pode reagir mal.
+43	Aceleração
+44	Aceleração e travagem
+45	Acelera
+46	Acelerar
+47	Acelerar, manter
+48	Acessório
+49	Ativo
+50	Ação
+51	Admin
+52	Endereço
+53	Endereço (1 a 9999)
+54	endereço {}
+57	Endereço curto: CV1 a {}
+59	Endereço longo: CV17 a {}, CV18 a {}
+60	Ecrã
+61	Ecrã original reposto
+62	Indicação da velocidade
+63	Ecrã recebido
+64	Ecrãs
+65	Aparece com o acelerador no máximo
+66	Adicionar
+67	Adicionar: {}
+68	Adicionar {}
+69	Juntar ao parque
+71	Adicionar um tempo
+72	Adicionar uma loco
+73	Adicionar uma luz
+75	Acende e apaga
+78	Cancelar
+79	Anular as alterações
+80	Aspeto
+81	Chamada, bloqueio ou Wi-Fi perdido
+82	paragem após {} s
+83	Paragem em
+84	Paragem de todos os comboios
+85	Paragem, travão a fundo
+86	Para {} antes de a eliminares.
+87	Para primeiro os teus comboios.
+88	Para a loco antes de mudares de sentido.
+89	Para a loco antes de mudares o endereço ou o tipo, ou de a desativares.
+90	atrás
+91	Atrás
+92	Engate
+93	Acoplar com
+96	Nenhum tempo registado.
+97	Nenhum, e não é obrigatório
+99	Nenhuma
+100	Ainda não há etiquetas.
+101	Esta loco não tem etiquetas
+102	Nenhuma loco
+103	Nenhuma loco corresponde. Tenta outro número ou outra etiqueta.
+104	hoje às {}
+105	Auto
+107	Outra velocidade
+108	Frente
+109	Frente da loco
+110	À frente e atrás
+111	com {}
+112	Barra
+113	Barra de velocidade
+114	Bem-vindo
+115	Bloco de funções
+116	Olá, {}
+117	Mexe numa definição: o valor antigo e o novo aparecem aqui.
+118	Botão {} de cada loco
+121	Cabina
+122	Cabina de {} substituída
+123	Cabina da loco
+124	Cabina, {}
+126	Mostrador
+127	Mostrador de velocidade
+128	Mostradores da cabina
+129	Esta conta foi eliminada.
+131	O código não está certo.
+132	Este nome já existe.
+133	Este nome já existe. Toca nele na lista ou escolhe outro.
+135	Este veículo não tem motor.
+136	Central {}
+138	Central e aspeto
+139	Central não ligada
+140	Este ecrã está vazio.
+141	Este ecrã não tem STOP. Fica «Parar tudo» em cima.
+142	Este aparelho
+143	Este envio está danificado.
+145	Esta imagem não abre. Tenta um JPEG ou um PNG.
+146	Esta loco está sozinha na via
+147	Cada um recebe uma cópia. Se a alterar, a tua não muda.
+149	Muda um nome escrevendo-o. Eliminar uma etiqueta tira-a de todas as locos.
+150	Mudar
+151	Mudar de ecrã
+152	Mudar de conta
+153	Mudar de loco, {}
+155	Caldeira
+156	Procurar
+157	Números
+159	Escolhe primeiro o teu nome
+160	Cronómetro de marcha
+161	Cronometrar uma volta
+162	Claro
+163	Sino
+164	Código
+166	Código retirado
+167	Código guardado
+168	Comandos
+169	Comandos e definições
+170	Como a loco
+173	Começar
+174	Companhia ferroviária
+175	Contas
+176	Indicador de ponteiro
+177	Velocímetro
+178	Conduzir
+179	Conduzir sem olhar para o ecrã
+180	conduz {}
+185	Ligação
+187	Cópia criada: {}. O modelo fica intacto.
+188	Copiar
+189	Copiar e editar
+190	Cor
+191	Cor do acelerador
+192	Cortado
+194	Cortar corrente
+195	Corrente
+196	Corrente da via
+197	Corrente na via
+198	Curva
+199	Curva de velocidade
+200	ponto {}
+201	Ponto {}
+202	Pontos
+203	Pontos 0 a 8
+204	Pontos de marcha
+205	Criar
+207	Criar ou eliminar etiquetas
+209	Cilindros
+210	De {}
+212	De 4 a 8 algarismos
+213	Descodificador
+214	já no ecrã
+218	Pedido enviado.
+219	Pedido num aparelho novo
+220	Alguns comandos são pequenos demais para casas tão grandes.
+221	Assim que um admin retirar o teu código, podes entrar sem código.
+223	Detalhes
+224	Duas locos
+226	Indica a velocidade máxima.
+227	Indica uma companhia ou um número.
+228	Indica uma velocidade.
+229	Dados
+230	Suave
+231	Duração (segundos)
+232	Ecrã horizontal
+233	Ecrã vertical
+236	Escreve o teu nome.
+238	Apagar
+239	Esforço de tração e travagem
+240	Esforço e travão
+242	Em Motorola, o endereço vai de 1 a 255.
+243	Outra vez
+244	Tirar
+245	Tirar {}
+246	Tirar o fundo liso
+247	Tirar o código
+249	Guardar o nome
+250	Guardar um ficheiro
+252	Introduz um endereço de 1 a 9999
+253	Entrar
+254	Enviado a {}
+255	Enviar
+260	Etiquetas
+261	Europa
+263	Só F0
+264	Fabricante
+265	Faz primeiro andar a loco e depois volta aqui.
+268	Fechar
+269	Ficheiro {} guardado
+270	Ficheiro {} pronto
+271	Ficheiro recebido
+272	Funções
+273	funções F0 a F4
+274	Funções, {}
+275	Força da aceleração
+276	Força da travagem
+277	Forte
+278	Forte
+279	Travão
+280	Travão {} %
+281	Travão da loco
+282	Travão do comboio
+284	Travagem
+285	Travagem de emergência: espera pela paragem completa.
+286	Trava
+287	Travar
+288	Travar, manter
+289	Mercadorias Europa
+290	Mercadorias EUA
+291	Mantém pelo menos um veículo ativo.
+292	Mantém pelo menos uma loco no parque.
+293	Esquerda ou direita
+294	Arrasta-a para a mover, puxa o canto para mudar o tamanho.
+295	Grua
+296	Cima ou baixo
+297	Hora real
+298	ontem às {}
+299	Relógio
+300	Offline
+301	Offline. Chegará na próxima ligação.
+302	Ícone
+304	Falta um nome.
+305	Já há um comando nesse sítio.
+306	Imagem
+307	Imagens
+309	Inversor de marcha
+310	Convidado
+311	Esqueci o meu código
+312	nunca ligado
+313	Indicadores
+314	Buzina
+315	km/h, estimados
+316	O endereço {} já é o de {}.
+317	O endereço vai de 1 a 9999.
+319	A central está ligada?
+321	A central não está ligada. Abre Ligação.
+323	A loco deve apenas avançar no primeiro passo
+324	A loco nunca a ultrapassa. 0 para não haver limite
+325	A primeira vez
+326	A via está sem corrente
+328	A Z21
+329	Idioma
+330	a {}/{} às {}
+331	O código tem 4 a 8 algarismos.
+332	Ainda há corrente na via. As luzes e os sons continuam ligados.
+335	O parque está vazio. Adiciona a tua primeira loco.
+337	O pupitre tem 7 lugares. Retira primeiro uma função.
+338	Guardar em
+339	O Raspberry
+341	O Raspberry chama {}…
+352	Leve
+353	Lento
+354	Lento, médio, rápido (1 a 126)
+356	Os dois códigos são diferentes.
+357	As rodas ficam sobre a linha tracejada. Arrasta cada luz para o seu lugar.
+360	Alavancas da cabina
+361	Alavancas e mostradores do ecrã Cabina
+362	Livre
+363	Limite de velocidade
+365	Loco e via
+366	Locomotiva
+367	Locos abrangidas
+368	Comprimento do modelo (mm)
+369	Comprimento real (m)
+370	Luz {}, {}
+373	Acelerador
+374	Acelerador no ponto 4
+375	Acelerador no ponto 8
+376	Comando de velocidade
+377	Comando de tração e travão
+378	Manipulador
+379	Manipulador de 8 pontos
+380	Manobras
+384	Menu
+385	Põe primeiro o inversor em frente ou atrás.
+386	Definir um código
+387	Modelo
+388	Modelo base. O lápis cria uma cópia tua.
+389	Modelo do descodificador
+390	Modelos base
+392	Editar {}
+393	Editar este ecrã
+394	Editar o parque
+395	Menos e mais
+396	Mais lento
+397	O meu pupitre
+398	Mostrar no pupitre
+400	Motor
+401	Motorola: endereço de 1 a 255, e {}.
+402	Médio
+403	mph, estimadas
+404	Sem som
+405	Não adicionar
+407	não responde
+408	Neutro
+410	Nome completo
+411	Nome de F{}
+412	Nome da etiqueta
+414	Nome guardado
+416	Nome e imagem pequena
+417	Nomes das funções
+418	Normal
+419	Regista o tempo de uma volta à maqueta a uma ou várias velocidades. Assim, duas locos acopladas andam ao mesmo ritmo, mesmo com motores diferentes.
+420	Notas
+421	Sou novo aqui
+423	Novo ecrã
+424	Nova etiqueta
+425	Número
+426	Número, companhia, etiqueta
+429	Abrir {}
+432	Abrir um ficheiro recebido
+433	Página vazia
+435	Parque
+436	Partilha
+437	Partilhar
+438	Partilhar {}
+439	Partir de
+440	Não há espaço aqui. Reduz ou tira um comando.
+443	Ainda sem conta
+445	não ligada
+446	Tornar admin
+447	Tornar convidado
+449	Enquanto premido
+450	Durante um tempo
+451	Próprio
+452	Por agora, mais ninguém tem conta.
+453	Luzes
+454	Colocar comandos
+455	Já não há espaço. Reduz ou tira um comando.
+456	Quanto mais alto, mais devagar arranca
+457	Quanto mais alto, mais longe para
+458	Mais rápido
+459	Peso (g)
+460	Peso em serviço (t)
+461	Porta
+462	Por cento
+463	Para todas as locos
+464	Para uma loco acoplada costas com costas
+467	Pressão de caldeira
+468	Pressão da caldeira
+469	Pressão dos travões
+470	Pupitre
+472	Quando a luz acende
+473	Quatro locos
+475	Quem conduz?
+476	Quem pode fazer o quê
+477	Sair
+478	O quê
+480	Rápido
+482	Raio mínimo (mm)
+483	Recebido
+484	Referência
+485	Definições
+486	Definições CV
+488	Definições repostas. O lugar antigo já está ocupado.
+489	Ajustar as funções
+490	Regulador
+491	Regulador de vapor
+495	Solta primeiro o travão de emergência.
+499	Repor {}
+500	Pôr a zero
+501	Repor original
+503	Repor corrente
+504	Mudar o nome
+505	Retomar
+507	Retirar
+508	Voltar
+511	Nada por agora.
+512	Nada por agora. Copia um modelo base para começar.
+514	anda a {}
+515	Acende nos dois sentidos
+516	Acende em marcha-atrás
+517	Acende em marcha à frente
+518	Sem
+519	Sem ícone
+520	Sem STOP no ecrã
+521	Guardada {}
+523	Secções
+525	Sentido invertido em tração múltipla
+528	Só um admin pode mudar ou eliminar as contas.
+529	Só um admin pode fazer isso.
+530	Apenas {}
+531	Se este telemóvel desaparecer
+533	Apito de puxar
+536	Escuro
+537	Estável
+538	STOP
+539	STOP da loco
+540	Eliminar
+541	neste aparelho
+544	Na tua Z21 START, qualquer outra loco pousada nos carris receberia as mesmas definições.
+545	Manobras EUA
+547	Tamanho
+548	Tamanho das casas
+549	Tempo (segundos)
+550	Tempo por volta
+551	Tempo de travagem
+552	Concluído
+553	Os teus ecrãs
+554	As tuas cabinas alteradas
+556	Puxar o apito
+557	Título
+558	O teu código
+559	O teu nome
+560	Toca no teu nome para recuperar a tua config.
+561	Toca para adicionar
+562	Sempre
+563	Volta feita, parar aos {} s
+565	Todos os comboios estão parados
+566	Anular tudo
+567	Parar tudo
+568	Está tudo como na abertura
+569	Toda a gente
+571	Todo o parque ({})
+572	Todas
+573	Todas as funções
+574	Tração
+575	Tração {} %
+576	Tração e travão
+578	Tração, travão
+579	Comboio
+580	Três velocidades
+582	És {}
+583	És admin.
+584	És convidado.
+585	És a primeira pessoa, por isso serás o admin.
+586	És o único admin. Se esqueceres o código, terá de ser reposto a partir do cartão SD do Raspberry.
+587	Estás sozinho na rede
+588	Só alteras {}.
+589	Podes conduzir com eles, mas não alterá-los. Copia-os para fazeres os teus.
+591	Tipo de veículo
+593	Um código de 4 a 8 algarismos, se quiseres
+594	Um veículo inativo fica no parque, mas não na lista de condução
+595	Uma função
+596	Uma loco
+597	Emergência
+598	Valor {} ({})
+599	Vapor
+600	Vapor FR
+601	Vapor EUA
+602	Verifica os carris e depois repõe a corrente. As locos vão continuar paradas.
+605	Velocidade (1 a 126)
+606	Velocidade a não ultrapassar
+607	Velocidade mostrada no máximo
+608	Velocidade a meio
+609	Velocidade de arranque
+610	Velocidade da loco
+611	Velocidade em números
+612	Velocidade imposta
+613	Velocidade máxima
+614	Ver
+616	visto {}
+617	visto ontem
+619	Vagão
+620	Wi-Fi de casa
+622	Estilo
+623	Unidade
+624	Força
+625	Escala
+626	Graduações
+627	Duração mostrada
+628	Forma do indicador
+629	Máximo do indicador
+630	Velocidade do relógio
+631	Zona vermelha
+632	online
+633	Online
+634	ligada
+635	{} é admin
+636	{} é convidado
+637	{} adicionada ao parque
+638	{} guardada
+640	Este aparelho reconhece-te sozinho. Os teus pupitres seguem-te nos teus outros aparelhos.
+642	Os comboios dessa pessoa estão parados.
+643	com código
+644	inativa
+645	todas as locos
+646	antes de {}
+647	{} por s
+648	{} no máx., definido na ficha
+649	{} no máx.
+650	{} comando desconhecido ignorado.
+651	{} comandos desconhecidos ignorados.
+652	{} e {}
+653	{} de {} casas
+654	CV17, CV18 e CV29
+655	CV1 e CV29
+656	Partilha ({})
+657	Comboio {}
+658	{} loco
+659	{} locos
+660	{} a {}: para em {} s, {} em HO, travão a fundo. Emergência: {} s, {}.
+661	{} a {}: para em {} s, {} em HO, travão a fundo.
+662	{} a {}: para em {} s, travão a fundo.
+664	{} não ligada

@@ -1,0 +1,21 @@
+# Tout est ignoré, sauf ce qui est nommé ici : ni données, ni photos, ni sauvegardes, ni clé.
+/*
+!/.gitignore
+!/README.md
+!/LICENSE
+!/*.py
+!/version.txt
+!/depot.txt
+!/nouveautes.json
+!/outils/
+!/pi/
+!/traductions/
+!/maquette/
+/maquette/*
+!/maquette/index.html
+.DS_Store
+__pycache__/
+*.key
+*signature*
+*.img
+*.xz
