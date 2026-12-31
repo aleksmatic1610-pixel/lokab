@@ -156,6 +156,7 @@ class Page:
                 self.csp = CSP % " ".join(["'self'"] + [f"'sha256-{base64.b64encode(hashlib.sha256(x).digest()).decode()}'" for x in L])
                 # change à chaque nouvelle page : les appareils ouverts se rechargent d'eux-mêmes
                 self.version = hashlib.sha256(self.brut).hexdigest()[:12]
+                self.marque = '"' + self.version
                 self.s = (s.st_mtime_ns, s.st_size)
             return self
 
@@ -258,7 +259,15 @@ class Serveur(SimpleHTTPRequestHandler):
     def entree(self):
         p = page.lis()
         z = "gzip" in (self.headers.get("Accept-Encoding") or "")
+        # l'appareil a déjà cette page : on le lui dit au lieu de la renvoyer
+        marque = p.marque + ('-z"' if z else '"')
+        if marque in [m.strip().removeprefix("W/") for m in (self.headers.get("If-None-Match") or "").split(",")]:
+            self.send_response(304)
+            self.send_header("ETag", marque)
+            self.send_header("Vary", "Accept-Encoding")
+            return self.end_headers()
         self.send_response(200)
+        self.send_header("ETag", marque)
         self.send_header("Content-Type", "text/html; charset=utf-8")
         self.send_header("Vary", "Accept-Encoding")
         if z:
