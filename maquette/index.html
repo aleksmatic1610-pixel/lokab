@@ -51,7 +51,7 @@ main{flex:1;min-height:0;display:flex;flex-direction:column}
 #hors div{display:flex;align-items:center;gap:8px;background:var(--pup);border-radius:22px;padding:0 4px 0 14px;height:44px;flex:none;white-space:nowrap}
 #hors div button{height:36px;border-radius:18px;padding:0 13px;background:var(--stop);color:#fff;font-weight:600}
 
-.im{display:block;width:100%;aspect-ratio:3.6}.im img,.im svg{display:block;width:100%;height:100%;object-fit:contain;object-position:bottom}
+.im{display:block;width:100%;aspect-ratio:3.6}.im img,.im svg{display:block;width:100%;height:100%;object-fit:contain;object-position:bottom}.im.sans{background:var(--pup);border-radius:10px 10px 0 0}
 .loc{position:relative;width:min(100%,var(--lmax,100%));margin:0 auto;flex:none}
 .phare{position:absolute;width:44%;aspect-ratio:1;translate:-50% -50%;pointer-events:none;opacity:0;mix-blend-mode:screen;transition:opacity .25s;background:radial-gradient(closest-side,#fffbe6 0 5%,#ffe7a3b8 11%,#ffd76a42 34%,#ffd76a00)}
 [data-ton=clair] .phare{mix-blend-mode:normal;background:radial-gradient(closest-side,#fffef4 0 6%,#fff3b0d0 11%,#ffe06a55 28%,#ffe06a00)}
@@ -401,7 +401,6 @@ const esc=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt()+';');
 const CLE='poste-ho-3',uid=()=>Math.random().toString(36).slice(2,8);
 
 /* ---------- données ---------- */
-const CATS=['TGV','SD-40','C-415','EMD FP45','GP-18','GG1','Vapeur US','Vapeur FR','BB','CC','ALCO RS-11','EMD TYPE F','V200','Switcher US'];
 /* réglages repris de l'app Z21. vit = unité affichée, vmax = vitesse affichée à fond, tours = temps au tour pour les UM */
 const DEF={typ:'loco',cab:'die',actif:true,grue:false,vit:'cran',vmax:120,lim:0,dec:'DCC',crans:128,inv:false,rail:true,tours:[],fx:{},ff:{}};
 /* style de cabine : fret diesel, fret électrique, TGV ou vapeur, deviné par les étiquettes puis réglable dans la fiche */
@@ -456,7 +455,7 @@ const STK={},stock=(l,f)=>STK[l.cab+f]??={g:1,w:pose(MOD[GEN[l.cab]][f])};
 const CX={z21:{n:'Z21',h:'192.168.0.111',p:21105}},cx0=()=>({t:'z21',ok:false,w:3});
 /* comptes : moi = celui de cet appareil, cfg = ce que chacun garde pour lui */
 const co0=()=>({moi:null,L:[]});
-const depart=()=>{const s={v:9,h0:Date.now(),cab:{},cabL:{},etq:[...CATS],tf:[],L:structuredClone(BASE).map(complet),vue:'conduire',aff:null,slots:Array(4).fill('loco3'),sel:0,ton:'auto',main:'droite',lang:'en',delai:4,q:'',part:{quoi:'loco3',f:true,cv:true,img:true},jr:[],
+const depart=()=>{const s={v:9,h0:Date.now(),cab:{},cabL:{},etq:[],tf:[],L:structuredClone(BASE).map(complet),vue:'conduire',aff:null,slots:Array(4).fill('loco3'),sel:0,ton:'auto',main:'droite',lang:'en',delai:4,q:'',part:{quoi:'loco3',f:true,cv:true,img:true},jr:[],
   ecrans:[],ec:'m:Pupitre',cx:cx0(),co:co0()};
  s.r=Object.fromEntries(s.L.map(l=>[l.id,neuve(l)]));return s};
 let S=depart();
@@ -474,7 +473,10 @@ let sv;const garde=()=>{if(ed)majAn();clearTimeout(sv);sv=setTimeout(()=>{try{lo
 const ro=(xs,r)=>xs.map(x=>`<circle cx="${x}" cy="${174-r}" r="${r}"/>`).join('');
 const SIL={hood:`<path d="M46 126V68h92l8 9h296V56h72v36h52q12 2 13 14v20z"/><path d="M20 130h600v9H20zM255 139h132l-10 22H265z"/>${ro([78,142,206,436,500,564],15)}`,
  gg1:`<path d="M16 140q0-20 40-27l104-14q18-32 52-33h216q34 1 52 33l104 14q40 7 40 27z"/>${ro([62,96,544,578],10)}${ro([150,202,254,386,438,490],16)}`};
-const image=l=>{const p=l.photo||(l.img&&`locos/${l.img}.webp`);return `<span class="im">${p?`<img src="${esc(p)}" alt="${esc(nomL(l))}" draggable="false">`:`<svg viewBox="0 -4 640 178" role="img" aria-label="${esc(nomL(l))}, sans image"><g fill="var(--sil)"${l.nez<0?' transform="translate(640) scale(-1 1)"':''}>${SIL[l.sil||'hood']}</g></svg>`}</span>`};
+const dessin=l=>`<svg viewBox="0 -4 640 178" role="img" aria-label="${esc(nomL(l))}, sans image"><g fill="var(--sil)"${l.nez<0?' transform="translate(640) scale(-1 1)"':''}>${SIL[l.sil||'hood']}</g></svg>`;
+const image=l=>{const p=l.photo||(l.img&&`locos/${l.img}.webp`);return `<span class="im${p?'':' sans'}">${p?`<img src="${esc(p)}" alt="${esc(nomL(l))}" data-im="${esc(l.id||'')}" draggable="false">`:dessin(l)}</span>`};
+/* une photo qui n'est pas sur ce Raspberry : jamais l'image cassée du navigateur */
+document.addEventListener('error',e=>{const i=e.target;if(i.tagName!=='IMG'||i.dataset.im==null)return;const l=by(i.dataset.im);if(!l)return;const s=i.parentElement;s.classList.add('sans');s.innerHTML=dessin(l)},true);
 const phares=l=>l.lum.map(p=>`<i class="phare" data-ph="${p.s}" style="left:${p.x}%;top:${p.y}%"></i>`).join('');
 /* les rails qui défilent se cachent loco par loco, quand la photo a déjà les siens */
 const voie=l=>`<div class="voie${l.rail===false?' sansr':''}"></div>`;
@@ -891,7 +893,7 @@ function accL(){if(!recL)return;if(invite())return dire('Seul un admin peut fair
  recL=null;fermer();metT({trains:X,ids:new Map(X.map(x=>[x.id,x.n])),etq:[],env:true});repare();va(S.vue);garde();
  try{localStorage.setItem(CLE,JSON.stringify(S))}catch{defait();return dire('Trop de photos pour ce navigateur. Rien n’a changé.')}
  if(bo)repond(bo,'ok');dire(X.length>1?X.length+' locos ajoutées au parc':nomL(X[0].l)+' ajoutée au parc',()=>{defait();if(bo)repond(bo)})}
-const nomBar=()=>{const b=$('#quim'),m=moi();b.hidden=!m;if(m){$('b',b).textContent=m.n;b.setAttribute('aria-label','Comptes')}};
+const nomBar=()=>{const b=$('#quim'),m=moi();b.hidden=!m;if(m){$('b',b).textContent=m.n;b.setAttribute('aria-label','Comptes')}$('#men').hidden=!m};
 function bal(){const n=attente().length;for(const b of [$('#men'),$('#bar nav [data-v=partage]')])n?b.dataset.nb=n:delete b.dataset.nb}
 /* un fichier reçu n'est jamais cru sur parole : on ne garde que les réglages connus, dans leurs bornes */
 function lisA(t){const d=JSON.parse(t);if(d?.type!==FICH||!d.p||!d.l)throw 0;const ent=(v,a,b,x)=>Number.isFinite(+v)?Math.max(a,Math.min(b,Math.round(+v))):x,txt=(v,n)=>String(v??'').slice(0,n),skA=v=>Object.hasOwn(ANC,v)?ANC[v]:Object.hasOwn(GEN,v)?v:undefined,sk=skA(d.sk);let hors=0;
@@ -1476,9 +1478,9 @@ const RIEN='Le Raspberry ne répond pas. Réessaie.';
 const apiC=async(q,d,m='POST')=>{try{const r=await fetch('/api/'+q,{method:m,headers:{'X-Poste':'1','Content-Type':'application/json'},body:JSON.stringify(d||{}),signal:AbortSignal.timeout(8000)});return {ok:r.ok,s:r.status,...await r.json()}}catch{return {ok:false,s:0}}};
 const nonC=r=>dire(r.attends?`Trop d’essais. Attends ${r.attends} secondes.`:r.s===403?'Ce n’est pas le bon code.':r.s===410?'Ce compte a été supprimé.':RIEN);
 /* relit la liste une fois entré : la config de ce compte arrive avec elle */
-async function relisC(){const r=await api('GET');if(!r.ok)throw 0;const Q=await r.json();recolle(Q);return Q}
+async function relisC(){const r=await api('GET');if(!r.ok)throw 0;pcn=r.headers.get('X-Parc')||'';const Q=await r.json();recolle(Q);return Q}
 async function entreC(id,code,neuf){if(occupe)await new Promise(o=>setTimeout(o,600));const r=neuf||await apiC('entre',{id,code});if(!r.ok){nonC(r);return false}
- try{const Q=await relisC(),q=Q.find(q=>q.moi),c=q&&S.co.L.find(c=>c.id===q.id);if(!c)throw 0;if(neuf?.garde)gardeC(c);if(!c.cfg||!Object.keys(c.cfg).length)c.cfg=null;entre(c);if(c.ad&&!c.c)act.cocode();return true}catch{dire(RIEN);return false}}
+ try{const Q=await relisC(),q=Q.find(q=>q.moi),c=q&&S.co.L.find(c=>c.id===q.id);if(!c)throw 0;if(neuf?.garde)gardeC(c);S.co.moi=c.id;occupe=true;try{await parcS()}finally{occupe=false}if(!c.cfg||!Object.keys(c.cfg).length)c.cfg=null;entre(c);if(c.ad&&!c.c)act.cocode();return true}catch{dire(RIEN);return false}}
 async function sort(){const c=moi();if(S.L.some(l=>!S.r[l.id].par&&S.r[l.id].v>0)){dire('Arrête d’abord tes trains.');return false}gardeC(c);await pousse();if(!(await apiC('sors')).ok){dire(RIEN);return false}c.vu='vu à '+heure();S.co.moi=null;coq=null;va('comptes');garde();return true}
 const conduitQ=c=>S.L.filter(l=>S.r[l.id].v>0&&(c.id===S.co.moi?!S.r[l.id].par:S.r[l.id].par===c.n)).map(nomL).join(', ');
 const nomPris=(n,id)=>S.co.L.some(c=>c.id!==id&&c.n.toLowerCase()===n.toLowerCase());
@@ -1666,30 +1668,11 @@ async function donneP(){if(!pc||S.pk!==pc.cle||!moi()||invite())return;
   await va({L:{[l.id]:{...(s?{}:{neuf:true}),f}}},()=>{const s=pc.L[l.id]??={};for(const k in h)if(k in f||s[k]===undefined)s[k]=h[k]})}
  const sup=Object.keys(pc.L).filter(id=>!by(id));for(const id of sup)await va({sup:[id]},()=>delete pc.L[id]);
  const h=emp(S.etq);if(h!==pc.etq){const q=[...S.etq];await va({etq:q},()=>pc.etq=h)}}
-/* première fois : l'ancien parc de cet appareil est mis à l'abri sur le Raspberry, puis les deux parcs sont réunis.
-   Une même loco se reconnaît à son identifiant, son adresse, l'adresse qu'elle avait avant un réglage CV, ou son nom et son numéro */
-async function rejoinsP(){if(!moi())return false;const adm=!invite(),d=await lisP(true);if(!libreP()||S.L.some(l=>S.r[l.id].v>0))return false;if(!d.cle&&!adm)return false;
- const vieux=()=>({le:Date.now(),app:appA(),etq:S.etq,trains:S.L.map(l=>({...l,r:Object.fromEntries(RL.map(k=>[k,S.r[l.id][k]]))}))});
- if(!(await apiL('POST','/avant',vieux())).ok)return false;
- if(!d.cle){const L={},E={};for(const l of S.L){const p=platL(l,S.r[l.id]);E[l.id]=empL(p);L[l.id]={neuf:true,f:Object.fromEntries(Object.entries(p).filter(([,v])=>v!=null))}}const q=[...S.etq],r=await apiL('PATCH','',{cle:'',L,etq:q});if(!r.ok)return false;const x=await r.json();pc={cle:x.cle,v:x.v,L:E,etq:emp(q)};S.pk=x.cle;return true}
- if(!libreP()||S.L.some(l=>S.r[l.id].v>0))return false;
- const Q=new Map();for(const id of d.ids){const q=d.L[id]&&recuL(d.L[id]);if(q)Q.set(id,q)}if(!Q.size)return false;
- const usine=Object.fromEntries(BASE.map(b=>{const l=complet(structuredClone(b));return [l.id,platL(l,neuve(l))]})),pris=new Set(),nom=p=>p.no?(p.cie+' '+p.no).toLowerCase():null;
- const T=S.L.map(l=>({l,p:platL(l,S.r[l.id]),avant:S.jr.find(x=>x.cv==='adr'&&x.b===l.adr)?.a})),cherche=(t,f)=>{if(t.id)return;for(const [id,q] of Q)if(!pris.has(id)&&f(q,id)){t.id=id;pris.add(id);return}};
- for(const f of [t=>(q,id)=>id===t.l.id,t=>q=>q.adr===t.p.adr,t=>q=>t.avant!=null&&q.adr===t.avant,t=>q=>nom(q)!==null&&nom(q)===nom(t.p)])for(const t of T)cherche(t,f(t));
- pc={cle:d.cle,v:d.v,L:{},etq:emp(d.etq)};const R=S.r,W=[...Q].map(([id,q])=>[id,q]),de={};S.L=[];S.r={};
- for(const [id,q] of W){pc.L[id]=empL(q);const l=poseL(id,q),t=T.find(t=>t.id===id);if(!t)continue;de[t.l.id]=id;S.r[id].um=R[t.l.id].um;S.r[id].neuf=R[t.l.id].neuf;if(!adm)continue;
-  const u=t.l.id===id?usine[id]:null,n0=platL({},neuve({}));
-  for(const k in q){const a=emp(q[k]),b=emp(t.p[k]);if(a===b)continue;
-   if(k==='adr'){if((t.avant===q.adr||(u&&q.adr===u.adr))&&!W.some(([i,y])=>i!==id&&y.adr===t.p.adr))metL(l,k,t.p[k]);continue}
-   if(['photo','pose','img','lum','nez'].includes(k))continue;
-   if((u&&emp(u[k])===a)||(k.startsWith('r.')&&emp(n0[k])===a))metL(l,k,t.p[k])}
-  /* la photo va avec ses lumières et son sens */
-  if(!q.photo&&(t.p.photo||t.p.img)&&(!q.img||(u&&t.p.photo))&&!(u&&!t.p.photo&&t.p.img===u.img))for(const k of ['photo','pose','img','lum','nez'])metL(l,k,t.p[k])}
- for(const t of T)if(!t.id&&adm&&!(usine[t.l.id]&&emp(usine[t.l.id])===emp(t.p))){const id=Q.has(t.l.id)?uid():t.l.id;de[t.l.id]=id;poseL(id,t.p);S.r[id].um=R[t.l.id].um;S.r[id].neuf=R[t.l.id].neuf}
- for(const k in S.r)S.r[k].um=de[S.r[k].um]??null;
- if(adm)S.etq=[...new Set([...d.etq,...S.etq])];else S.etq=[...d.etq];
- S.slots=S.slots.map(i=>de[i]??i);if(de[S.part.quoi])S.part.quoi=de[S.part.quoi];const cL={};for(const k in S.cabL){const [i,v]=k.split('/');cL[(de[i]??i)+'/'+v]=S.cabL[k]}S.cabL=cL;
+/* premier passage sur ce Raspberry : son parc remplace celui que l'appareil avait en mémoire, qui peut venir d'un autre Raspberry */
+async function rejoinsP(){if(!moi())return false;const d=await lisP(true);if(!d.cle||!libreP()||S.L.some(l=>S.r[l.id].v>0))return false;
+ const Q=d.ids.map(id=>[id,d.L[id]&&recuL(d.L[id])]).filter(([,q])=>q);if(!Q.length)return false;
+ pc={cle:d.cle,v:d.v,L:{},etq:emp(d.etq)};S.L=[];S.r={};for(const [id,q] of Q){pc.L[id]=empL(q);poseL(id,q)}
+ if(S.pk!==d.cle)S.jr=[];S.etq=[...d.etq];
  zenv={};zf={};zst.clear();if(!S.L.some(l=>l.actif))S.L[0].actif=true;repare();S.pk=d.cle;return true}
 /* appelé par la liaison des comptes, toutes les 3 secondes. Rend vrai si l'écran est à refaire */
 async function parcS(){if(!pcn||!moi())return false;try{

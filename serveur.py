@@ -349,8 +349,6 @@ class Serveur(SimpleHTTPRequestHandler):
         """/api/envois : déposer chez des personnes. /api/envois/<id> : accepter, refuser, ou revenir en arrière."""
         if self.path.startswith("/api/z21"):
             return self.conduite()
-        if self.path == "/api/parc/avant":
-            return self.parc()
         if self.path in ("/api/wifi/cherche", "/api/wifi/relie", "/api/wifi/mdp", "/api/wifi/coupe", "/api/wifi/oublie", "/api/wifi/borne", "/api/wifi/change"):
             return self.wifi()
         if self.path in ("/api/maj/cherche", "/api/maj/installe", "/api/maj/revient"):
@@ -546,7 +544,7 @@ class Serveur(SimpleHTTPRequestHandler):
         self.rend(200, r)
 
     def parc(self):
-        """PATCH /api/parc : changer des locos. POST /api/parc/avant : mettre à l'abri l'ancien parc d'un appareil."""
+        """PATCH /api/parc : changer des locos."""
         if not self.connu():
             return
         corps = self.corps(MAX_ENVOI)
@@ -564,10 +562,6 @@ class Serveur(SimpleHTTPRequestHandler):
                 raise ValueError
             if not place(len(corps)):
                 return self.rend(507, {"erreur": "carte SD pleine"})
-            if self.path == "/api/parc/avant":
-                locos.range_avant(str(c.get("n", "")), d)
-                print(f"parc : un appareil rejoint le parc commun avec {len(d['trains'])} locos", flush=True)
-                return self.rend(200, {"ok": True})
             roule = lambda a: bool(centrale and (centrale.locos.get(a) or {}).get("v"))
             self.rend(200, locos.change(d, self.admin(c), roule))
         except parc.Refus as e:

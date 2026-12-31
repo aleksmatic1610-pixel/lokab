@@ -14,7 +14,11 @@ ID = re.compile(r"^[\w-]{1,40}$")
 FICHE = {"cie", "no", "mod", "adr", "nez", "c1", "lum", "tags", "img", "sil", "photo", "pose", "typ", "cab", "vit", "vmax",
          "lim", "dec", "crans", "actif", "grue", "inv", "rail", "tours", "fx", "ff"}
 CHAMPS = FICHE | {"r.nf", "r.mom", "r.pin", "r.dur", "r.ic", "r.cv"}
-LOCOS_MAX, COPIES, AVANT = 500, 14, 40
+LOCOS_MAX, COPIES = 500, 14
+# un Raspberry neuf commence avec une seule loco, à l'adresse d'usine habituelle
+DEPART = {"cie": "Loco", "no": "3", "mod": "", "adr": 3, "nez": 1, "c1": "#2f62b5", "tags": [], "lum": [],
+          "r.nf": {"0": "Phares", "1": "Cabine", "2": "Klaxon", "3": "Cloche", "4": "Moteur", "5": "Attelage", "6": "Manœuvre", "7": "Muet"},
+          "r.mom": {"2": True}, "r.pin": [0, 1, 2, 3, 4, 5, 6]}
 
 
 class Refus(Exception):
@@ -46,18 +50,23 @@ def champs(d):
     return d
 
 
+def neuf():
+    """La clé est différente sur chaque Raspberry : un appareil voit ainsi qu'il a changé de parc."""
+    return {"cle": secrets.token_hex(4), "v": 1, "L": [{"id": "loco3", "v": 1, "f": json.loads(json.dumps(DEPART))}], "etq": []}
+
+
 class Parc:
     def __init__(self, dossier):
         self.f = os.path.join(dossier, "parc.json")
         self.prec = self.f + ".prec"
         self.copies = os.path.join(dossier, "parc-copies")
-        self.avant = os.path.join(dossier, "parc-avant")
         self.v = threading.Lock()
         try:
             with open(self.f, encoding="utf-8") as f:
                 self.p = json.load(f)
         except FileNotFoundError:
-            self.p = {"cle": "", "v": 0, "L": [], "etq": []}
+            self.p = neuf()
+            pose(self.f, self.p)
         except ValueError:
             self.p = self.secours()
 
@@ -72,7 +81,7 @@ class Parc:
                     return {**json.load(g), "cle": secrets.token_hex(4)}
             except (OSError, ValueError):
                 pass
-        return {"cle": "", "v": 0, "L": [], "etq": []}
+        return neuf()
 
     def numero(self):
         return f"{self.p['cle']}.{self.p['v']}"
@@ -133,7 +142,7 @@ class Parc:
             if etq is not None and etq != p["etq"]:
                 p["etq"], ch = etq, True
             if ch:
-                p["v"], p["cle"] = n, p["cle"] or secrets.token_hex(4)
+                p["v"] = n
                 self.copie()
                 if os.path.exists(self.f):  # la version d'avant reste à côté, sans la recopier
                     if os.path.exists(self.prec):
@@ -149,11 +158,3 @@ class Parc:
         if self.p["L"] and not os.path.exists(c):
             pose(c, self.p)
             menage(self.copies, COPIES)
-
-    def range_avant(self, qui, d):
-        """Le parc qu'un appareil avait à lui, gardé tel quel avant qu'il rejoigne le parc commun."""
-        if not isinstance(d, dict) or not isinstance(d.get("trains"), list):
-            raise ValueError
-        with self.v:
-            pose(os.path.join(self.avant, time.strftime("%Y-%m-%d-%H%M%S-") + re.sub(r"\W", "", qui)[:20] + "-" + secrets.token_hex(2) + ".json"), d)
-            menage(self.avant, AVANT)
