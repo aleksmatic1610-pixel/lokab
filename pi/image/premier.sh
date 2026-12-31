@@ -16,9 +16,15 @@ fi
 rfkill unblock wifi; for f in /var/lib/systemd/rfkill/*:wlan; do [ -e "$f" ] && echo 0 >"$f"; done
 LOKAB_IMAGE=1 LOKAB_MDP=12345678 bash "$L/app/installer.sh"
 J=/var/lib/lokab-installation/etat
-sed -i 's/^interface-name=wlan0$/interface-name=ap0/' /etc/NetworkManager/system-connections/Trains.nmconnection
 source "$L/app/ap0.sh"
-systemctl daemon-reload; systemctl enable lokab-ap0; systemctl start lokab-ap0 || echo "ERREUR: deuxieme interface Wi-Fi" | tee -a "$J"
-nmcli connection reload; bash "$L/app/installer_wifi.sh"; bash "$L/app/installer_maj.sh"
+systemctl daemon-reload; systemctl enable lokab-ap0
+AP=""
+for i in 1 2 3 4 5; do
+  nmcli device disconnect wlan0 >/dev/null 2>&1   # la puce doit etre libre pour creer ap0
+  systemctl reset-failed lokab-ap0 2>/dev/null; systemctl start lokab-ap0 && { AP=1; echo "interface OK (essai $i)" | tee -a "$J"; break; }
+  sleep 3
+done
+[ -n "$AP" ] || { echo "ERREUR: deuxieme interface Wi-Fi" | tee -a "$J"; iw dev; rfkill; journalctl -u lokab-ap0 -n 20 --no-pager; dmesg | grep -iE 'brcm|wlan|ap0' | tail -20; }
+nmcli connection reload; LOKAB_IMAGE=1 bash "$L/app/installer_wifi.sh"; bash "$L/app/installer_maj.sh"
 for i in 1 2 3 4 5; do nmcli -w 20 connection up Trains && { echo "wifi OK" | tee -a "$J"; break; }; sleep 3; done
-cat "$J"; systemctl is-active lokab lokab-wifi.socket lokab-maj.socket; echo FINI; sync
+cat "$J"; nmcli -f DEVICE,TYPE,STATE,CONNECTION device; systemctl is-active lokab lokab-wifi.socket lokab-maj.socket; echo FINI; sync

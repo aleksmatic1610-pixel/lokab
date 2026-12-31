@@ -6,7 +6,7 @@ U=/etc/systemd/system; P=/usr/local/lib/lokab
 if [ "${1:-}" = retirer ]; then
   systemctl disable --now lokab-wifi.socket; rm -f "$U/lokab-wifi.socket" "$U/lokab-wifi@.service" "$P/wifi.py"; systemctl daemon-reload; echo RETIRE; exit 0
 fi
-systemctl is-active --quiet lokab-ap0 || { echo "ERREUR: lance d'abord relier_z21.sh"; exit 1; }
+[ -n "${LOKAB_IMAGE:-}" ] || systemctl is-active --quiet lokab-ap0 || { echo "ERREUR: lance d'abord relier_z21.sh"; exit 1; }
 install -d -m 755 -o root -g root "$P"
 install -m 755 -o root -g root /home/lokab/app/wifi_root.py "$P/wifi.py"
 cat >"$U/lokab-wifi.socket" <<'UNIT'

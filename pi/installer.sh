@@ -64,11 +64,13 @@ if [ -n "$MDP" ]; then
   mkdir -p /etc/NetworkManager/dnsmasq-shared.d
   echo "address=/lokab.local/10.42.0.1" >/etc/NetworkManager/dnsmasq-shared.d/lokab.conf
   F=/etc/NetworkManager/system-connections/Trains.nmconnection
+  # image : directement sur ap0. Si Trains s'allumait d'abord sur wlan0, la puce pourrait refuser de creer ap0
+  CARTE=wlan0; [ -n "$IMAGE" ] && CARTE=ap0
   ( umask 077; cat >"$F" <<NM
 [connection]
 id=Trains
 type=wifi
-interface-name=wlan0
+interface-name=$CARTE
 autoconnect=true
 
 [wifi]
