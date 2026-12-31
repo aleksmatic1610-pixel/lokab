@@ -10,7 +10,7 @@ Drive your model trains from any phone, tablet or computer, with a Raspberry Pi 
 
 ## Install
 
-> The ready-made SD card image is not online yet: it is being tested on a real Raspberry Pi first. It will appear in **Releases**.
+> The ready-made SD card image is in [**Releases**](https://github.com/aleksmatic1610-pixel/lokab/releases/latest).
 
 1. Download `lokab-os-….img.xz` from the **Releases** page.
 2. Write it to an SD card (8 GB or more) with [Raspberry Pi Imager](https://www.raspberrypi.com/software/), "Use custom". Do **not** apply OS customisation.
@@ -34,7 +34,7 @@ Every update is signed (Ed25519) and checked before anything is opened. If the n
 
 ## What was tested
 
-Driven on a real layout with a **Z21 START** and a Raspberry Pi 4. The other stations that speak the Z21 LAN protocol have not been tried. The ready-made image was checked in a simulator.
+Driven on a real layout with a **Z21 START** and a Raspberry Pi 4. The other stations that speak the Z21 LAN protocol have not been tried. The ready-made image has been started on a real Raspberry Pi 4.
 
 ## Change it
 
@@ -60,7 +60,7 @@ To send your own changes to your own Raspberry with the **Update** page, create 
 
 Conduis tes trains miniatures depuis un téléphone, une tablette ou un ordinateur, avec un Raspberry Pi 4 et une centrale Z21.
 
-> L'image prête à flasher n'est pas encore en ligne : elle est d'abord essayée sur un vrai Raspberry. Elle arrivera dans **Releases**.
+> L'image prête à flasher est dans [**Releases**](https://github.com/aleksmatic1610-pixel/lokab/releases/latest).
 
 1. Télécharge `lokab-os-….img.xz` dans **Releases** et écris-le sur une carte SD (8 Go ou plus) avec Raspberry Pi Imager, sans personnalisation.
 2. Mets la carte dans le Raspberry Pi 4 et branche-le. Le premier démarrage prend quelques minutes.
