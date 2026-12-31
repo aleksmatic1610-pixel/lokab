@@ -325,6 +325,9 @@ dialog .hd{display:flex;justify-content:space-between;align-items:center;gap:12p
 .ch label{display:grid;gap:4px;padding:6px 0;color:var(--doux);font-size:15px}.ch input,.ch select{width:100%;color:var(--txt)}
 input[type=file]{color:var(--doux);margin-bottom:8px}input::file-selector-button{font:600 16px Barlow,sans-serif;min-height:46px;padding:0 16px;margin-right:12px;border:0;border-radius:9px;background:var(--touche);color:var(--txt)}
 input[type=color]{height:48px;padding:4px;background:var(--touche);border-radius:9px}
+#rog{width:min(900px,100%)}#rog .outils{margin-top:14px;justify-content:flex-end}#rog .note{margin-bottom:12px}@media(max-height:480px){#rog .note{display:none}#rog .d{padding:10px 16px 12px}#rog .hd{margin-bottom:6px}#rog .outils{margin-top:8px}}
+.rop{position:relative;margin:0 auto;overflow:hidden;border-radius:6px;touch-action:none;user-select:none;-webkit-user-select:none;cursor:move;background:repeating-conic-gradient(#8a9198 0 25%,#a4abb1 0 50%) 0 0/20px 20px}.rop img{width:100%;height:100%;display:block;pointer-events:none;-webkit-touch-callout:none}.rop:focus-visible{outline:3px solid var(--inv);outline-offset:2px}
+.ror{position:absolute;outline:2px solid #fff;outline-offset:-2px;box-shadow:0 0 0 4000px #000000a6;pointer-events:none}.ror i{position:absolute;width:22px;height:22px;border:0 solid #fff}.ror i:nth-child(1){left:0;top:0;border-width:5px 0 0 5px}.ror i:nth-child(2){right:0;top:0;border-width:5px 5px 0 0}.ror i:nth-child(3){left:0;bottom:0;border-width:0 0 5px 5px}.ror i:nth-child(4){right:0;bottom:0;border-width:0 5px 5px 0}
 .cadre{position:relative;aspect-ratio:3.6;overflow:hidden;background:var(--fond);border-radius:10px;cursor:crosshair}
 /* sans rails, la place reste pour que les cabines côte à côte soient alignées ; seule, elle la récupère */
 .sansr{visibility:hidden}.cab:only-child .sansr{display:none}
@@ -393,6 +396,7 @@ body:not(.conduit)>#msg{top:auto;bottom:calc(22px + env(safe-area-inset-bottom,0
 <main id="vue"></main>
 <div id="pop" hidden></div><div id="nuit" hidden></div><div id="urg" hidden></div>
 <dialog id="dlg"></dialog>
+<dialog id="rog"></dialog>
 <div id="msg" role="status" aria-live="polite"></div>
 <script>
 {
@@ -1075,7 +1079,7 @@ function cvV(l){const c=S.r[l.id].cv,L=CV.filter(([n])=>c[n]!=null);return `<h2 
 /* la fiche d'un invité : tout se voit, rien ne se change */
 function voirL(id){const l=by(id),r=S.r[id],lig=(t,v)=>v===''||v==null?'':`<div class="lig"><span>${t}</span><b class="nt">${esc(v)}</b></div>`,F=[...Array(32).keys()].filter(n=>r.nf[n]);
  panneau(esc(nomL(l)),`<div class="loc">${image(l)}</div>${voie(l)}<p class="note" style="margin:12px 0 4px">Seul un admin peut modifier cette loco.</p>${lig('Modèle',l.mod)}${lig('Adresse',l.adr)}${lig('Décodeur',l.dec==='MM'?'Motorola':'DCC')}${lig('Crans de marche',l.crans)}${l.vit==='cran'?'':lig('Vitesse maximale',l.vmax+' '+(l.vit==='mph'?'mph':'km/h'))}${FX.map(([k,t])=>lig(t,l.fx[k])).join('')}${lig('Notes',l.fx.note)}${cvV(l)}${F.length?`<h2 style="margin:20px 0 4px;font-size:20px">Fonctions</h2>${F.map(n=>`<div class="lig"><span>${esc(r.nf[n])}</span><b class="nt">F${n}</b></div>`).join('')}`:''}`,'large')}
-function fiche(id,ong){if(invite())return id&&voirL(id);const l=id?by(id):complet({cie:'',no:'',mod:'',adr:'',nez:1,c1:'#2450b0',lum:[],tags:[]}),r=id?S.r[id]:neuve({});im=null;
+function fiche(id,ong){if(invite())return id&&voirL(id);const l=id?by(id):complet({cie:'',no:'',mod:'',adr:'',nez:1,c1:'#2450b0',lum:[],tags:[]}),r=id?S.r[id]:neuve({});im=orig=null;
  fi={id,sil:l.sil,ls:0,n:0,lum:l.lum.map(p=>({...p})),tags:[...l.tags],d:structuredClone(Object.fromEntries(Object.keys(DEF).map(k=>[k,l[k]]))),fn:structuredClone({nf:r.nf,mom:r.mom,pin:r.pin,dur:r.dur||{},ic:r.ic||{}})};
  const sec=(k,h)=>`<section data-ogp="${k}" role="tabpanel">${h}</section>`;
  panneau(id?'Modifier '+esc(nomL(l)):'Ajouter une loco',`<div class="ongs" role="tablist">${ONG.map(([k,t])=>`<button role="tab" data-og="${k}">${t}</button>`).join('')}</div>`
@@ -1085,7 +1089,7 @@ function fiche(id,ong){if(invite())return id&&voirL(id);const l=id?by(id):comple
  <div class="lig"><span>Affichage de la vitesse</span>${segF('vit',[['kmh','km/h'],['cran','Crans'],['mph','mph']])}</div><label class="lig" id="fvm"><span>Vitesse maximale<small>Affichée quand la manette est à fond</small></span><input type="number" id="lvm" min="5" max="600" value="${l.vmax}" style="width:120px"></label>
  <label class="lig"><span>Limite de vitesse<small>La loco ne la dépasse jamais. 0 pour aucune limite</small></span><input type="number" id="llim" min="0" max="600" value="${l.lim}" style="width:120px"></label><div class="lig"><span>Décodeur</span>${segF('dec',[['DCC','DCC'],['MM','Motorola']])}</div><div class="lig"><span>Crans de marche</span>${segF('crans',[[128,'128'],[28,'28'],[14,'14']])}</div><p class="note" id="fmm"></p>`)
  +sec('img',`<div class="cadre" id="cad"><canvas id="cv" width="1260" height="350"></canvas></div><div class="sous" id="sous"${l.rail?'':' hidden'}><div class="voie"></div></div>
- <div class="outils" style="margin:12px 0"><button class="btn" data-a="phobq" aria-expanded="false">Banque de photos</button><button class="btn nu" data-a="phofic">Mes photos</button><button class="btn sup" data-a="phox">Retirer la photo</button><button class="btn nu" data-a="bqs" hidden>Ranger dans la banque</button><input type="file" id="fic" accept="image/*" hidden></div><form id="bqf" class="ch" hidden><label>Nom dans la banque<input type="text" id="bqn" maxlength="60" autocomplete="off"></label><div class="outils" style="align-self:end;padding-bottom:6px"><button class="btn">Ranger</button><button type="button" class="btn nu" data-a="bqa">Annuler</button></div></form><div id="bqz" hidden></div>
+ <div class="outils" style="margin:12px 0"><button class="btn" data-a="phobq" aria-expanded="false">Banque de photos</button><button class="btn nu" data-a="phofic">Mes photos</button><button class="btn nu" data-a="phocad" hidden>Recadrer</button><button class="btn sup" data-a="phox">Retirer la photo</button><button class="btn nu" data-a="bqs" hidden>Ranger dans la banque</button><input type="file" id="fic" accept="image/*" hidden></div><form id="bqf" class="ch" hidden><label>Nom dans la banque<input type="text" id="bqn" maxlength="60" autocomplete="off"></label><div class="outils" style="align-self:end;padding-bottom:6px"><button class="btn">Ranger</button><button type="button" class="btn nu" data-a="bqa">Annuler</button></div></form><div id="bqz" hidden></div>
  ${swF('rail','Rails sous la loco','Ils défilent quand elle roule. Cache-les si ta photo a déjà ses rails.')}
  <div id="regl" hidden><label>Taille<input type="range" id="zz" min="50" max="300" value="100"></label><label>Gauche ou droite<input type="range" id="zx" min="-100" max="100" value="0"></label><label>Haut ou bas<input type="range" id="zy" min="-100" max="100" step=".25" value="0"></label><label>Enlever le fond uni<input type="range" id="zf" min="0" max="60" value="8"></label></div>
  <p class="note" id="aide" style="margin:12px 0 8px">Les roues vont sur la ligne pointillée. Glisse chaque lumière à sa place.</p><div class="outils" id="lumb" style="margin-bottom:14px"></div>
@@ -1116,20 +1120,44 @@ function lumi(){const c=$('#cad');if(!c)return;const a=fi.lum[fi.ls];$$('.lum',c
 function pointe(e){const p=fi.lum[fi.ls],b=$('#cad').getBoundingClientRect();if(p){p.x=Math.max(1,Math.min(99,(e.clientX-b.left)/b.width*100));p.y=Math.max(2,Math.min(98,(e.clientY-b.top)/b.height*100))}}
 let cf=0;const cadre=()=>{cancelAnimationFrame(cf);cf=requestAnimationFrame(dessine)};
 function dessine(){const c=$('#cv');if(!c)return;const x=c.getContext('2d',{willReadFrequently:true});x.clearRect(0,0,1260,350);
- if(im){for(const i of ['zz','zx','zy','zf']){const e=$('#'+i);e.style.setProperty('--f',(e.value-e.min)/(e.max-e.min)*100+'%')}const k=1260/im.width*$('#zz').value/100,w=im.width*k,h=im.height*k;x.drawImage(im,(1260-w)/2+$('#zx').value*6.3,(350-h)/2+$('#zy').value*4,w,h);if(+$('#zf').value)detoure(x,+$('#zf').value)}
+ if(im){for(const i of ['zz','zx','zy','zf']){const e=$('#'+i);e.style.setProperty('--f',(e.value-e.min)/(e.max-e.min)*100+'%')}const k=Math.min(1260/im.width,350/im.height)*$('#zz').value/100,w=im.width*k,h=im.height*k;x.drawImage(im,(1260-w)/2+$('#zx').value*6.3,(350-h)/2+$('#zy').value*4,w,h);if(+$('#zf').value)detoure(x,+$('#zf').value)}
  else if(fi.fixe)x.drawImage(fi.fixe,0,0,1260,350);
  /* photo détourée : on la descend jusqu'à ce que les roues touchent le rail, sauf si elle a été réglée à la main */
  if(im&&fi.pose!==false&&!fi.pas1){const g=vide(x),z=$('#zy');if(g>0&&g<250){fi.pas1=true;z.value=+z.value+g/4;return dessine()}}fi.pas1=false;
  fi.net=im?c.toDataURL('image/webp',.88):null;silh();
 }
 /* sans photo, l'aperçu montre le dessin que la loco aura partout */
-function silh(){const c=$('#cad');if(!c)return;$('.im',c)?.remove();const vide=!im&&!fi.fixe;$('[data-a=phox]').hidden=vide;$('[data-a=bqs]').hidden=!srv||!srcPho();if(vide)c.insertAdjacentHTML('afterbegin',image({cie:'',no:'',nez:+$('#lnez').value,sil:fi.sil}))}
+function silh(){const c=$('#cad');if(!c)return;$('.im',c)?.remove();const vide=!im&&!fi.fixe;$('[data-a=phox]').hidden=vide;$('[data-a=phocad]').hidden=!im||!orig;$('[data-a=bqs]').hidden=!srv||!srcPho();if(vide)c.insertAdjacentHTML('afterbegin',image({cie:'',no:'',nez:+$('#lnez').value,sil:fi.sil}))}
 /* la photo préparée ici, ou celle que la loco a déjà. */
 const srcPho=()=>im?fi.net:fi.pho===undefined&&fi.id?by(fi.id)?.photo:null;
 const invite=()=>!!moi()&&!moi().ad;
 /* une photo détourée d'avance (coins transparents) ne repasse pas dans le détourage */
 function troue(i){const c=document.createElement('canvas');c.width=c.height=24;const x=c.getContext('2d');x.drawImage(i,0,0,24,24);const p=x.getImageData(0,0,24,24).data;return p[3]<20||p[23*4+3]<20}
-function prendIm(u){const F=fi,i=new Image();i.onload=()=>{if(fi!==F||!$('#cad'))return;im=i;$('#bqf').hidden=true;fi.fixe=null;fi.pho=undefined;$('#zz').value=100;$('#zx').value=$('#zy').value=0;$('#zf').value=troue(i)?0:8;$('#regl').hidden=false;if(!fi.lum.length){const g=+$('#lnez').value>0;fi.lum=[{x:g?90:10,y:30,s:'av'},{x:g?10:90,y:30,s:'ar'}];lumi()}cadre()};i.onerror=()=>dire('Cette image ne s’ouvre pas. Essaie un JPEG ou un PNG.');i.src=u}
+/* recadrer : toute la photo à l'écran et un cadre à poser autour de la loco. orig = la photo entière, gardée tant que la fiche est ouverte */
+let orig=null,rog=null;
+function rogne(i){const d=$('#rog'),h=Math.min(1,i.naturalWidth/i.naturalHeight/3.6);rog={i,F:fi,r:i.cadre?{...i.cadre}:{x:0,y:(1-h)/2,w:1,h}};
+ d.innerHTML=`<div class="d"><div class="hd"><h2>Recadrer la photo</h2></div><p class="note">Tire les bords ou les coins pour garder seulement la loco. Glisse au milieu pour déplacer le cadre.</p><div class="rop" tabindex="0" role="group" aria-label="Cadre de la photo"><img alt="" draggable="false"><div class="ror"><i></i><i></i><i></i><i></i></div></div><div class="outils"><button class="btn nu" data-a="ronon">Annuler</button><button class="btn nu" data-a="rotout">Toute la photo</button><button class="btn" data-a="rook">Valider</button></div></div>`;
+ $('img',d).src=i.src;if(!d.open)d.showModal();rotail();$('.rop',d).focus({preventScroll:true})}
+/* la photo prend toute la place libre, sans jamais pousser les boutons hors de l'écran */
+function rotail(){const p=$('#rog .rop');if(!p||!rog)return;p.style.width='0';p.style.height='0';const c=$('#rog .d'),k=getComputedStyle(c),W=rog.i.naturalWidth,H=rog.i.naturalHeight,l=c.clientWidth-parseFloat(k.paddingLeft)-parseFloat(k.paddingRight),h=Math.max(120,innerHeight*.92-c.offsetHeight-2),s=Math.min(l/W,h/H);p.style.width=W*s+'px';p.style.height=H*s+'px';rodes()}
+function rodes(){const e=$('#rog .ror'),r=rog.r;e.style.cssText=`left:${r.x*100}%;top:${r.y*100}%;width:${r.w*100}%;height:${r.h*100}%`}
+/* g, h, d, b : les bords tenus. Aucun : tout le cadre se déplace. */
+function rotire(o,q,dx,dy,b){const r=rog.r,mx=Math.min(1,36/b.width),my=Math.min(1,36/b.height),c=(v,a,z)=>Math.max(a,Math.min(z,v));
+ if(!q){r.x=c(o.x+dx,0,1-o.w);r.y=c(o.y+dy,0,1-o.h)}else{
+  if(q.includes('g')){r.x=c(o.x+dx,0,Math.max(0,o.x+o.w-mx));r.w=o.x+o.w-r.x}if(q.includes('d'))r.w=c(o.w+dx,Math.min(mx,1-o.x),1-o.x);
+  if(q.includes('h')){r.y=c(o.y+dy,0,Math.max(0,o.y+o.h-my));r.h=o.y+o.h-r.y}if(q.includes('b'))r.h=c(o.h+dy,Math.min(my,1-o.y),1-o.y)}rodes()}
+{const d=$('#rog');
+ d.addEventListener('pointerdown',e=>{const p=e.target.closest('.rop');if(!p||rog.p||e.button)return;const b=p.getBoundingClientRect(),r=rog.r,x=e.clientX-b.left,y=e.clientY-b.top,g=r.x*b.width,h=r.y*b.height,w=r.w*b.width,v=r.h*b.height,zx=Math.min(28,w/3),zy=Math.min(28,v/3);
+  if(x<g-28||x>g+w+28||y<h-28||y>h+v+28)return;const q=(x<g+zx?'g':x>g+w-zx?'d':'')+(y<h+zy?'h':y>h+v-zy?'b':'');rog.p={n:e.pointerId,q,x:e.clientX,y:e.clientY,o:{...r}};try{p.setPointerCapture(e.pointerId)}catch{}});
+ d.addEventListener('pointermove',e=>{const t=rog?.p;if(t?.n!==e.pointerId)return;const b=$('.rop',d).getBoundingClientRect();rotire(t.o,t.q,(e.clientX-t.x)/b.width,(e.clientY-t.y)/b.height,b)});
+ for(const k of ['pointerup','pointercancel'])d.addEventListener(k,e=>{if(rog?.p?.n===e.pointerId)rog.p=null});
+ /* flèches : déplacer ; avec Majuscule : changer la taille */
+ d.addEventListener('keydown',e=>{if(e.key!=='Escape')e.stopPropagation();const v={ArrowLeft:[-1,0],ArrowRight:[1,0],ArrowUp:[0,-1],ArrowDown:[0,1]}[e.key];if(!v||!e.target.closest('.rop'))return;e.preventDefault();rotire({...rog.r},e.shiftKey?(v[0]?'d':'b'):'',v[0]*.01,v[1]*.01,$('.rop',d).getBoundingClientRect())});
+ d.addEventListener('close',()=>{rog=null;d.innerHTML=''});$('#dlg').addEventListener('close',()=>{if(d.open)d.close()});addEventListener('resize',rotail)}
+function rook(){const {i,r,F}=rog,W=i.naturalWidth,H=i.naturalHeight,w=r.w*W,h=r.h*H,k=Math.min(1,2520/w,2520/h),c=document.createElement('canvas');c.width=Math.max(1,Math.round(w*k));c.height=Math.max(1,Math.round(h*k));const x=c.getContext('2d');x.imageSmoothingQuality='high';x.drawImage(i,r.x*W,r.y*H,w,h,0,0,c.width,c.height);$('#rog').close();if(fi!==F||!$('#cad'))return;i.cadre=r;orig=i;posePho(c)}
+/* recadre = photo choisie sur l'appareil. Une photo de la banque est déjà cadrée : elle se pose directement. */
+function prendIm(u,recadre){const F=fi,i=new Image(),non=()=>dire('Cette image ne s’ouvre pas. Essaie un JPEG ou un PNG.');i.onload=()=>{if(fi!==F||!$('#cad'))return;if(!i.naturalWidth)return non();if(recadre&&!(i.naturalWidth===1260&&i.naturalHeight===350))return rogne(i);orig=i;posePho(i)};i.onerror=non;i.src=u}
+function posePho(i){im=i;$('#bqf').hidden=true;fi.fixe=null;fi.pho=undefined;$('#zz').value=100;$('#zx').value=$('#zy').value=0;$('#zf').value=troue(i)?0:8;$('#regl').hidden=false;if(!fi.lum.length){const g=+$('#lnez').value>0;fi.lum=[{x:g?90:10,y:30,s:'av'},{x:g?10:90,y:30,s:'ar'}];lumi()}cadre()}
 function metPho(l){if(fi.pho===null){delete l.photo;delete l.img;delete l.pose}else if(im&&fi.net){l.photo=fi.net;l.pose=1;delete l.img}}
 /* banque : les photos rangées dans le dossier locos du Raspberry */
 let bq=[];
@@ -1150,7 +1178,7 @@ async function bqD(i){const p=bq[i],re=async()=>{await bqL();if($('#bqz')&&!$('#
 document.addEventListener('submit',e=>{if(e.target.id==='bqf'){e.preventDefault();bqE()}});
 function bqP(i){const p=bq[i],F=fi;$('#bqz').hidden=$('#bqf').hidden=true;$('[data-a=phobq]').setAttribute('aria-expanded',false);prendIm('locos/'+encodeURIComponent(p.f))}
  /* photo de base : déjà prête, avec ses lumières et son sens */
-function phoX(){$('#bqf').hidden=true;im=null;fi.net=null;fi.fixe=null;fi.pho=null;$('#regl').hidden=true;cadre()}
+function phoX(){$('#bqf').hidden=true;im=orig=null;fi.net=null;fi.fixe=null;fi.pho=null;$('#regl').hidden=true;cadre()}
 /* un invité change la photo, ses lumières et les rails, rien d'autre */
 /* lignes vides sous les roues, dans une image de 1260 × 350 */
 function vide(x){const p=x.getImageData(0,0,1260,350).data;for(let y=349;y>=0;y--){let n=0;for(let i=0;i<1260;i++)if(p[(y*1260+i)*4+3]>120&&++n>24)return 349-y}return 0}
@@ -1302,7 +1330,7 @@ const act={menu,fermer,urgence,limite,impok:id=>impose(id,+$('#impv').value),raz
  choisirloco(id,b){const z=b.closest('[data-i],[data-tr]'),s=+(z.dataset.i??z.dataset.tr);if(!$('#pop').hidden&&+$('#pop').dataset.slot===s)return ferme();choisir(s,b)},
  stop:id=>halte(id),prendre(id){S.r[id].par=null;zp[id]=true;zenv[id]={...zenv[id],v:-9};zparle();conduire()},fonctions:id=>fonctions(id),choisirf:id=>fiche(id,'fn'),
  mettre(id){let i=S.slots.indexOf(id);if(i<0){i=S.r[S.slots[S.sel]].v===0?S.sel:S.slots.findIndex(s=>S.r[s].v===0);if(i<0)i=S.sel;S.slots[i]=id}S.sel=i;if(S.aff==='perso')S.aff=null;va('conduire');garde()},
- gerer(){gere=!gere;parc()},ajloco:()=>fiche(),fiche:id=>fiche(id),suppr:id=>supprimer(id),lok:enregistre,phobq:banque,phofic:()=>$('#fic').click(),phox:phoX,bqs:bqS,bqa(){$('#bqf').hidden=true},bqr(){bqX=!bqX;bqV()},
+ gerer(){gere=!gere;parc()},ajloco:()=>fiche(),fiche:id=>fiche(id),suppr:id=>supprimer(id),lok:enregistre,phobq:banque,phofic:()=>$('#fic').click(),phocad(){if(orig)rogne(orig)},ronon:()=>$('#rog').close(),rotout(){rog.r={x:0,y:0,w:1,h:1};rodes()},rook,phox:phoX,bqs:bqS,bqa(){$('#bqf').hidden=true},bqr(){bqX=!bqX;bqV()},
  edit(){if(ed)return act.fini();ouvre()},fini(){const sans=!cible().w.some(w=>w.t==='stop'||w.t==='tout');quitte();conduire();garde();if(sans)dire('Cet affichage n’a pas de STOP. Il reste « Tout arrêter » en haut.')},lache(){prend(null)},
  annule(){const e=ed.pile.pop();if(!e)return;const o=JSON.parse(e);Object.assign(cible(),o.y);rendF(o.f);ed.tag=null;if(!choisie())ed.k=null;if(!ed.pile.length)ed.mod=!!ed.mod0;edition();garde()},
  annw(){const w=choisie(),l=locE(w),o=avantW(w),K=forW(w,l);note();for(const k of K){const v=ed.f0[l.id]?.[k];if(v==null)delete l.ff[k];else l.ff[k]=v}S.r[l.id].g=force(l);let pris=false;
@@ -1584,7 +1612,7 @@ document.addEventListener('input',e=>{const t=e.target;
   if(/^m\d$/.test(k)){w.m=[...(w.m||[20,55,95])];w.m[k[1]]=Math.max(1,Math.min(126,+v||1))}
   else{if(/^(tr|mx|al|ma|d|fo)$/.test(k)||(k==='n'&&!/^p/.test(v)))v=+v;if(v===''||(k==='mx'&&!(v>0)))delete w[k];else w[k]=v}
   refait(w);if(/^(t|u|tr)$/.test(k))pan();garde()}
- else if(t.id==='fic'&&t.files[0]){prendIm(URL.createObjectURL(t.files[0]));t.value=''}else if(t.id==='bqq')bqG(t.value.trim().toLowerCase());else if(t.id==='lnez')silh()});
+ else if(t.id==='fic'&&t.files[0]){prendIm(URL.createObjectURL(t.files[0]),true);t.value=''}else if(t.id==='bqq')bqG(t.value.trim().toLowerCase());else if(t.id==='lnez')silh()});
 
 /* ---------- comptes rangés sur le Raspberry ----------
    Chaque champ est envoyé seul, donc deux appareils ne s'écrasent pas. sus = ce que le serveur a, d'après nous. */
@@ -2711,7 +2739,14 @@ function parle(){if(!Object.hasOwn(LANG,S.lang))S.lang='en';TR.met(S.lang)}
 ["Tes trains continuent de rouler. Arrête-les depuis un autre appareil ou avec le bouton Stop de la Z21.","Your trains keep running. Stop them from another device or with the Stop button of the Z21.","Deine Züge fahren weiter. Halte sie mit einem anderen Gerät oder mit der Stopptaste der Z21 an.","Tus trenes siguen circulando. Detenlos desde otro dispositivo o con el botón Stop de la Z21.","I tuoi treni continuano a viaggiare. Fermali da un altro dispositivo o con il pulsante Stop della Z21.","Je treinen blijven rijden. Stop ze met een ander apparaat of met de Stop-knop van de Z21.","Os teus comboios continuam a andar. Para-os a partir de outro aparelho ou com o botão Stop da Z21.","Twoje pociągi jadą dalej. Zatrzymaj je z innego urządzenia albo przyciskiem Stop na Z21.","Твоји возови настављају да возе. Заустави их са другог уређаја или дугметом Stop на Z21.","Tvoji vozovi nastavljaju da voze. Zaustavi ih sa drugog uređaja ili dugmetom Stop na Z21."],
 ["Connexion perdue. Tes trains roulent encore.","Connection lost. Your trains are still running.","Verbindung verloren. Deine Züge fahren noch.","Conexión perdida. Tus trenes siguen circulando.","Connessione persa. I tuoi treni viaggiano ancora.","Verbinding verbroken. Je treinen rijden nog.","Ligação perdida. Os teus comboios ainda andam.","Utracono połączenie. Twoje pociągi nadal jadą.","Веза је изгубљена. Твоји возови и даље возе.","Veza je izgubljena. Tvoji vozovi i dalje voze."],
 ["Connexion perdue. Tes trains s’arrêtent dans {} s au plus.","Connection lost. Your trains stop within {} s.","Verbindung verloren. Deine Züge halten in höchstens {} s an.","Conexión perdida. Tus trenes se detienen en {} s como máximo.","Connessione persa. I tuoi treni si fermano entro {} s.","Verbinding verbroken. Je treinen stoppen binnen {} s.","Ligação perdida. Os teus comboios param em {} s no máximo.","Utracono połączenie. Twoje pociągi zatrzymają się w ciągu {} s.","Веза је изгубљена. Твоји возови стају за највише {} s.","Veza je izgubljena. Tvoji vozovi staju za najviše {} s."],
-["Si ce téléphone se verrouille ou perd le Wi-Fi, tes trains continuent de rouler.","If this phone locks or loses Wi-Fi, your trains keep running.","Wenn dieses Handy sperrt oder das Wi-Fi verliert, fahren deine Züge weiter.","Si este teléfono se bloquea o pierde el Wi-Fi, tus trenes siguen circulando.","Se questo telefono si blocca o perde il Wi-Fi, i tuoi treni continuano a viaggiare.","Als deze telefoon vergrendelt of de Wi-Fi verliest, blijven je treinen rijden.","Se este telemóvel bloquear ou perder o Wi-Fi, os teus comboios continuam a andar.","Jeśli ten telefon się zablokuje lub straci Wi-Fi, twoje pociągi jadą dalej.","Ако се овај телефон закључа или изгуби Wi-Fi, твоји возови настављају да возе.","Ako se ovaj telefon zaključa ili izgubi Wi-Fi, tvoji vozovi nastavljaju da voze."]];
+["Si ce téléphone se verrouille ou perd le Wi-Fi, tes trains continuent de rouler.","If this phone locks or loses Wi-Fi, your trains keep running.","Wenn dieses Handy sperrt oder das Wi-Fi verliert, fahren deine Züge weiter.","Si este teléfono se bloquea o pierde el Wi-Fi, tus trenes siguen circulando.","Se questo telefono si blocca o perde il Wi-Fi, i tuoi treni continuano a viaggiare.","Als deze telefoon vergrendelt of de Wi-Fi verliest, blijven je treinen rijden.","Se este telemóvel bloquear ou perder o Wi-Fi, os teus comboios continuam a andar.","Jeśli ten telefon się zablokuje lub straci Wi-Fi, twoje pociągi jadą dalej.","Ако се овај телефон закључа или изгуби Wi-Fi, твоји возови настављају да возе.","Ako se ovaj telefon zaključa ili izgubi Wi-Fi, tvoji vozovi nastavljaju da voze."],
+["Recadrer la photo","Crop the photo","Foto zuschneiden","Recortar la foto","Ritaglia la foto","Foto bijsnijden","Recortar a foto","Przytnij zdjęcie","Исеци слику","Iseci sliku"],
+["Recadrer","Crop","Zuschneiden","Recortar","Ritaglia","Bijsnijden","Recortar","Przytnij","Исеци","Iseci"],
+["Tire les bords ou les coins pour garder seulement la loco.","Drag the edges or corners to keep only the loco.","Ziehe an den Rändern oder Ecken, bis nur die Lok übrig bleibt.","Arrastra los bordes o las esquinas para dejar solo la loco.","Trascina i bordi o gli angoli per tenere solo la loco.","Sleep de randen of hoeken om alleen de loc over te houden.","Arrasta as bordas ou os cantos para ficar só com a loco.","Przeciągnij krawędzie lub rogi, aby zostawić tylko lokomotywę.","Повуци ивице или углове да остане само локомотива.","Povuci ivice ili uglove da ostane samo lokomotiva."],
+["Glisse au milieu pour déplacer le cadre.","Drag in the middle to move the frame.","Ziehe in der Mitte, um den Rahmen zu verschieben.","Arrastra desde el centro para mover el marco.","Trascina dal centro per spostare il riquadro.","Sleep in het midden om het kader te verplaatsen.","Arrasta no meio para mover a moldura.","Przeciągnij środek, aby przesunąć ramkę.","Превуци по средини да помериш оквир.","Prevuci po sredini da pomeriš okvir."],
+["Toute la photo","Whole photo","Ganzes Foto","Toda la foto","Foto intera","Hele foto","Foto inteira","Całe zdjęcie","Цела слика","Cela slika"],
+["Valider","Done","Fertig","Aceptar","Conferma","Klaar","Confirmar","Gotowe","Потврди","Potvrdi"],
+["Cadre de la photo","Photo frame","Fotorahmen","Marco de la foto","Riquadro della foto","Fotokader","Moldura da foto","Ramka zdjęcia","Оквир слике","Okvir slike"]];
 for(const [i,l] of ['en','de','es','it','nl','pt','pl','sr','sr-Latn'].entries())DICO[l]=Object.fromEntries(T.map(x=>[x[0],x[i+1]]))}/*FIN*/
 
 /* ---------- apparence et démarrage ---------- */

@@ -964,5 +964,12 @@
  "Tes trains continuent de rouler. Arrête-les depuis un autre appareil ou avec le bouton Stop de la Z21.": "Твоји возови настављају да возе. Заустави их са другог уређаја или дугметом Stop на Z21.",
  "Connexion perdue. Tes trains roulent encore.": "Веза је изгубљена. Твоји возови и даље возе.",
  "Connexion perdue. Tes trains s’arrêtent dans {} s au plus.": "Веза је изгубљена. Твоји возови стају за највише {} s.",
- "Si ce téléphone se verrouille ou perd le Wi-Fi, tes trains continuent de rouler.": "Ако се овај телефон закључа или изгуби Wi-Fi, твоји возови настављају да возе."
+ "Si ce téléphone se verrouille ou perd le Wi-Fi, tes trains continuent de rouler.": "Ако се овај телефон закључа или изгуби Wi-Fi, твоји возови настављају да возе.",
+ "Recadrer la photo": "Исеци слику",
+ "Recadrer": "Исеци",
+ "Tire les bords ou les coins pour garder seulement la loco.": "Повуци ивице или углове да остане само локомотива.",
+ "Glisse au milieu pour déplacer le cadre.": "Превуци по средини да помериш оквир.",
+ "Toute la photo": "Цела слика",
+ "Valider": "Потврди",
+ "Cadre de la photo": "Оквир слике"
 }

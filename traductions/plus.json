@@ -4030,5 +4030,68 @@
   "Als deze telefoon vergrendelt of de Wi-Fi verliest, blijven je treinen rijden.",
   "Se este telemóvel bloquear ou perder o Wi-Fi, os teus comboios continuam a andar.",
   "Jeśli ten telefon się zablokuje lub straci Wi-Fi, twoje pociągi jadą dalej."
+ ],
+ "Recadrer la photo": [
+  "Crop the photo",
+  "Foto zuschneiden",
+  "Recortar la foto",
+  "Ritaglia la foto",
+  "Foto bijsnijden",
+  "Recortar a foto",
+  "Przytnij zdjęcie"
+ ],
+ "Recadrer": [
+  "Crop",
+  "Zuschneiden",
+  "Recortar",
+  "Ritaglia",
+  "Bijsnijden",
+  "Recortar",
+  "Przytnij"
+ ],
+ "Tire les bords ou les coins pour garder seulement la loco.": [
+  "Drag the edges or corners to keep only the loco.",
+  "Ziehe an den Rändern oder Ecken, bis nur die Lok übrig bleibt.",
+  "Arrastra los bordes o las esquinas para dejar solo la loco.",
+  "Trascina i bordi o gli angoli per tenere solo la loco.",
+  "Sleep de randen of hoeken om alleen de loc over te houden.",
+  "Arrasta as bordas ou os cantos para ficar só com a loco.",
+  "Przeciągnij krawędzie lub rogi, aby zostawić tylko lokomotywę."
+ ],
+ "Glisse au milieu pour déplacer le cadre.": [
+  "Drag in the middle to move the frame.",
+  "Ziehe in der Mitte, um den Rahmen zu verschieben.",
+  "Arrastra desde el centro para mover el marco.",
+  "Trascina dal centro per spostare il riquadro.",
+  "Sleep in het midden om het kader te verplaatsen.",
+  "Arrasta no meio para mover a moldura.",
+  "Przeciągnij środek, aby przesunąć ramkę."
+ ],
+ "Toute la photo": [
+  "Whole photo",
+  "Ganzes Foto",
+  "Toda la foto",
+  "Foto intera",
+  "Hele foto",
+  "Foto inteira",
+  "Całe zdjęcie"
+ ],
+ "Valider": [
+  "Done",
+  "Fertig",
+  "Aceptar",
+  "Conferma",
+  "Klaar",
+  "Confirmar",
+  "Gotowe"
+ ],
+ "Cadre de la photo": [
+  "Photo frame",
+  "Fotorahmen",
+  "Marco de la foto",
+  "Riquadro della foto",
+  "Fotokader",
+  "Moldura da foto",
+  "Ramka zdjęcia"
  ]
 }
