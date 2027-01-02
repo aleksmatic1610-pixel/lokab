@@ -308,6 +308,7 @@ input[type=range]::-moz-range-thumb{width:24px;height:36px;border:0;border-radiu
 .adh{display:grid;grid-template-columns:minmax(0,1fr) 116px;gap:10px;margin:14px 0 4px}.adh label{display:grid;gap:4px;color:var(--doux);font-size:15px}.adh input{width:100%;color:var(--txt)}
 .rep{border-top:2px solid var(--trait);margin-top:16px;padding-top:12px}.rep ul,.pas{margin:6px 0 0;padding-left:22px}.rep li,.pas li{margin:5px 0;max-width:62ch}
 #courbe{display:block;width:100%;height:190px}
+.jl{display:flex;gap:12px;padding:7px 0;border-top:1px solid var(--trait);line-height:1.35}.jl time{flex:none;color:var(--doux);font-variant-numeric:tabular-nums}.jl span{min-width:0;overflow-wrap:anywhere}.jl[data-s=liaison]{font-weight:700}.jl[data-s=technique]{color:var(--doux);font-size:15px}#jl{margin-top:14px;max-height:65vh;overflow-y:auto}#jl[data-f=liaison] .jl:not([data-s=liaison]),#jl[data-f=train] .jl:not([data-s=train]),#jl[data-f=app] .jl:not([data-s=app]){display:none}@media(max-width:560px){.jls{display:grid;grid-template-columns:1fr 1fr;width:100%}.jls button{height:40px}}.jlp{max-height:45vh;overflow:auto;background:var(--creux);border-radius:12px;padding:12px;margin:0;font-size:13px;white-space:pre-wrap;overflow-wrap:anywhere;user-select:text;-webkit-user-select:text}
 .bloc{background:var(--pup);border-radius:16px;padding:20px}.bloc+.bloc{margin-top:16px}
 .deux>.bloc+.bloc{margin-top:0}
 
@@ -858,7 +859,7 @@ function texteA(id){const e=trouve(id);if(!e)return;let p=e.p,l=e.l,sk=e.sk,vue;
 const paquet=id=>{if(id==='*locos')return texteL();const e=texteA(id);return e&&{...e,g:'aff',n:1}};
 async function fichA(id){const e=paquet(id);if(e)await donne(e.nom,e.t)}
 /* sur téléphone, la feuille de partage propose « Enregistrer dans Fichiers » ; ailleurs, c'est un téléchargement */
-async function donne(n,t){const nom=n.normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9]+/gi,'-').replace(/^-|-$/g,'')+'.json',b=new Blob([t],{type:'application/json'});
+async function donne(n,t,ext='.json',ty='application/json'){const nom=n.normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9]+/gi,'-').replace(/^-|-$/g,'')+ext,b=new Blob([t],{type:ty});
  try{const f=new File([b],nom,{type:b.type});if(matchMedia('(pointer:coarse)').matches&&navigator.canShare?.({files:[f]})){await navigator.share({files:[f],title:n});return}}catch(x){if(x.name==='AbortError')return}
  const a=document.createElement('a');a.href=URL.createObjectURL(b);a.download=nom;document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),9000);dire('Fichier '+nom+' enregistré')}
 /* partage sur le réseau : le Raspberry dépose l'envoi dans la boîte de chaque personne choisie */
@@ -1204,9 +1205,9 @@ function enregistre(){const v=i=>$('#'+i).value.trim(),adr=+v('ladr'),d=fi.d,non
 
 /* ---------- panneaux ---------- */
 function panneau(t,h,cl=''){const d=$('#dlg');document.body.append($('#msg'));d.className=cl;d.innerHTML=`<div class="d"><div class="hd"><h2>${t}</h2><button class="btn nu" data-a="fermer">Fermer</button></div>${h}</div>`;if(!d.open)d.showModal()}
-const NOMV={conduire:'Conduire',parc:'Parc',atelier:'Réglages CV',partage:'Partage',connexion:'Connexion',comptes:'Comptes',maj:'Mise à jour'};
+const NOMV={conduire:'Conduire',parc:'Parc',atelier:'Réglages CV',partage:'Partage',connexion:'Connexion',comptes:'Comptes',maj:'Mise à jour',journal:'Journal'};
 function menu(){const s=(k,o)=>`<div class="seg" role="group">${o.map(([v,t])=>`<button data-opt="${k}" data-val="${v}" aria-pressed="${S[k]===v}">${t}</button>`).join('')}</div>`;
- panneau('Menu',`<div class="lig"><span>${moi()?'Tu es '+esc(moi().n):'Pas encore de compte'}<small>${moi()?moi().ad?'Admin':'Invité':'Choisis ton nom d’abord'}</small></span>${moi()?'<button class="btn nu" data-a="cosort2">Changer</button>':''}</div><div class="gros">${Object.entries(NOMV).map(([v,t])=>`<button class="btn ${S.vue===v?'':'nu'}" data-v="${v}">${t}${v==='partage'&&attente().length?' ('+attente().length+')':''}</button>`).join('')}</div>
+ panneau('Menu',`<div class="lig"><span>${moi()?'Tu es '+esc(moi().n):'Pas encore de compte'}<small>${moi()?moi().ad?'Admin':'Invité':'Choisis ton nom d’abord'}</small></span>${moi()?'<button class="btn nu" data-a="cosort2">Changer</button>':''}</div><div class="gros">${Object.entries(NOMV).filter(([v])=>v!=='journal'||moi()?.ad).map(([v,t])=>`<button class="btn ${S.vue===v?'':'nu'}" data-v="${v}">${t}${v==='partage'&&attente().length?' ('+attente().length+')':''}</button>`).join('')}</div>
  <div class="lig">${choixL()}</div><div class="lig"><span>Apparence</span>${s('ton',[['auto','Auto'],['clair','Clair'],['sombre','Sombre']])}</div><div class="lig"><span>Manette</span>${s('main',[['gauche','À gauche'],['droite','À droite']])}</div>
  <div class="lig"><span>Conduire sans regarder l’écran<small>${esc(nomL(by(S.slots[S.sel])))}</small></span><button class="btn nu" data-a="nuit2">Ouvrir</button></div>
  <div class="lig"><span>Courant sur la voie</span><b class="num">${dec(amp(),2)} A</b></div><label class="lig"><span>Si ce téléphone disparaît<small>Appel, verrouillage ou Wi-Fi perdu</small></span><select id="delai">${DELAIS.map(n=>`<option value="${n}"${n===S.delai?' selected':''}>${n?`arrêt après ${n} s`:'désactivé'}</option>`).join('')}</select></label><p class="note" id="delain"${S.delai?' hidden':''}>Tes trains continuent de rouler. Arrête-les depuis un autre appareil ou avec le bouton Stop de la Z21.</p>
@@ -1425,6 +1426,30 @@ Object.assign(act,{cxpris(id,b){$('#cxh').value=b.dataset.h;$('#cxp').value=CX.z
  let r;try{r=await zapi('/adresse',{h,p})}catch{}if(b.isConnected)b.disabled=false;
  if(r?.status===400)return dire('Cette adresse n’est pas sur ton réseau.');if(r?.status===409)return dire('Arrête d’abord tous les trains.');if(!r?.ok)return dire('Le Raspberry n’a pas répondu. Réessaie.');
  zact=true;zvu=performance.now();dire('Le Raspberry appelle la centrale…');setTimeout(()=>{dire(S.cx.ok?'Z21 reliée':'Pas de réponse à cette adresse. La centrale est-elle allumée ?');cxd()},2500)}});
+
+/* ---------- journal ----------
+   Ce que le Raspberry a noté, en direct. jl.dec : écart entre l'heure du Raspberry et celle de cet appareil, en secondes */
+const jl={L:[],n:0,f:'tout',on:true,d:10,att:0,dec:0,t:''},JLD=[[10,'10 minutes'],[60,'1 heure'],[1440,'1 jour'],[99999,'Tout']];
+const apiJ=q=>fetch('/api/journal'+q,{signal:AbortSignal.timeout(35000)}).then(r=>{if(!r.ok)throw 0;return r.json()});
+const heurJ=h=>{const d=new Date((h+jl.dec)*1000),z=x=>String(x).padStart(2,'0'),j=d.toDateString()===new Date().toDateString()?'':z(d.getDate())+'/'+z(d.getMonth()+1)+' ';return j+[d.getHours(),d.getMinutes(),d.getSeconds()].map(z).join(':')};
+const ligJ=([n,h,s,x])=>`<div class="jl" data-s="${esc(s)}"><time class="nt">${heurJ(h)}</time><span${s==='technique'?' class="nt"':''}>${esc(x)}</span></div>`;
+const segJ=(a,o,v)=>`<div class="seg jls" role="group">${o.map(([k,t])=>`<button data-a="${a}" data-j="${k}" aria-pressed="${k===v}">${t}</button>`).join('')}</div>`;
+function journal(){if(!moi()?.ad){$('#vue').innerHTML='<div class="page"><div class="in"><div class="hp"><h1>Journal</h1></div><p class="note">Seul un admin voit le journal.</p></div></div>';return}
+ $('#vue').innerHTML=`<div class="page"><div class="in"><div class="hp"><h1>Journal</h1><div class="outils"><span class="cxe${jl.on?'':' non'}" role="status">${jl.on?'En direct':'En pause'}</span><button class="btn nu" data-a="jlon">${jl.on?'Pause':'Reprendre'}</button></div></div>
+ <section class="bloc" style="margin-bottom:16px"><h2>Envoyer le journal</h2><div class="outils" style="margin-top:12px">${segJ('jldur',JLD,jl.d)}<button class="btn" data-a="jlprep">Préparer</button></div><p class="note" style="margin-top:12px">Il contient les noms des comptes et des Wi-Fi, jamais les mots de passe.</p></section>
+ <section class="bloc">${segJ('jlf',[['tout','Tout'],['liaison','Liaison'],['train','Trains'],['app','Appareils']],jl.f)}<div id="jl" role="log" data-f="${jl.f}">${jl.L.length?jl.L.slice().reverse().map(ligJ).join(''):'<p class="note">Rien pour l’instant.</p>'}</div></section></div></div>`;lisJ()}
+async function lisJ(){if(jl.att||!moi()?.ad)return;jl.att=1;try{const d=await apiJ('?apres='+jl.n);if(d.n<jl.n){jl.L=[];jl.n=0}else if(d.l.length){jl.dec=Date.now()/1000-d.t;const v=!jl.L.length;jl.L=[...jl.L,...d.l].slice(-800);jl.n=d.n;const e=$('#jl');
+  if(e&&S.vue==='journal'){if(v)e.innerHTML='';e.insertAdjacentHTML('afterbegin',d.l.slice().reverse().map(ligJ).join(''));while(e.children.length>800)e.lastChild.remove()}}}catch{}jl.att=0}
+setInterval(()=>{if(S.vue==='journal'&&jl.on&&!document.hidden&&!$('#dlg').open)lisJ()},1000);
+/* le texte envoyé : dans la langue de l'app, puis les notes du système du Raspberry */
+async function texteJ(m){const [a,b,v]=await Promise.all([apiJ('?minutes='+m),apiJ('/traces?minutes='+m).catch(()=>({t:''})),fetch('/api/version').then(r=>r.json()).catch(()=>({}))]);jl.dec=Date.now()/1000-a.t;
+ return [`Lokab ${v.v||''}  ${new Date().toLocaleString('fr-FR')}  ${TR.dit(JLD.find(x=>x[0]===m)[1])}`,navigator.userAgent,'',...a.l.map(([n,h,s,x])=>`${heurJ(h)}  [${s}]  ${s==='technique'?x:TR.dit(x)}`),'','--- Raspberry ---',b.t.trim()||'-',''].join('\n')}
+function copie(t){const a=document.createElement('textarea');a.value=t;a.readOnly=true;a.style.cssText='position:fixed;top:0;left:0;width:1px;height:1px;opacity:0;font-size:16px';($('#dlg').open?$('#dlg'):document.body).append(a);a.focus({preventScroll:true});a.select();a.setSelectionRange(0,t.length);let ok=false;try{ok=document.execCommand('copy')}catch{}a.remove();return ok}
+Object.assign(act,{jlon(){jl.on=!jl.on;journal()},jlf(id,b){jl.f=b.dataset.j;journal()},jldur(id,b){jl.d=+b.dataset.j;journal()},
+ async jlprep(id,b){b.disabled=true;dire('Le Raspberry prépare le journal…');let t='';try{t=await texteJ(jl.d)}catch{}if(b.isConnected)b.disabled=false;if(!t)return dire('Le Raspberry n’a pas répondu. Réessaie.');dire('');jl.t=t;
+  panneau('Envoyer le journal',`<pre class="nt jlp">${esc(t.length>12000?'…\n'+t.slice(-12000):t)}</pre><div class="outils" style="margin-top:14px"><button class="btn" data-a="jlenv">Envoyer le fichier</button><button class="btn nu" data-a="jlcop">Copier le texte</button></div>`)},
+ jlenv(){const d=new Date(),z=x=>String(x).padStart(2,'0');return donne(`lokab-journal-${d.getFullYear()}-${z(d.getMonth()+1)}-${z(d.getDate())}-${z(d.getHours())}h${z(d.getMinutes())}`,jl.t,'.txt','text/plain')},
+ async jlcop(){let ok=copie(jl.t);if(!ok)try{await navigator.clipboard.writeText(jl.t);ok=true}catch{}dire(ok?'Journal copié':'Copie impossible. Envoie plutôt le fichier.')}});
 
 /* ---------- mise à jour ----------
    le Raspberry cherche, vérifie la signature et installe seul ; Lokab redémarre, puis la page revient lire le résultat */
@@ -1713,7 +1738,7 @@ async function parcS(){if(!pcn||!moi())return false;try{
    rz = ce que dit la Z21, zact = le Raspberry connaît son adresse. zenv = dernier état envoyé ou reçu pour chaque loco.
    Le Raspberry arrête mes trains s'il n'a plus de nouvelles de cette page pendant S.delai secondes. 0 = jamais. */
 const DELAIS=[2,4,8,30,0]; /* secondes, 0 = désactivé */
-let rz={ok:false},zact=false,zcv=false,zn=0,zq=Date.now(),zoc=false,zvu=0,zenv={},zf={},zp={},zst=new Set(),zvoie=null;
+let rz={ok:false},zact=false,zcv=false,zn=0,zq=Date.now(),zoc=false,zvu=0,zenv={},zf={},zp={},zst=new Set(),zvoie=null,zdu=0,zlog=0;
 const zi=(()=>{let i;try{i=sessionStorage.getItem('lokab-i');if(!i)sessionStorage.setItem('lokab-i',i='p'+uid()+uid())}catch{}return i||'p'+uid()+uid()})();
 const zapi=(q,d)=>fetch('/api/z21'+q,{method:'POST',headers:{'X-Poste':'1','Content-Type':'application/json'},body:JSON.stringify(d||{}),signal:AbortSignal.timeout(q==='/cv'||q==='/cherche'?30000:q==='/adresse'?4000:1500)});
 const zloc=l=>l.typ==='loco'&&l.dec==='DCC'&&l.adr>0&&l.adr<10240;
@@ -1724,7 +1749,7 @@ function zpose(l,q,force){if(!S.r[l.id])return;const r=S.r[l.id],par=q.par==='?'
  let cf=false;for(let n=0;n<32;n++)if(!!r.f[n]!==q.f.includes(n)){r.f[n]=q.f.includes(n);cf=true}
  r.av=q.av;const pp=r.par!==par;r.par=par;zenv[l.id]={v:q.v,av:q.av,f:new Set(q.f)};delete zf[l.id];
  if(pp&&S.vue==='conduire'&&!ed&&!doigt&&!glR)conduire();else if(ch||cf||force){maj(l.id);hors()}}
-function zperdu(){if(!rz.ok&&!S.cx.ok)return;rz.ok=false;S.cx.ok=false;zenv={};zf={};S.L.forEach(l=>{delete rampe[l.id];vit(l.id,0)});dire(!S.delai?'Connexion perdue. Tes trains roulent encore.':S.delai>8?`Connexion perdue. Tes trains s’arrêtent dans ${S.delai} s au plus.`:'Connexion perdue. Tes trains s’arrêtent.');jauges()}
+function zperdu(){zdu||=zvu;if(!rz.ok&&!S.cx.ok)return;rz.ok=false;S.cx.ok=false;zenv={};zf={};S.L.forEach(l=>{delete rampe[l.id];vit(l.id,0)});dire(!S.delai?'Connexion perdue. Tes trains roulent encore.':S.delai>8?`Connexion perdue. Tes trains s’arrêtent dans ${S.delai} s au plus.`:'Connexion perdue. Tes trains s’arrêtent.');jauges()}
 /* cet appareil n'est plus reconnu : le Raspberry a déjà arrêté ses trains */
 const aZero=()=>{S.L.forEach(l=>{delete rampe[l.id];if(S.r[l.id].v&&!S.r[l.id].par)vit(l.id,0)});zenv={};zf={};zst.clear()};
 async function zparle(urgent){if(!zact||(zoc&&!urgent))return;const t=performance.now(),L=[],M=S.L.filter(zloc);
@@ -1734,10 +1759,12 @@ async function zparle(urgent){if(!zact||(zoc&&!urgent))return;const t=performanc
   if(o.v==null&&!o.f)continue;if(zp[l.id])o.prend=true;zst.delete(l.id);delete zf[l.id];delete zp[l.id];L.push(o)}
  if(!L.length&&(urgent||t-zvu<(M.some(l=>S.r[l.id].v&&!S.r[l.id].par)?400:900)))return;
  if(!urgent)zoc=true;let d;
- try{const r=await zapi('',{i:zi,n:zn,q:++zq,delai:S.delai===0?0:+S.delai||4,l:L,s:[...new Set(M.map(l=>l.adr))].slice(0,200)});if(r.status===404){zact=false;rz={ok:false}}if(r.status===403){if(!urgent)zoc=false;aZero();tire();return}if(!r.ok)throw 0;d=await r.json()}catch{}
+ try{const r=await zapi('',{i:zi,n:zn,q:++zq,delai:S.delai===0?0:+S.delai||4,l:L,s:[...new Set(M.map(l=>l.adr))].slice(0,200),...(zlog?{p:zlog}:{})});if(r.ok)zlog=0;if(r.status===404){zact=false;rz={ok:false}}if(r.status===403){if(!urgent)zoc=false;aZero();tire();return}if(!r.ok)throw 0;d=await r.json()}catch{}
  if(!urgent)zoc=false;
- if(!d){if(performance.now()-zvu>2000||L.length)zperdu();return}
- zvu=performance.now();if(d.neuf){zn=d.n;zenv={};zf={};zst.clear()}
+ if(!d){if(performance.now()-zvu>4000){zperdu();return}
+  /* la réponse s'est perdue : l'état d'à présent sera renvoyé, et l'arrêt redemandé */
+  for(const o of L){const l=M.find(l=>l.adr===o.a);if(!l)continue;const e=zenv[l.id];if(e&&o.v!=null)e.v=null;if(o.v===-1&&!S.r[l.id].v)zst.add(l.id);if(o.f)zf[l.id]=[...o.f,...zf[l.id]||[]];if(o.prend)zp[l.id]=true}return}
+ if(zdu){zlog=Math.max(1,Math.round((performance.now()-zdu)/1000));zdu=0}zvu=performance.now();if(d.neuf){zn=d.n;zenv={};zf={};zst.clear()}
  const av=S.cx.ok;rz=d;S.cx.ok=!!d.ok;if(av&&!d.ok)dire('La Z21 ne répond plus. Vérifie qu’elle est allumée.');
  for(const l of M){const q=d.l[l.adr],r=S.r[l.id],e=zenv[l.id];if(!q)continue;const ref=d.refus.includes(l.adr);
   if(ref||!e||(!q.moi&&r.v===e.v&&r.av===e.av&&!zf[l.id]&&!L.some(o=>o.a===l.adr)))zpose(l,q,ref)}
@@ -1773,7 +1800,7 @@ const TR=(()=>{const notes=new WeakMap(),manque=new Set();let D=null,P=[],mem=ne
  const tout=r=>{if(r.nodeType===3)return texte(r);if(r.nodeType!==1)return;for(const a of AT){if(r.hasAttribute(a))attr(r,a);for(const e of r.querySelectorAll('['+a+']'))attr(e,a)}const w=document.createTreeWalker(r,4),L=[];while(w.nextNode())L.push(w.currentNode);L.forEach(texte)};
  const suit=()=>obs.observe(document.body,{subtree:true,childList:true,characterData:true,attributes:true,attributeFilter:AT});
  obs=new MutationObserver(M=>{for(const m of M)if(m.type==='childList')m.addedNodes.forEach(n=>{if(n.isConnected)tout(n)});else if(m.type==='characterData')texte(m.target);else attr(m.target,m.attributeName);obs.takeRecords()});
- return {met(l){obs.disconnect();document.documentElement.lang=l;prep(l);tout(document.body);if(D)suit()},manque}})();
+ return {met(l){obs.disconnect();document.documentElement.lang=l;prep(l);tout(document.body);if(D)suit()},manque,dit:t=>D?trad(t):t}})();
 function parle(){if(!Object.hasOwn(LANG,S.lang))S.lang='en';TR.met(S.lang)}
 /*DICO*/{const T=[
 ["{} : {} s pour monter à {}.","{}: {} s to reach {}.","{}: {} s bis {}.","{}: {} s para subir a {}.","{}: {} s per arrivare a {}.","{}: {} s om tot {} te komen.","{}: {} s para subir até {}.","{}: {} s do {}.","{}: {} s до {}.","{}: {} s do {}."],
@@ -2748,14 +2775,56 @@ function parle(){if(!Object.hasOwn(LANG,S.lang))S.lang='en';TR.met(S.lang)}
 ["Glisse au milieu pour déplacer le cadre.","Drag in the middle to move the frame.","Ziehe in der Mitte, um den Rahmen zu verschieben.","Arrastra desde el centro para mover el marco.","Trascina dal centro per spostare il riquadro.","Sleep in het midden om het kader te verplaatsen.","Arrasta no meio para mover a moldura.","Przeciągnij środek, aby przesunąć ramkę.","Превуци по средини да помериш оквир.","Prevuci po sredini da pomeriš okvir."],
 ["Toute la photo","Whole photo","Ganzes Foto","Toda la foto","Foto intera","Hele foto","Foto inteira","Całe zdjęcie","Цела слика","Cela slika"],
 ["Valider","Done","Fertig","Aceptar","Conferma","Klaar","Confirmar","Gotowe","Потврди","Potvrdi"],
-["Cadre de la photo","Photo frame","Fotorahmen","Marco de la foto","Riquadro della foto","Fotokader","Moldura da foto","Ramka zdjęcia","Оквир слике","Okvir slike"]];
+["Cadre de la photo","Photo frame","Fotorahmen","Marco de la foto","Riquadro della foto","Fotokader","Moldura da foto","Ramka zdjęcia","Оквир слике","Okvir slike"],
+["Journal","Log","Protokoll","Registro","Registro","Logboek","Registo","Dziennik","Дневник","Dnevnik"],
+["Seul un admin voit le journal.","Only an admin can see the log.","Nur ein Admin sieht das Protokoll.","Solo un admin ve el registro.","Solo un admin vede il registro.","Alleen een admin ziet het logboek.","Só um admin vê o registo.","Tylko administrator widzi dziennik.","Само администратор види дневник.","Samo administrator vidi dnevnik."],
+["En direct","Live","Live","En directo","In diretta","Live","Em direto","Na żywo","Уживо","Uživo"],
+["En pause","Paused","Pausiert","En pausa","In pausa","Gepauzeerd","Em pausa","Wstrzymane","Паузирано","Pauzirano"],
+["Pause","Pause","Pause","Pausa","Pausa","Pauze","Pausa","Pauza","Пауза","Pauza"],
+["Envoyer le journal","Send the log","Protokoll senden","Enviar el registro","Invia il registro","Logboek versturen","Enviar o registo","Wyślij dziennik","Пошаљи дневник","Pošalji dnevnik"],
+["10 minutes","10 minutes","10 Minuten","10 minutos","10 minuti","10 minuten","10 minutos","10 minut","10 минута","10 minuta"],
+["1 heure","1 hour","1 Stunde","1 hora","1 ora","1 uur","1 hora","1 godzina","1 сат","1 sat"],
+["1 jour","1 day","1 Tag","1 día","1 giorno","1 dag","1 dia","1 dzień","1 дан","1 dan"],
+["Tout","All","Alles","Todo","Tutto","Alles","Tudo","Wszystko","Све","Sve"],
+["Préparer","Prepare","Vorbereiten","Preparar","Prepara","Voorbereiden","Preparar","Przygotuj","Припреми","Pripremi"],
+["Il contient les noms des comptes et des Wi-Fi, jamais les mots de passe.","It contains the account and Wi-Fi names, never the passwords.","Es enthält die Namen der Konten und WLANs, nie die Passwörter.","Contiene los nombres de las cuentas y de los Wi-Fi, nunca las contraseñas.","Contiene i nomi degli account e dei Wi-Fi, mai le password.","Het bevat de namen van accounts en wifi, nooit de wachtwoorden.","Contém os nomes das contas e dos Wi-Fi, nunca as palavras-passe.","Zawiera nazwy kont i sieci Wi-Fi, nigdy hasła.","Садржи имена налога и Wi-Fi мрежа, никад лозинке.","Sadrži imena naloga i Wi-Fi mreža, nikad lozinke."],
+["Liaison","Link","Verbindung","Enlace","Collegamento","Verbinding","Ligação","Łączność","Веза","Veza"],
+["Trains","Trains","Züge","Trenes","Treni","Treinen","Comboios","Pociągi","Возови","Vozovi"],
+["Appareils","Devices","Geräte","Dispositivos","Dispositivi","Apparaten","Aparelhos","Urządzenia","Уређаји","Uređaji"],
+["Le Raspberry prépare le journal…","The Raspberry is preparing the log…","Der Raspberry bereitet das Protokoll vor…","El Raspberry prepara el registro…","Il Raspberry prepara il registro…","De Raspberry bereidt het logboek voor…","O Raspberry prepara o registo…","Raspberry przygotowuje dziennik…","Raspberry припрема дневник…","Raspberry priprema dnevnik…"],
+["Envoyer le fichier","Send the file","Datei senden","Enviar el archivo","Invia il file","Bestand versturen","Enviar o ficheiro","Wyślij plik","Пошаљи датотеку","Pošalji datoteku"],
+["Copier le texte","Copy the text","Text kopieren","Copiar el texto","Copia il testo","Tekst kopiëren","Copiar o texto","Kopiuj tekst","Копирај текст","Kopiraj tekst"],
+["Journal copié","Log copied","Protokoll kopiert","Registro copiado","Registro copiato","Logboek gekopieerd","Registo copiado","Dziennik skopiowany","Дневник је копиран","Dnevnik je kopiran"],
+["Copie impossible. Envoie plutôt le fichier.","Could not copy. Send the file instead.","Kopieren nicht möglich. Sende lieber die Datei.","No se puede copiar. Envía mejor el archivo.","Copia impossibile. Invia invece il file.","Kopiëren lukt niet. Verstuur liever het bestand.","Não foi possível copiar. Envia antes o ficheiro.","Nie można skopiować. Wyślij raczej plik.","Копирање није могуће. Боље пошаљи датотеку.","Kopiranje nije moguće. Bolje pošalji datoteku."],
+["Centrale reliée","Command station connected","Zentrale verbunden","Central conectada","Centrale collegata","Centrale verbonden","Central ligada","Centrala połączona","Централа је повезана","Centrala je povezana"],
+["Centrale revenue après {} s","Command station back after {} s","Zentrale nach {} s wieder da","La central volvió tras {} s","Centrale tornata dopo {} s","Centrale terug na {} s","A central voltou após {} s","Centrala wróciła po {} s","Централа се вратила после {} s","Centrala se vratila posle {} s"],
+["La centrale ne répond plus","The command station stopped answering","Die Zentrale antwortet nicht mehr","La central ya no responde","La centrale non risponde più","De centrale antwoordt niet meer","A central deixou de responder","Centrala przestała odpowiadać","Централа више не одговара","Centrala više ne odgovara"],
+["La centrale ne répond plus : son Wi-Fi est perdu","The command station stopped answering: its Wi-Fi is lost","Die Zentrale antwortet nicht mehr: ihr WLAN ist weg","La central ya no responde: se perdió su Wi-Fi","La centrale non risponde più: il suo Wi-Fi è perso","De centrale antwoordt niet meer: haar wifi is weg","A central deixou de responder: o seu Wi-Fi perdeu-se","Centrala przestała odpowiadać: utracono jej Wi-Fi","Централа више не одговара: њен Wi-Fi је изгубљен","Centrala više ne odgovara: njen Wi-Fi je izgubljen"],
+["La centrale ne répond plus, mais son Wi-Fi est là ({} dBm)","The command station stopped answering, but its Wi-Fi is there ({} dBm)","Die Zentrale antwortet nicht mehr, aber ihr WLAN ist da ({} dBm)","La central ya no responde, pero su Wi-Fi está ahí ({} dBm)","La centrale non risponde più, ma il suo Wi-Fi c’è ({} dBm)","De centrale antwoordt niet meer, maar haar wifi is er ({} dBm)","A central deixou de responder, mas o seu Wi-Fi está lá ({} dBm)","Centrala przestała odpowiadać, ale jej Wi-Fi działa ({} dBm)","Централа више не одговара, али је њен Wi-Fi ту ({} dBm)","Centrala više ne odgovara, ali je njen Wi-Fi tu ({} dBm)"],
+["Wi-Fi de la centrale retrouvé, essai {}","Command station Wi-Fi found again, attempt {}","WLAN der Zentrale wiedergefunden, Versuch {}","Wi-Fi de la central recuperado, intento {}","Wi-Fi della centrale ritrovato, tentativo {}","Wifi van de centrale teruggevonden, poging {}","Wi-Fi da central reencontrado, tentativa {}","Odnaleziono Wi-Fi centrali, próba {}","Wi-Fi централе је поново нађен, покушај {}","Wi-Fi centrale je ponovo nađen, pokušaj {}"],
+["Wi-Fi de la centrale pas retrouvé, essai {}","Command station Wi-Fi not found, attempt {}","WLAN der Zentrale nicht gefunden, Versuch {}","Wi-Fi de la central no encontrado, intento {}","Wi-Fi della centrale non trovato, tentativo {}","Wifi van de centrale niet gevonden, poging {}","Wi-Fi da central não encontrado, tentativa {}","Nie znaleziono Wi-Fi centrali, próba {}","Wi-Fi централе није нађен, покушај {}","Wi-Fi centrale nije nađen, pokušaj {}"],
+["Le Wi-Fi est bon mais la centrale ne répond pas : débranche-la 10 secondes","The Wi-Fi is fine but the command station does not answer: unplug it for 10 seconds","Das WLAN ist gut, aber die Zentrale antwortet nicht: zieh sie 10 Sekunden vom Strom","El Wi-Fi está bien pero la central no responde: desenchúfala 10 segundos","Il Wi-Fi va bene ma la centrale non risponde: staccala per 10 secondi","De wifi is goed maar de centrale antwoordt niet: haal haar 10 seconden van de stroom","O Wi-Fi está bom mas a central não responde: desliga-a da tomada 10 segundos","Wi-Fi działa, ale centrala nie odpowiada: odłącz ją na 10 sekund","Wi-Fi је добар, али централа не одговара: искључи је из струје на 10 секунди","Wi-Fi je dobar, ali centrala ne odgovara: isključi je iz struje na 10 sekundi"],
+["Alimentation du Raspberry trop faible : change de chargeur ou de câble","Raspberry power supply too weak: change the charger or the cable","Stromversorgung des Raspberry zu schwach: Netzteil oder Kabel wechseln","Alimentación del Raspberry demasiado débil: cambia el cargador o el cable","Alimentazione del Raspberry troppo debole: cambia caricatore o cavo","Voeding van de Raspberry te zwak: neem een andere lader of kabel","Alimentação do Raspberry demasiado fraca: troca o carregador ou o cabo","Zasilanie Raspberry za słabe: zmień ładowarkę lub kabel","Напајање Raspberry-ја је преслабо: промени пуњач или кабл","Napajanje Raspberry-ja je preslabo: promeni punjač ili kabl"],
+["Alimentation du Raspberry redevenue bonne","Raspberry power supply is fine again","Stromversorgung des Raspberry wieder gut","La alimentación del Raspberry vuelve a ser buena","Alimentazione del Raspberry di nuovo buona","Voeding van de Raspberry weer goed","Alimentação do Raspberry novamente boa","Zasilanie Raspberry znów dobre","Напајање Raspberry-ја је опет добро","Napajanje Raspberry-ja je opet dobro"],
+["Loco {} : arrêt, par {}","Loco {}: stop, by {}","Lok {}: Halt, von {}","Loco {}: parada, por {}","Loco {}: arresto, da {}","Loc {}: stop, door {}","Loco {}: paragem, por {}","Lokomotywa {}: stop, przez {}","Локомотива {}: стоп, {}","Lokomotiva {}: stop, {}"],
+["Loco {} : vitesse {} en avant, par {}","Loco {}: speed {} forward, by {}","Lok {}: Fahrstufe {} vorwärts, von {}","Loco {}: velocidad {} adelante, por {}","Loco {}: velocità {} avanti, da {}","Loc {}: snelheid {} vooruit, door {}","Loco {}: velocidade {} para a frente, por {}","Lokomotywa {}: prędkość {} do przodu, przez {}","Локомотива {}: брзина {} напред, {}","Lokomotiva {}: brzina {} napred, {}"],
+["Loco {} : vitesse {} en arrière, par {}","Loco {}: speed {} reverse, by {}","Lok {}: Fahrstufe {} rückwärts, von {}","Loco {}: velocidad {} atrás, por {}","Loco {}: velocità {} indietro, da {}","Loc {}: snelheid {} achteruit, door {}","Loco {}: velocidade {} para trás, por {}","Lokomotywa {}: prędkość {} do tyłu, przez {}","Локомотива {}: брзина {} назад, {}","Lokomotiva {}: brzina {} nazad, {}"],
+["Loco {} : fonction {} allumée, par {}","Loco {}: function {} on, by {}","Lok {}: Funktion {} ein, von {}","Loco {}: función {} encendida, por {}","Loco {}: funzione {} accesa, da {}","Loc {}: functie {} aan, door {}","Loco {}: função {} ligada, por {}","Lokomotywa {}: funkcja {} włączona, przez {}","Локомотива {}: функција {} укључена, {}","Lokomotiva {}: funkcija {} uključena, {}"],
+["Loco {} : fonction {} éteinte, par {}","Loco {}: function {} off, by {}","Lok {}: Funktion {} aus, von {}","Loco {}: función {} apagada, por {}","Loco {}: funzione {} spenta, da {}","Loc {}: functie {} uit, door {}","Loco {}: função {} desligada, por {}","Lokomotywa {}: funkcja {} wyłączona, przez {}","Локомотива {}: функција {} искључена, {}","Lokomotiva {}: funkcija {} isključena, {}"],
+["Loco {} : reprise par une autre manette","Loco {}: taken over by another controller","Lok {}: von einem anderen Regler übernommen","Loco {}: tomada por otro mando","Loco {}: ripresa da un altro comando","Loc {}: overgenomen door een andere regelaar","Loco {}: retomada por outro comando","Lokomotywa {}: przejęta przez inny pilot","Локомотива {}: преузета другом командом","Lokomotiva {}: preuzeta drugom komandom"],
+["Loco {} : arrêt redonné au retour de la centrale","Loco {}: stop sent again when the command station came back","Lok {}: Halt nach Rückkehr der Zentrale erneut gesendet","Loco {}: parada reenviada al volver la central","Loco {}: arresto rinviato al ritorno della centrale","Loc {}: stop opnieuw gestuurd toen de centrale terugkwam","Loco {}: paragem reenviada no regresso da central","Lokomotywa {}: stop wysłany ponownie po powrocie centrali","Локомотива {}: стоп поново послат по повратку централе","Lokomotiva {}: stop ponovo poslat po povratku centrale"],
+["Appareil de {} relié","{}’s device connected","Gerät von {} verbunden","Dispositivo de {} conectado","Dispositivo di {} collegato","Apparaat van {} verbonden","Aparelho de {} ligado","Urządzenie {} połączone","Уређај повезан: {}","Uređaj povezan: {}"],
+["Appareil de {} parti, sans nouvelles depuis {} s","{}’s device gone, no news for {} s","Gerät von {} weg, seit {} s keine Nachricht","Dispositivo de {} perdido, sin noticias desde hace {} s","Dispositivo di {} sparito, nessuna notizia da {} s","Apparaat van {} weg, al {} s geen bericht","Aparelho de {} desapareceu, sem notícias há {} s","Urządzenie {} zniknęło, brak wieści od {} s","Уређај нестао: {}, без вести {} s","Uređaj nestao: {}, bez vesti {} s"],
+["Appareil de {} : Lokab perdu pendant {} s","{}’s device: Lokab lost for {} s","Gerät von {}: Lokab {} s lang weg","Dispositivo de {}: Lokab perdido durante {} s","Dispositivo di {}: Lokab perso per {} s","Apparaat van {}: Lokab {} s weg","Aparelho de {}: Lokab perdido durante {} s","Urządzenie {}: brak Lokab przez {} s","Уређај {}: Lokab изгубљен {} s","Uređaj {}: Lokab izgubljen {} s"],
+["Lokab {} démarre","Lokab {} is starting","Lokab {} startet","Lokab {} arranca","Lokab {} si avvia","Lokab {} start","Lokab {} arranca","Lokab {} uruchamia się","Lokab {} се покреће","Lokab {} se pokreće"],
+["Lokab s’arrête","Lokab is stopping","Lokab hält an","Lokab se detiene","Lokab si ferma","Lokab stopt","Lokab para","Lokab zatrzymuje się","Lokab се зауставља","Lokab se zaustavlja"]];
 for(const [i,l] of ['en','de','es','it','nl','pt','pl','sr','sr-Latn'].entries())DICO[l]=Object.fromEntries(T.map(x=>[x[0],x[i+1]]))}/*FIN*/
 
 /* ---------- apparence et démarrage ---------- */
 const nuitSys=matchMedia('(prefers-color-scheme:dark)');
 function ton(){const h=document.documentElement.dataset.theme,a=S.ton==='auto'?(h||(nuitSys.matches?'dark':'light')):S.ton==='clair'?'light':'dark';document.body.dataset.ton=a==='light'?'clair':'sombre'}
 nuitSys.addEventListener('change',ton);const obs=new MutationObserver(ton);obs.observe(document.documentElement,{attributes:true,attributeFilter:['data-theme']});
-const V={conduire,parc,atelier,partage,connexion,comptes,maj:miseajour};
+const V={conduire,parc,atelier,partage,connexion,comptes,maj:miseajour,journal};
 function va(v){if(!moi())v='comptes';quitte();if(v!=='parc')gere=false;S.vue=v;$('#msg').textContent='';ferme();segs();$('#men span').textContent=NOMV[v];document.body.classList.toggle('conduit',v==='conduire');nomBar();$$('#bar nav [data-v]').forEach(b=>b.dataset.v===v?b.setAttribute('aria-current','page'):b.removeAttribute('aria-current'));V[v]();jauges();bal()}
 let sig='';const forme=()=>pers()?fmt():nb();
 addEventListener('resize',()=>{if(S.vue==='conduire'){segs();const f=forme();if(ed){const v=$('#vue');if(f!==sig){sig=f;quitte();conduire()}else{ed.W=v.clientWidth-ed.dw;ed.H=v.clientHeight-ed.dh;edition()}}else if(f!==sig){sig=f;conduire()}else{const o=cabF;range();if(o!==cabF)conduire();ferme();tousmaj()}}else if(S.vue==='atelier')cvmaj()});

@@ -4093,5 +4093,383 @@
   "Fotokader",
   "Moldura da foto",
   "Ramka zdjęcia"
+ ],
+ "Journal": [
+  "Log",
+  "Protokoll",
+  "Registro",
+  "Registro",
+  "Logboek",
+  "Registo",
+  "Dziennik"
+ ],
+ "Seul un admin voit le journal.": [
+  "Only an admin can see the log.",
+  "Nur ein Admin sieht das Protokoll.",
+  "Solo un admin ve el registro.",
+  "Solo un admin vede il registro.",
+  "Alleen een admin ziet het logboek.",
+  "Só um admin vê o registo.",
+  "Tylko administrator widzi dziennik."
+ ],
+ "En direct": [
+  "Live",
+  "Live",
+  "En directo",
+  "In diretta",
+  "Live",
+  "Em direto",
+  "Na żywo"
+ ],
+ "En pause": [
+  "Paused",
+  "Pausiert",
+  "En pausa",
+  "In pausa",
+  "Gepauzeerd",
+  "Em pausa",
+  "Wstrzymane"
+ ],
+ "Pause": [
+  "Pause",
+  "Pause",
+  "Pausa",
+  "Pausa",
+  "Pauze",
+  "Pausa",
+  "Pauza"
+ ],
+ "Envoyer le journal": [
+  "Send the log",
+  "Protokoll senden",
+  "Enviar el registro",
+  "Invia il registro",
+  "Logboek versturen",
+  "Enviar o registo",
+  "Wyślij dziennik"
+ ],
+ "10 minutes": [
+  "10 minutes",
+  "10 Minuten",
+  "10 minutos",
+  "10 minuti",
+  "10 minuten",
+  "10 minutos",
+  "10 minut"
+ ],
+ "1 heure": [
+  "1 hour",
+  "1 Stunde",
+  "1 hora",
+  "1 ora",
+  "1 uur",
+  "1 hora",
+  "1 godzina"
+ ],
+ "1 jour": [
+  "1 day",
+  "1 Tag",
+  "1 día",
+  "1 giorno",
+  "1 dag",
+  "1 dia",
+  "1 dzień"
+ ],
+ "Tout": [
+  "All",
+  "Alles",
+  "Todo",
+  "Tutto",
+  "Alles",
+  "Tudo",
+  "Wszystko"
+ ],
+ "Préparer": [
+  "Prepare",
+  "Vorbereiten",
+  "Preparar",
+  "Prepara",
+  "Voorbereiden",
+  "Preparar",
+  "Przygotuj"
+ ],
+ "Il contient les noms des comptes et des Wi-Fi, jamais les mots de passe.": [
+  "It contains the account and Wi-Fi names, never the passwords.",
+  "Es enthält die Namen der Konten und WLANs, nie die Passwörter.",
+  "Contiene los nombres de las cuentas y de los Wi-Fi, nunca las contraseñas.",
+  "Contiene i nomi degli account e dei Wi-Fi, mai le password.",
+  "Het bevat de namen van accounts en wifi, nooit de wachtwoorden.",
+  "Contém os nomes das contas e dos Wi-Fi, nunca as palavras-passe.",
+  "Zawiera nazwy kont i sieci Wi-Fi, nigdy hasła."
+ ],
+ "Liaison": [
+  "Link",
+  "Verbindung",
+  "Enlace",
+  "Collegamento",
+  "Verbinding",
+  "Ligação",
+  "Łączność"
+ ],
+ "Trains": [
+  "Trains",
+  "Züge",
+  "Trenes",
+  "Treni",
+  "Treinen",
+  "Comboios",
+  "Pociągi"
+ ],
+ "Appareils": [
+  "Devices",
+  "Geräte",
+  "Dispositivos",
+  "Dispositivi",
+  "Apparaten",
+  "Aparelhos",
+  "Urządzenia"
+ ],
+ "Le Raspberry prépare le journal…": [
+  "The Raspberry is preparing the log…",
+  "Der Raspberry bereitet das Protokoll vor…",
+  "El Raspberry prepara el registro…",
+  "Il Raspberry prepara il registro…",
+  "De Raspberry bereidt het logboek voor…",
+  "O Raspberry prepara o registo…",
+  "Raspberry przygotowuje dziennik…"
+ ],
+ "Envoyer le fichier": [
+  "Send the file",
+  "Datei senden",
+  "Enviar el archivo",
+  "Invia il file",
+  "Bestand versturen",
+  "Enviar o ficheiro",
+  "Wyślij plik"
+ ],
+ "Copier le texte": [
+  "Copy the text",
+  "Text kopieren",
+  "Copiar el texto",
+  "Copia il testo",
+  "Tekst kopiëren",
+  "Copiar o texto",
+  "Kopiuj tekst"
+ ],
+ "Journal copié": [
+  "Log copied",
+  "Protokoll kopiert",
+  "Registro copiado",
+  "Registro copiato",
+  "Logboek gekopieerd",
+  "Registo copiado",
+  "Dziennik skopiowany"
+ ],
+ "Copie impossible. Envoie plutôt le fichier.": [
+  "Could not copy. Send the file instead.",
+  "Kopieren nicht möglich. Sende lieber die Datei.",
+  "No se puede copiar. Envía mejor el archivo.",
+  "Copia impossibile. Invia invece il file.",
+  "Kopiëren lukt niet. Verstuur liever het bestand.",
+  "Não foi possível copiar. Envia antes o ficheiro.",
+  "Nie można skopiować. Wyślij raczej plik."
+ ],
+ "Centrale reliée": [
+  "Command station connected",
+  "Zentrale verbunden",
+  "Central conectada",
+  "Centrale collegata",
+  "Centrale verbonden",
+  "Central ligada",
+  "Centrala połączona"
+ ],
+ "Centrale revenue après {} s": [
+  "Command station back after {} s",
+  "Zentrale nach {} s wieder da",
+  "La central volvió tras {} s",
+  "Centrale tornata dopo {} s",
+  "Centrale terug na {} s",
+  "A central voltou após {} s",
+  "Centrala wróciła po {} s"
+ ],
+ "La centrale ne répond plus": [
+  "The command station stopped answering",
+  "Die Zentrale antwortet nicht mehr",
+  "La central ya no responde",
+  "La centrale non risponde più",
+  "De centrale antwoordt niet meer",
+  "A central deixou de responder",
+  "Centrala przestała odpowiadać"
+ ],
+ "La centrale ne répond plus : son Wi-Fi est perdu": [
+  "The command station stopped answering: its Wi-Fi is lost",
+  "Die Zentrale antwortet nicht mehr: ihr WLAN ist weg",
+  "La central ya no responde: se perdió su Wi-Fi",
+  "La centrale non risponde più: il suo Wi-Fi è perso",
+  "De centrale antwoordt niet meer: haar wifi is weg",
+  "A central deixou de responder: o seu Wi-Fi perdeu-se",
+  "Centrala przestała odpowiadać: utracono jej Wi-Fi"
+ ],
+ "La centrale ne répond plus, mais son Wi-Fi est là ({} dBm)": [
+  "The command station stopped answering, but its Wi-Fi is there ({} dBm)",
+  "Die Zentrale antwortet nicht mehr, aber ihr WLAN ist da ({} dBm)",
+  "La central ya no responde, pero su Wi-Fi está ahí ({} dBm)",
+  "La centrale non risponde più, ma il suo Wi-Fi c’è ({} dBm)",
+  "De centrale antwoordt niet meer, maar haar wifi is er ({} dBm)",
+  "A central deixou de responder, mas o seu Wi-Fi está lá ({} dBm)",
+  "Centrala przestała odpowiadać, ale jej Wi-Fi działa ({} dBm)"
+ ],
+ "Wi-Fi de la centrale retrouvé, essai {}": [
+  "Command station Wi-Fi found again, attempt {}",
+  "WLAN der Zentrale wiedergefunden, Versuch {}",
+  "Wi-Fi de la central recuperado, intento {}",
+  "Wi-Fi della centrale ritrovato, tentativo {}",
+  "Wifi van de centrale teruggevonden, poging {}",
+  "Wi-Fi da central reencontrado, tentativa {}",
+  "Odnaleziono Wi-Fi centrali, próba {}"
+ ],
+ "Wi-Fi de la centrale pas retrouvé, essai {}": [
+  "Command station Wi-Fi not found, attempt {}",
+  "WLAN der Zentrale nicht gefunden, Versuch {}",
+  "Wi-Fi de la central no encontrado, intento {}",
+  "Wi-Fi della centrale non trovato, tentativo {}",
+  "Wifi van de centrale niet gevonden, poging {}",
+  "Wi-Fi da central não encontrado, tentativa {}",
+  "Nie znaleziono Wi-Fi centrali, próba {}"
+ ],
+ "Le Wi-Fi est bon mais la centrale ne répond pas : débranche-la 10 secondes": [
+  "The Wi-Fi is fine but the command station does not answer: unplug it for 10 seconds",
+  "Das WLAN ist gut, aber die Zentrale antwortet nicht: zieh sie 10 Sekunden vom Strom",
+  "El Wi-Fi está bien pero la central no responde: desenchúfala 10 segundos",
+  "Il Wi-Fi va bene ma la centrale non risponde: staccala per 10 secondi",
+  "De wifi is goed maar de centrale antwoordt niet: haal haar 10 seconden van de stroom",
+  "O Wi-Fi está bom mas a central não responde: desliga-a da tomada 10 segundos",
+  "Wi-Fi działa, ale centrala nie odpowiada: odłącz ją na 10 sekund"
+ ],
+ "Alimentation du Raspberry trop faible : change de chargeur ou de câble": [
+  "Raspberry power supply too weak: change the charger or the cable",
+  "Stromversorgung des Raspberry zu schwach: Netzteil oder Kabel wechseln",
+  "Alimentación del Raspberry demasiado débil: cambia el cargador o el cable",
+  "Alimentazione del Raspberry troppo debole: cambia caricatore o cavo",
+  "Voeding van de Raspberry te zwak: neem een andere lader of kabel",
+  "Alimentação do Raspberry demasiado fraca: troca o carregador ou o cabo",
+  "Zasilanie Raspberry za słabe: zmień ładowarkę lub kabel"
+ ],
+ "Alimentation du Raspberry redevenue bonne": [
+  "Raspberry power supply is fine again",
+  "Stromversorgung des Raspberry wieder gut",
+  "La alimentación del Raspberry vuelve a ser buena",
+  "Alimentazione del Raspberry di nuovo buona",
+  "Voeding van de Raspberry weer goed",
+  "Alimentação do Raspberry novamente boa",
+  "Zasilanie Raspberry znów dobre"
+ ],
+ "Loco {} : arrêt, par {}": [
+  "Loco {}: stop, by {}",
+  "Lok {}: Halt, von {}",
+  "Loco {}: parada, por {}",
+  "Loco {}: arresto, da {}",
+  "Loc {}: stop, door {}",
+  "Loco {}: paragem, por {}",
+  "Lokomotywa {}: stop, przez {}"
+ ],
+ "Loco {} : vitesse {} en avant, par {}": [
+  "Loco {}: speed {} forward, by {}",
+  "Lok {}: Fahrstufe {} vorwärts, von {}",
+  "Loco {}: velocidad {} adelante, por {}",
+  "Loco {}: velocità {} avanti, da {}",
+  "Loc {}: snelheid {} vooruit, door {}",
+  "Loco {}: velocidade {} para a frente, por {}",
+  "Lokomotywa {}: prędkość {} do przodu, przez {}"
+ ],
+ "Loco {} : vitesse {} en arrière, par {}": [
+  "Loco {}: speed {} reverse, by {}",
+  "Lok {}: Fahrstufe {} rückwärts, von {}",
+  "Loco {}: velocidad {} atrás, por {}",
+  "Loco {}: velocità {} indietro, da {}",
+  "Loc {}: snelheid {} achteruit, door {}",
+  "Loco {}: velocidade {} para trás, por {}",
+  "Lokomotywa {}: prędkość {} do tyłu, przez {}"
+ ],
+ "Loco {} : fonction {} allumée, par {}": [
+  "Loco {}: function {} on, by {}",
+  "Lok {}: Funktion {} ein, von {}",
+  "Loco {}: función {} encendida, por {}",
+  "Loco {}: funzione {} accesa, da {}",
+  "Loc {}: functie {} aan, door {}",
+  "Loco {}: função {} ligada, por {}",
+  "Lokomotywa {}: funkcja {} włączona, przez {}"
+ ],
+ "Loco {} : fonction {} éteinte, par {}": [
+  "Loco {}: function {} off, by {}",
+  "Lok {}: Funktion {} aus, von {}",
+  "Loco {}: función {} apagada, por {}",
+  "Loco {}: funzione {} spenta, da {}",
+  "Loc {}: functie {} uit, door {}",
+  "Loco {}: função {} desligada, por {}",
+  "Lokomotywa {}: funkcja {} wyłączona, przez {}"
+ ],
+ "Loco {} : reprise par une autre manette": [
+  "Loco {}: taken over by another controller",
+  "Lok {}: von einem anderen Regler übernommen",
+  "Loco {}: tomada por otro mando",
+  "Loco {}: ripresa da un altro comando",
+  "Loc {}: overgenomen door een andere regelaar",
+  "Loco {}: retomada por outro comando",
+  "Lokomotywa {}: przejęta przez inny pilot"
+ ],
+ "Loco {} : arrêt redonné au retour de la centrale": [
+  "Loco {}: stop sent again when the command station came back",
+  "Lok {}: Halt nach Rückkehr der Zentrale erneut gesendet",
+  "Loco {}: parada reenviada al volver la central",
+  "Loco {}: arresto rinviato al ritorno della centrale",
+  "Loc {}: stop opnieuw gestuurd toen de centrale terugkwam",
+  "Loco {}: paragem reenviada no regresso da central",
+  "Lokomotywa {}: stop wysłany ponownie po powrocie centrali"
+ ],
+ "Appareil de {} relié": [
+  "{}’s device connected",
+  "Gerät von {} verbunden",
+  "Dispositivo de {} conectado",
+  "Dispositivo di {} collegato",
+  "Apparaat van {} verbonden",
+  "Aparelho de {} ligado",
+  "Urządzenie {} połączone"
+ ],
+ "Appareil de {} parti, sans nouvelles depuis {} s": [
+  "{}’s device gone, no news for {} s",
+  "Gerät von {} weg, seit {} s keine Nachricht",
+  "Dispositivo de {} perdido, sin noticias desde hace {} s",
+  "Dispositivo di {} sparito, nessuna notizia da {} s",
+  "Apparaat van {} weg, al {} s geen bericht",
+  "Aparelho de {} desapareceu, sem notícias há {} s",
+  "Urządzenie {} zniknęło, brak wieści od {} s"
+ ],
+ "Appareil de {} : Lokab perdu pendant {} s": [
+  "{}’s device: Lokab lost for {} s",
+  "Gerät von {}: Lokab {} s lang weg",
+  "Dispositivo de {}: Lokab perdido durante {} s",
+  "Dispositivo di {}: Lokab perso per {} s",
+  "Apparaat van {}: Lokab {} s weg",
+  "Aparelho de {}: Lokab perdido durante {} s",
+  "Urządzenie {}: brak Lokab przez {} s"
+ ],
+ "Lokab {} démarre": [
+  "Lokab {} is starting",
+  "Lokab {} startet",
+  "Lokab {} arranca",
+  "Lokab {} si avvia",
+  "Lokab {} start",
+  "Lokab {} arranca",
+  "Lokab {} uruchamia się"
+ ],
+ "Lokab s’arrête": [
+  "Lokab is stopping",
+  "Lokab hält an",
+  "Lokab se detiene",
+  "Lokab si ferma",
+  "Lokab stopt",
+  "Lokab para",
+  "Lokab zatrzymuje się"
  ]
 }

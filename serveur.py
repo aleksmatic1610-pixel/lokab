@@ -24,6 +24,7 @@ from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 from urllib.parse import unquote
 
 import acces
+import journal
 import maj
 import parc
 import reseau
@@ -166,6 +167,7 @@ comptes = lire()
 sessions = acces.Sessions(DONNEES)
 essais = acces.Essais()
 locos = parc.Parc(DONNEES)
+cahier = journal.Journal(DONNEES)
 reseaux = wifi.Wifi()
 versions = maj.Maj(DONNEES)
 
@@ -197,6 +199,8 @@ class Serveur(SimpleHTTPRequestHandler):
 
     def rend(self, code, objet, **entetes):
         corps = json.dumps(objet, ensure_ascii=False).encode()
+        if code >= 400:
+            cahier.note("technique", f"{code} {self.command} {self.path.split('?')[0][:80]} {objet.get('erreur', '') if isinstance(objet, dict) else ''}")
         self.send_response(code)
         for k, v in entetes.items():
             self.send_header(k.replace("_", "-"), v)
@@ -296,6 +300,16 @@ class Serveur(SimpleHTTPRequestHandler):
             if c is None:
                 return self.rend(403, {"erreur": "pas connecté"})
             return self.rend(200, versions.etat(self.admin(c)))
+        m = re.match(r"^/api/journal(/traces)?(?:\?(apres|minutes)=(\d{1,9}))?$", self.path)
+        if m:
+            with verrou:
+                ok = self.admin(self.moi())
+            if not ok:
+                return self.rend(403, {"erreur": "réservé aux admins"})
+            n = int(m[3] or 0)
+            if m[1]:
+                return self.rend(200, {"t": reseaux.traces(max(1, min(100_000, n)))})
+            return self.rend(200, cahier.donne(minutes=n) if m[2] == "minutes" else cahier.donne(n, maxi=400))
         if self.path == "/api/wifi":
             with verrou:
                 c = self.moi()
@@ -643,7 +657,7 @@ class Serveur(SimpleHTTPRequestHandler):
                 if centrale and any(l.get("v") for l in list(centrale.locos.values())):
                     return self.rend(409, {"erreur": "des trains roulent"})
                 z21.range_adresse(DONNEES, str(d.get("h")), d.get("p"))
-                vieille, centrale = centrale, z21.depuis(DONNEES)
+                vieille, centrale = centrale, z21.depuis(DONNEES, cahier)
                 if vieille:
                     vieille.ferme()
                 return self.rend(200, {"actif": True, **centrale.resume()})
@@ -798,11 +812,16 @@ if __name__ == "__main__":
             print("pas de cadenas :", e, flush=True)
         if cadenas:
             threading.Thread(target=cadenas.serve_forever, daemon=True).start()
-    centrale = z21.depuis(DONNEES)
+    journal.copie(cahier)
+    cahier.note("app", f"Lokab {maj.VERSION} démarre")
+    centrale = z21.depuis(DONNEES, cahier)
+    wifi.Gardien(reseaux, lambda: centrale, cahier, journal.sante).start()
 
     def fin(*_):
         if centrale:
             centrale.ferme()  # les trains menés depuis l'app s'arrêtent avec elle
+        cahier.note("app", "Lokab s’arrête")
+        cahier.ecris()
         os._exit(0)
     signal.signal(signal.SIGTERM, fin)
     signal.signal(signal.SIGINT, fin)

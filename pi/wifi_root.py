@@ -3,6 +3,7 @@
 
 Demandes, une ligne JSON : etat, cherche, relie (n = nom, m = mot de passe ou null si déjà enregistré, h = adresse de la centrale), mdp (n),
 coupe (jusqu'à la prochaine demande ou au redémarrage), oublie (n : le mot de passe est effacé),
+repare (niveau 1 à 3 : retrouve le Wi-Fi de la centrale quand il est perdu), traces (ce que le système a noté sur le Wi-Fi),
 borne (le Wi-Fi que le Raspberry émet, avec son mot de passe), change (n, m : son nouveau nom et son nouveau mot de passe).
 La connexion que le Raspberry émet s'appelle toujours « Trains » dans NetworkManager, quel que soit le nom qu'on voit sur les appareils.
 « Trains » et celui de la centrale partagent la même puce : même canal, et les deux se coupent pendant un changement.
@@ -179,7 +180,7 @@ def fichier(n, m, h):
     moi = ipaddress.IPv4Address((int(a) & ~255) + (250 if int(a) & 255 != 250 else 249))
     cle = protege(m) if m else ""
     secu = f"[wifi-security]\nkey-mgmt=wpa-psk\npsk={cle}\n\n" if m else ""
-    return ("[connection]\nid=Z21\ntype=wifi\ninterface-name=" + WL + "\nautoconnect=true\n\n"
+    return ("[connection]\nid=Z21\ntype=wifi\ninterface-name=" + WL + "\nautoconnect=true\nautoconnect-retries=0\n\n"
             "[wifi]\nmode=infrastructure\nssid=" + octets(n) + "\npowersave=2\n\n" + secu +
             f"[ipv4]\nmethod=manual\naddress1={moi}/32\nroute1={a}/32\nnever-default=true\nmay-fail=false\n\n[ipv6]\nmethod=disabled\n").encode()
 
@@ -198,6 +199,73 @@ def remet(av):
         nm("con", "down", "Trains", delai=15)
     if leve("Trains", 20, 3)[0] == 0:
         pose(os.path.join(E, "avant.json"), None)
+
+
+def demarrage():
+    return (lis("/proc/sys/kernel/random/boot_id") or b"?").decode().strip()
+
+
+def lien():
+    """La puce est-elle vraiment accrochée à un réseau ? NetworkManager peut le croire encore alors que c'est fini."""
+    t = cmd("iw", "dev", WL, "link", delai=10)[1]
+    m = re.search(r"signal: (-?\d+)", t)
+    return "Connected to" in t, int(m[1]) if m else None
+
+
+def repare(niveau):
+    """Retrouve le Wi-Fi de la centrale. 1 : sans toucher à « Trains ». 2 : « Trains » se coupe, car la puce cherche mal pendant qu'elle émet,
+    et suit la centrale si elle a changé de canal. 3 : la puce est aussi éteinte puis rallumée."""
+    if niveau not in (1, 2, 3):
+        return {"r": "invalide"}
+    if not nom_actuel() or lu("coupe.json", "") == demarrage():
+        return {"r": "rien"}  # pas de Wi-Fi choisi, ou coupé exprès
+    t = lis(os.path.join(C, T))
+    if niveau == 1 or t is None:
+        autour()
+        ok = leve("Z21", 20)[0] == 0
+    else:
+        garde("avant.json", {})
+        ok = False
+        try:
+            nm("con", "down", "Trains", delai=15)
+            if niveau == 3:
+                nm("con", "down", "Z21", delai=15)
+                for c, etat in ((AP, "down"), (WL, "down"), (WL, "up")):
+                    cmd("ip", "link", "set", c, etat, delai=10)
+                    time.sleep(1)
+                time.sleep(2)
+            for _ in range(3):
+                autour()
+                ok = leve("Z21", 20)[0] == 0
+                if ok:
+                    break
+                time.sleep(2)
+            c = canal(WL) if ok else 0
+            if 1 <= c <= 13:
+                neuf = re.sub(rb"(?m)^channel=.*$", b"channel=%d" % c, t)
+                if neuf != t:
+                    pose(os.path.join(C, T), neuf)
+                    nm("con", "reload", delai=15)
+                    time.sleep(1)
+        finally:
+            # « Trains » passe avant tout : sans lui, plus personne ne peut ouvrir Lokab
+            if leve("Trains", 20, 3)[0]:
+                nm("con", "down", "Z21", delai=15)
+                leve("Trains", 20, 3)
+            if actif("Trains"):
+                pose(os.path.join(E, "avant.json"), None)
+    l, s = lien()
+    return {"r": "ok" if ok and l and actif("Z21") else "echec", "s": s, "c": canal(WL)}
+
+
+def traces(minutes):
+    """Les lignes du système sur le Wi-Fi. Les adresses des appareils sont presque toutes cachées : ce texte sera envoyé à quelqu'un."""
+    if type(minutes) is not int or not 1 <= minutes <= 100_000:
+        return {"r": "invalide"}
+    t = cmd("journalctl", "-b", "--no-pager", "-o", "short-iso", "-n", "1500", "--since", f"-{minutes}min", "_SYSTEMD_UNIT=NetworkManager.service", "+",
+            "_SYSTEMD_UNIT=wpa_supplicant.service", "+", "_TRANSPORT=kernel", delai=20)[1]
+    t = re.sub(r"(?i)\b(?:[0-9a-f]{2}:){4}([0-9a-f]{2}:[0-9a-f]{2})\b", r"…\1", t)
+    return {"r": "ok", "t": t[-120_000:]}
 
 
 def relie(n, m, h):
@@ -243,6 +311,7 @@ def relie(n, m, h):
         else:
             remet(av)
     if r == "ok":
+        pose(os.path.join(E, "coupe.json"), None)
         d.pop(n, None)
         d[n] = m
         garde("connus.json", dict(list(d.items())[-CONNUS:]))
@@ -320,8 +389,13 @@ def traite(d):
     if op == "cherche":
         return cherche()
     if op == "coupe":
+        garde("coupe.json", demarrage())  # voulu : Lokab ne la relance pas tout seul avant le prochain démarrage
         nm("con", "down", "Z21", delai=15)
         return {"r": "echec" if actif("Z21") else "ok"}
+    if op == "repare":
+        return repare(d.get("niveau"))
+    if op == "traces":
+        return traces(d.get("minutes"))
     if op == "borne":
         return {"r": "ok", "m": nm("-s", "-e", "no", "-g", "802-11-wireless-security.psk", "con", "show", "Trains", delai=10)[1].rstrip("\n")}
     if op == "change":

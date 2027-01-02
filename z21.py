@@ -20,7 +20,7 @@ import time
 
 USINE = "192.168.0.111"  # l'adresse d'une Z21 qui sort de sa boîte
 MODELES = {0x200: "Z21", 0x201: "Z21", 0x202: "SmartRail", 0x203: "z21", 0x204: "z21 start", 0x211: "Z21 XL", 0x215: "Z21 START newGen", 0x301: "Z21 pro LINK"}
-MUET = 3.0        # secondes sans réponse de la Z21 avant de la dire perdue
+MUET = 6.0        # secondes sans réponse de la Z21 avant de la dire perdue
 DELAI = (2, 30)   # bornes du délai avant arrêt quand un appareil disparaît ; 0 = ses trains continuent
 
 
@@ -81,11 +81,14 @@ def ecrit_cv(n, v):
     return x(0x24, 0x12, (n - 1) >> 8, (n - 1) & 0xFF, v)
 
 
+VOIE = {"ok": "Courant sur la voie", "arret": "Tous les trains sont arrêtés", "coupee": "La voie est sans courant", "court": "Court-circuit sur la voie",
+        "prog": "La Z21 est en mode programmation"}
 STOP, COURANT, COUPE = x(0x80), x(0x21, 0x81), x(0x21, 0x80)
 
 
 class Z21:
-    def __init__(self, hote, port=21105):
+    def __init__(self, hote, port=21105, journal=None):
+        self.j = journal
         self.cible = (hote, port)
         self.v = threading.RLock()
         self.s = socket.socket(socket.AF_INET, socket.SOCK_DGRAM)
@@ -96,6 +99,7 @@ class Z21:
         self.locos = {}           # adresse : {v, av, f, crans, t}
         self.meneur = {}          # adresse : [appareil, nom, dernier ordre]
         self.app = {}             # appareil : {t, n, delai, seq}
+        self.dus = {}             # arrêts donnés pendant que la Z21 était perdue : redonnés à son retour
         self.suivies = {}         # adresse : dernière demande de suivi
         self.fini = False
         self.trace = collections.deque(maxlen=60)  # derniers échanges, écrits si la Z21 se tait
@@ -106,6 +110,10 @@ class Z21:
         self.compteur = int(time.time()) & 0xFFFFFF
         threading.Thread(target=self.ecoute, daemon=True).start()
         threading.Thread(target=self.veille, daemon=True).start()
+
+    def dit(self, sorte, texte):
+        if self.j:
+            self.j.note(sorte, texte)
 
     # ---- réseau
     def envoie(self, *trames):
@@ -165,6 +173,7 @@ class Z21:
                     # une autre manette (app Roco, télécommande) a repris ce train
                     if a in self.meneur and "o" in l and (vitesse_octet(d[4], cr), d[4] & 0x80) != (vitesse_octet(l["o"], cr), l["o"] & 0x80):
                         self.meneur.pop(a)
+                        self.dit("train", f"Loco {a} : reprise par une autre manette")
                     l.update(v=vitesse_octet(d[4], cr), av=bool(d[4] & 0x80), crans=cr)
                 l["f"] = {**f, **{n: e for n, (e, t) in l.get("fo", {}).items() if time.time() - t < 0.6}}
 
@@ -176,7 +185,7 @@ class Z21:
 
     def veille(self):
         """Une question par seconde à la Z21, et l'arrêt des trains dont l'appareil a disparu."""
-        tour, avant = 0, False
+        tour, avant, voie = 0, False, None
         while not self.fini:
             with self.v:
                 t = time.time()
@@ -185,19 +194,31 @@ class Z21:
                     if not ici or not avant or tour % 300 == 0:
                         self.envoie(trame(0x50, struct.pack("<I", 0x10101)), x(0x21, 0x24))
                     if ici != avant:
-                        print("Z21 reliée" if ici else "Z21 muette, derniers échanges :", flush=True)
-                        for q, s, o in [] if ici else list(self.trace):
-                            print(f"{q % 3600:.2f} {s} {o.hex()}", flush=True)
+                        print("Z21 OK" if ici else "Z21 silent, last frames:", flush=True)
+                        L = [] if ici else [f"{q % 3600:.2f}{s}{o.hex()}" for q, s, o in self.trace]
+                        for k in range(0, len(L), 6):
+                            print("  ".join(L[k:k + 6]), flush=True)
+                    if ici and not avant:
+                        for a, l in list(self.dus.items()):
+                            for _ in range(3):
+                                self.envoie(conduire(a, 0, *l))
+                            self.dit("train", f"Loco {a} : arrêt redonné au retour de la centrale")
+                        self.dus.clear()
                     avant = ici
                     self.envoie(trame(0x85))
                     # la Z21 annonce les changements d'elle-même ; on relit une loco par seconde, par prudence
                     L = [a for a, q in self.suivies.items() if t - q < 5]
                     if L:
                         self.envoie(x(0xE3, 0xF0, *adr(L[tour // 10 % len(L)])))
+                if self.voie != voie:
+                    voie = self.voie
+                    self.dit("liaison" if voie == "court" else "train", VOIE.get(voie, str(voie)))
                 if self.cvi and t - self.cvt > 8 and not self.cvoccupe.locked():
                     self.fin_cv()  # l'appareil est parti sans rendre la voie
                 for i, p in list(self.app.items()):
                     if t - p["t"] > (p["delai"] or DELAI[1]) and (p["delai"] or not self.mene(i)):
+                        if p["nom"]:
+                            self.dit("app", f"Appareil de {p['nom']} parti, sans nouvelles depuis {round(t - p['t'])} s")
                         self.oublie(i)
             tour += 1
             time.sleep(0.1)
@@ -207,6 +228,14 @@ class Z21:
         l = self.locos.setdefault(a, {"f": {}})
         l.update(v=max(0, v), av=av, crans=crans, t=time.time(), o=octet_vitesse(v, crans) | (0x80 if av else 0))
         self.envoie(conduire(a, v, av, crans))
+        self.du(a, v, av, crans)
+
+    def du(self, a, v, av, crans):
+        """Un arrêt donné à une Z21 perdue part dans le vide, et le train roule encore : il faudra le redonner."""
+        if v <= 0 and not self.ok():
+            self.dus[a] = (av, crans)
+        else:
+            self.dus.pop(a, None)
 
     def mene(self, i):
         """Cet appareil a-t-il encore un train qui roule ?"""
@@ -343,9 +372,14 @@ class Z21:
                 # appareil inconnu ou revenu après son arrêt : ses anciens ordres ne valent plus rien
                 if p is None:
                     self.compteur += 1
-                    p = self.app[i] = {"n": self.compteur, "seq": {}}
+                    p = self.app[i] = {"n": self.compteur, "seq": {}, "nom": ""}
                 neuf, ordres = True, []
             p["t"] = t
+            if nom and nom != p["nom"]:
+                p["nom"] = nom
+                self.dit("app", f"Appareil de {nom} relié")
+            if type(d.get("p")) is int and 0 < d["p"] < 100_000:
+                self.dit("app", f"Appareil de {nom} : Lokab perdu pendant {d['p']} s")
             q = d["delai"] if type(d.get("delai")) in (int, float) else 4
             p["delai"] = 0 if q == 0 else max(DELAI[0], min(DELAI[1], q))
             for a in suivi:
@@ -382,6 +416,8 @@ class Z21:
                     self.meneur[a] = [i, nom, t]
                 if v is not None:
                     self.ordre(a, v, o.get("av", l.get("av", True)), o.get("cr", 128))
+                    if self.j:
+                        self.j.vitesse(a, v, o.get("av", l.get("av", True)), nom)
                     if v < 0:
                         self.envoie(conduire(a, -1, o.get("av", l.get("av", True)), o.get("cr", 128)))
                 for n, on in o.get("f", []):
@@ -389,6 +425,7 @@ class Z21:
                     q.setdefault("f", {})[n] = on
                     q.setdefault("fo", {})[n] = (on, t)
                     self.envoie(fonction(a, n, on))
+                    self.dit("train", f"Loco {a} : fonction {n} {'allumée' if on else 'éteinte'}, par {nom}")
             L = {}
             for a in suivi:
                 l, m = self.locos.get(a), self.actif(a)
@@ -474,7 +511,7 @@ def range_adresse(dossier, h, p):
     os.replace(f + ".tmp", f)
 
 
-def depuis(dossier):
+def depuis(dossier, journal=None):
     """Adresse de la Z21 dans <données>/z21.txt ou POSTE_Z21. Sans adresse, la page dit que la centrale n'est pas reliée."""
     t = os.environ.get("POSTE_Z21", "")
     try:
@@ -483,7 +520,7 @@ def depuis(dossier):
     except FileNotFoundError:
         pass
     m = re.match(r"^\s*(\d{1,3}(?:\.\d{1,3}){3})(?::(\d{1,5}))?\s*$", t)
-    return Z21(m[1], int(m[2] or 21105)) if m else None
+    return Z21(m[1], int(m[2] or 21105), journal) if m else None
 
 
 if __name__ == "__main__":  # z21.py [adresse] : une centrale répond-elle ?
