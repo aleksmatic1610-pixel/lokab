@@ -24,6 +24,7 @@ from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 from urllib.parse import unquote
 
 import acces
+import console
 import journal
 import maj
 import parc
@@ -170,6 +171,7 @@ locos = parc.Parc(DONNEES)
 cahier = journal.Journal(DONNEES)
 reseaux = wifi.Wifi()
 versions = maj.Maj(DONNEES)
+terminal = console.Console(reseaux, cahier)
 
 
 class Serveur(SimpleHTTPRequestHandler):
@@ -310,6 +312,14 @@ class Serveur(SimpleHTTPRequestHandler):
             if m[1]:
                 return self.rend(200, {"t": reseaux.traces(max(1, min(100_000, n)))})
             return self.rend(200, cahier.donne(minutes=n) if m[2] == "minutes" else cahier.donne(n, maxi=400))
+        m = re.match(r"^/api/console\?num=(\d{1,9})&n=(\d{1,12})$", self.path)
+        if m:
+            with verrou:
+                c = self.moi()
+            if not self.admin(c):
+                return self.rend(403, {"erreur": "réservé aux admins"})
+            r = terminal.lis(c["id"], int(m[1]), int(m[2]))
+            return self.rend(200, {**(r or {"ouverte": False, "num": 0, "n": 0, "d": "", "neuf": False}), "cadenas": bool(cadenas)})
         if self.path == "/api/wifi":
             with verrou:
                 c = self.moi()
@@ -376,6 +386,10 @@ class Serveur(SimpleHTTPRequestHandler):
             return self.wifi()
         if self.path in ("/api/maj/cherche", "/api/maj/installe", "/api/maj/revient"):
             return self.maj(self.path.rsplit("/", 1)[1]) if self.objet() is not None else None
+        if self.path in ("/api/console/ouvre", "/api/console/tape", "/api/console/taille", "/api/console/ferme"):
+            return self.console(self.path.rsplit("/", 1)[1])
+        if self.path in ("/api/raspberry/eteint", "/api/raspberry/redemarre"):
+            return self.raspberry(self.path.rsplit("/", 1)[1])
         if self.path in ("/api/entre", "/api/sors", "/api/code", "/api/comptes"):
             return self.porte()
         m = re.match(r"^/api/comptes/([\w-]{1,40})/enleve-code$", self.path)
@@ -448,6 +462,9 @@ class Serveur(SimpleHTTPRequestHandler):
         ck = self.headers.get("Cookie")
         if self.path == "/api/sors":
             with verrou:
+                c = self.moi()
+                if c:
+                    terminal.ferme(c["id"])  # en partant, on ne laisse pas une session ouverte derrière soi
                 return self.rend(200, {"ok": True}, Set_Cookie=sessions.ferme(ck, self.sur()))
         with verrou:
             if self.path == "/api/entre":
@@ -514,6 +531,7 @@ class Serveur(SimpleHTTPRequestHandler):
                 return self.rend(410, {"erreur": "compte supprimé"})
             acces.pose_code(c, None)
             c["ad"] = False
+            terminal.ferme(i)
             essais.bon(i)
             sessions.chasse(i)
             ecrire(comptes)
@@ -614,6 +632,51 @@ class Serveur(SimpleHTTPRequestHandler):
         op = self.path.rsplit("/", 1)[1]
         if not reseaux.lance(op, n if op in ("relie", "oublie", "change") else None, m if op in ("relie", "change") else None, centrale.cible[0] if centrale else z21.USINE):
             return self.rend(409, {"erreur": "occupé"})
+        self.rend(200, {"ok": True})
+
+    def console(self, op):
+        """Réservé aux admins : ouvrir la console, y taper, donner sa taille, la fermer. Le mot de passe du Raspberry est demandé dedans, par le système."""
+        d = self.objet(200_000)
+        if d is None:
+            return
+        with verrou:
+            c = self.moi()
+        if not self.admin(c):
+            return self.rend(403, {"erreur": "réservé aux admins"})
+        i, l, k = c["id"], d.get("l"), d.get("c")
+        if op == "ferme":
+            terminal.ferme(i)
+            return self.rend(200, {"ok": True})
+        if op == "tape":
+            t = d.get("t")
+            if not isinstance(t, str) or not 0 < len(t) <= 50_000:
+                return self.rend(400, {"erreur": "contenu invalide"})
+            return self.rend(200, {"ok": True}) if terminal.tape(i, t) else self.rend(410, {"erreur": "console fermée"})
+        if type(l) is not int or type(k) is not int or not 5 <= l <= 200 or not 20 <= k <= 400:
+            return self.rend(400, {"erreur": "contenu invalide"})
+        if op == "taille":
+            return self.rend(200, {"ok": terminal.taille(i, l, k)})
+        r = terminal.ouvre(i, c.get("n", ""), l, k)
+        self.rend({"ok": 200, "prise": 409}.get(r, 502), {"ok": True} if r == "ok" else {"erreur": r, "qui": terminal.nom if r == "prise" else ""})
+
+    def raspberry(self, op):
+        """Réservé aux admins : éteindre ou redémarrer le Raspberry."""
+        if self.objet() is None:
+            return
+        with verrou:
+            c = self.moi()
+        if not self.admin(c):
+            return self.rend(403, {"erreur": "réservé aux admins"})
+        # centrale perdue : redémarrer peut être le remède, on ne le refuse pas
+        if centrale and centrale.ok() and (centrale.cvi or any(l.get("v") for l in list(centrale.locos.values()))):
+            return self.rend(409, {"erreur": "des trains roulent"})
+        if versions.occupe in ("installe", "revient"):
+            return self.rend(423, {"erreur": "occupé"})
+        r = reseaux.demande({"op": op}, 30).get("r")
+        if r != "ok":
+            return self.rend(423 if r == "occupe" else 502, {"erreur": r})
+        cahier.note("app", f"Raspberry {'éteint' if op == 'eteint' else 'redémarré'}, par {c.get('n', '')}")
+        cahier.ecris()
         self.rend(200, {"ok": True})
 
     def paquet(self, n):
@@ -753,6 +816,8 @@ class Serveur(SimpleHTTPRequestHandler):
                 if not d["ad"] and not [x for x in admins() if x is not c]:
                     return self.rend(409, {"erreur": "dernier admin"})
                 c["ad"] = d["ad"]
+                if not d["ad"]:
+                    terminal.ferme(i)
             else:
                 if c is not m:
                     return self.rend(403, {"erreur": "ce compte n'est pas à toi"})
@@ -794,6 +859,7 @@ class Serveur(SimpleHTTPRequestHandler):
                 return self.rend(403, {"erreur": "réservé aux admins"})
             comptes[:] = [c for c in comptes if c["id"] != i]
             sessions.chasse(i)
+            terminal.ferme(i)
             presence.pop(i, None)
             ecrire(comptes)
         self.rend(200, {"ok": True})

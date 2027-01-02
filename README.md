@@ -10,16 +10,16 @@ Drive your model trains from any phone, tablet or computer, with a Raspberry Pi 
 
 ## Install
 
-> The ready-made SD card image is in [**Releases**](https://github.com/aleksmatic1610-pixel/lokab/releases/latest).
+> The ready-made SD card image: [**lokab-os-1.0.1.img.xz**](https://github.com/aleksmatic1610-pixel/lokab/releases/download/v1.0.5/lokab-os-1.0.1.img.xz). Then update from the app.
 
-1. Download `lokab-os-….img.xz` from the **Releases** page.
+1. Download [`lokab-os-1.0.1.img.xz`](https://github.com/aleksmatic1610-pixel/lokab/releases/download/v1.0.5/lokab-os-1.0.1.img.xz).
 2. Write it to an SD card (8 GB or more) with [Raspberry Pi Imager](https://www.raspberrypi.com/software/), "Use custom". Do **not** apply OS customisation.
 3. Put the card in the Raspberry Pi 4 and plug it in. The first start takes a few minutes.
 4. On your phone, join the Wi-Fi `Trains`, password `12345678`, then open <http://lokab.local>.
 5. Type your name and choose a code: the first person becomes the admin.
 6. In **Connection**, choose the Wi-Fi of your command station.
 
-**Change the password of the `Trains` Wi-Fi right away**, in **Connection**: it is written here, so everybody knows it. The same goes for the keyboard login, `lokab` / `Trains` (change it with `passwd`). SSH is closed by default.
+**Change the password of the `Trains` Wi-Fi right away**, in **Connection**: it is written here, so everybody knows it. The same goes for the keyboard login, `lokab` / `Trains` (change it with `passwd`). SSH is closed by default. An admin can also open a **Console** in the menu: it asks for the same `lokab` password, then `sudo` and `apt` work as usual (`apt` needs the Raspberry plugged into your router).
 
 Do not open Lokab to the Internet (no port forwarding on your router). It is made for your home network.
 
@@ -60,9 +60,9 @@ To send your own changes to your own Raspberry with the **Update** page, create 
 
 Conduis tes trains miniatures depuis un téléphone, une tablette ou un ordinateur, avec un Raspberry Pi 4 et une centrale Z21.
 
-> L'image prête à flasher est dans [**Releases**](https://github.com/aleksmatic1610-pixel/lokab/releases/latest).
+> L'image prête à flasher : [**lokab-os-1.0.1.img.xz**](https://github.com/aleksmatic1610-pixel/lokab/releases/download/v1.0.5/lokab-os-1.0.1.img.xz). Ensuite, mets à jour depuis l'app.
 
-1. Télécharge `lokab-os-….img.xz` dans **Releases** et écris-le sur une carte SD (8 Go ou plus) avec Raspberry Pi Imager, sans personnalisation.
+1. Télécharge [`lokab-os-1.0.1.img.xz`](https://github.com/aleksmatic1610-pixel/lokab/releases/download/v1.0.5/lokab-os-1.0.1.img.xz) et écris-le sur une carte SD (8 Go ou plus) avec Raspberry Pi Imager, sans personnalisation.
 2. Mets la carte dans le Raspberry Pi 4 et branche-le. Le premier démarrage prend quelques minutes.
 3. Sur ton téléphone, rejoins le Wi-Fi `Trains`, mot de passe `12345678`, puis ouvre <http://lokab.local>. La langue se choisit en haut de la page.
 4. Écris ton nom et choisis un code : la première personne devient l'admin.

@@ -4471,5 +4471,329 @@
   "Lokab stopt",
   "Lokab para",
   "Lokab zatrzymuje się"
+ ],
+ "Taper des commandes sur le Raspberry": [
+  "Type commands on the Raspberry",
+  "Befehle auf dem Raspberry eingeben",
+  "Escribir comandos en el Raspberry",
+  "Scrivere comandi sul Raspberry",
+  "Opdrachten typen op de Raspberry",
+  "Escrever comandos no Raspberry",
+  "Wpisywanie poleceń na Raspberry"
+ ],
+ "C’est une vraie session : tu peux tout faire avec sudo, et tout casser aussi.": [
+  "This is a real session: with sudo you can do anything, and break anything too.",
+  "Das ist eine echte Sitzung: Mit sudo kannst du alles tun und auch alles kaputt machen.",
+  "Es una sesión real: con sudo puedes hacerlo todo, y también romperlo todo.",
+  "È una vera sessione: con sudo puoi fare tutto, e anche rompere tutto.",
+  "Dit is een echte sessie: met sudo kun je alles doen, en ook alles stukmaken.",
+  "É uma sessão real: com sudo podes fazer tudo, e estragar tudo também.",
+  "To prawdziwa sesja: z sudo możesz zrobić wszystko i wszystko zepsuć."
+ ],
+ "Seul un admin ouvre la console.": [
+  "Only an admin can open the console.",
+  "Nur ein Admin öffnet die Konsole.",
+  "Solo un admin abre la consola.",
+  "Solo un admin apre la console.",
+  "Alleen een admin opent de console.",
+  "Só um admin abre a consola.",
+  "Tylko administrator otwiera konsolę."
+ ],
+ "Celui du Raspberry. Au départ, c’est Trains. Pour le changer, tape passwd.": [
+  "The Raspberry’s own. At first it is Trains. To change it, type passwd.",
+  "Das des Raspberry. Am Anfang ist es Trains. Zum Ändern passwd eingeben.",
+  "La del Raspberry. Al principio es Trains. Para cambiarla, escribe passwd.",
+  "Quella del Raspberry. All’inizio è Trains. Per cambiarla, scrivi passwd.",
+  "Dat van de Raspberry. In het begin is het Trains. Typ passwd om het te wijzigen.",
+  "A do Raspberry. No início é Trains. Para a mudar, escreve passwd.",
+  "Hasło Raspberry. Na początku to Trains. Aby je zmienić, wpisz passwd."
+ ],
+ "apt a besoin d’Internet": [
+  "apt needs the Internet",
+  "apt braucht Internet",
+  "apt necesita Internet",
+  "apt ha bisogno di Internet",
+  "apt heeft internet nodig",
+  "apt precisa de Internet",
+  "apt potrzebuje internetu"
+ ],
+ "Branche le Raspberry à ta box avec un câble.": [
+  "Plug the Raspberry into your router with a cable.",
+  "Verbinde den Raspberry per Kabel mit deinem Router.",
+  "Conecta el Raspberry a tu router con un cable.",
+  "Collega il Raspberry al router con un cavo.",
+  "Sluit de Raspberry met een kabel aan op je router.",
+  "Liga o Raspberry ao router com um cabo.",
+  "Podłącz Raspberry do routera kablem."
+ ],
+ "Cette page n’est pas chiffrée": [
+  "This page is not encrypted",
+  "Diese Seite ist nicht verschlüsselt",
+  "Esta página no está cifrada",
+  "Questa pagina non è cifrata",
+  "Deze pagina is niet versleuteld",
+  "Esta página não está cifrada",
+  "Ta strona nie jest szyfrowana"
+ ],
+ "Sur un réseau que tu ne connais pas, ouvre plutôt la page chiffrée : ton mot de passe voyage caché.": [
+  "On a network you don’t know, open the encrypted page instead: your password travels hidden.",
+  "In einem fremden Netz öffne besser die verschlüsselte Seite: Dein Passwort bleibt verborgen.",
+  "En una red que no conoces, abre mejor la página cifrada: tu contraseña viaja oculta.",
+  "Su una rete che non conosci, apri piuttosto la pagina cifrata: la password viaggia nascosta.",
+  "Open op een onbekend netwerk liever de versleutelde pagina: je wachtwoord blijft verborgen.",
+  "Numa rede que não conheces, abre antes a página cifrada: a tua palavra-passe viaja escondida.",
+  "W nieznanej sieci otwórz raczej stronę szyfrowaną: hasło będzie ukryte."
+ ],
+ "Ouvrir la console": [
+  "Open the console",
+  "Konsole öffnen",
+  "Abrir la consola",
+  "Apri la console",
+  "Console openen",
+  "Abrir a consola",
+  "Otwórz konsolę"
+ ],
+ "Fermer la console": [
+  "Close the console",
+  "Konsole schließen",
+  "Cerrar la consola",
+  "Chiudi la console",
+  "Console sluiten",
+  "Fechar a consola",
+  "Zamknij konsolę"
+ ],
+ "Console": [
+  "Console",
+  "Konsole",
+  "Consola",
+  "Console",
+  "Console",
+  "Consola",
+  "Konsola"
+ ],
+ "Échap": [
+  "Esc",
+  "Esc",
+  "Esc",
+  "Esc",
+  "Esc",
+  "Esc",
+  "Esc"
+ ],
+ "Coller": [
+  "Paste",
+  "Einfügen",
+  "Pegar",
+  "Incolla",
+  "Plakken",
+  "Colar",
+  "Wklej"
+ ],
+ "Coller dans la console": [
+  "Paste into the console",
+  "In die Konsole einfügen",
+  "Pegar en la consola",
+  "Incolla nella console",
+  "In de console plakken",
+  "Colar na consola",
+  "Wklej do konsoli"
+ ],
+ "Texte à coller": [
+  "Text to paste",
+  "Einzufügender Text",
+  "Texto para pegar",
+  "Testo da incollare",
+  "Te plakken tekst",
+  "Texto a colar",
+  "Tekst do wklejenia"
+ ],
+ "Reconnexion…": [
+  "Reconnecting…",
+  "Verbinde neu…",
+  "Reconectando…",
+  "Riconnessione…",
+  "Opnieuw verbinden…",
+  "A ligar de novo…",
+  "Ponowne łączenie…"
+ ],
+ "Console fermée": [
+  "Console closed",
+  "Konsole geschlossen",
+  "Consola cerrada",
+  "Console chiusa",
+  "Console gesloten",
+  "Consola fechada",
+  "Konsola zamknięta"
+ ],
+ "Console déjà ouverte": [
+  "Console already open",
+  "Konsole schon offen",
+  "Consola ya abierta",
+  "Console già aperta",
+  "Console al geopend",
+  "Consola já aberta",
+  "Konsola już otwarta"
+ ],
+ "Une seule personne à la fois. Elle se ferme toute seule après 15 minutes sans rien faire.": [
+  "One person at a time. It closes by itself after 15 minutes of doing nothing.",
+  "Nur eine Person zur gleichen Zeit. Nach 15 Minuten ohne Aktivität schließt sie sich von selbst.",
+  "Una sola persona a la vez. Se cierra sola tras 15 minutos sin hacer nada.",
+  "Una sola persona alla volta. Si chiude da sola dopo 15 minuti di inattività.",
+  "Eén persoon tegelijk. Ze sluit vanzelf na 15 minuten niets doen.",
+  "Uma só pessoa de cada vez. Fecha sozinha após 15 minutos sem fazer nada.",
+  "Tylko jedna osoba naraz. Zamyka się sama po 15 minutach bezczynności."
+ ],
+ "La console ne s’ouvre pas. Redémarre le Raspberry, puis réessaie.": [
+  "The console does not open. Restart the Raspberry, then try again.",
+  "Die Konsole öffnet sich nicht. Starte den Raspberry neu und versuche es noch einmal.",
+  "La consola no se abre. Reinicia el Raspberry y vuelve a intentarlo.",
+  "La console non si apre. Riavvia il Raspberry, poi riprova.",
+  "De console gaat niet open. Herstart de Raspberry en probeer opnieuw.",
+  "A consola não abre. Reinicia o Raspberry e tenta de novo.",
+  "Konsola się nie otwiera. Uruchom Raspberry ponownie i spróbuj jeszcze raz."
+ ],
+ "Éteindre": [
+  "Turn off",
+  "Ausschalten",
+  "Apagar",
+  "Spegni",
+  "Uitzetten",
+  "Desligar",
+  "Wyłącz"
+ ],
+ "Redémarrer": [
+  "Restart",
+  "Neu starten",
+  "Reiniciar",
+  "Riavvia",
+  "Herstarten",
+  "Reiniciar",
+  "Uruchom ponownie"
+ ],
+ "Éteindre le Raspberry ?": [
+  "Turn off the Raspberry?",
+  "Raspberry ausschalten?",
+  "¿Apagar el Raspberry?",
+  "Spegnere il Raspberry?",
+  "Raspberry uitzetten?",
+  "Desligar o Raspberry?",
+  "Wyłączyć Raspberry?"
+ ],
+ "Redémarrer le Raspberry ?": [
+  "Restart the Raspberry?",
+  "Raspberry neu starten?",
+  "¿Reiniciar el Raspberry?",
+  "Riavviare il Raspberry?",
+  "Raspberry herstarten?",
+  "Reiniciar o Raspberry?",
+  "Uruchomić Raspberry ponownie?"
+ ],
+ "Plus personne ne pourra conduire avec Lokab, jusqu’à ce que tu le rallumes.": [
+  "Nobody will be able to drive with Lokab until you turn it on again.",
+  "Niemand kann mit Lokab fahren, bis du ihn wieder einschaltest.",
+  "Nadie podrá conducir con Lokab hasta que lo vuelvas a encender.",
+  "Nessuno potrà guidare con Lokab finché non lo riaccendi.",
+  "Niemand kan met Lokab rijden tot je hem weer aanzet.",
+  "Ninguém poderá conduzir com o Lokab até o voltares a ligar.",
+  "Nikt nie będzie mógł jeździć z Lokab, dopóki go nie włączysz."
+ ],
+ "Plus personne ne pourra conduire avec Lokab pendant une minute environ.": [
+  "Nobody will be able to drive with Lokab for about a minute.",
+  "Etwa eine Minute lang kann niemand mit Lokab fahren.",
+  "Nadie podrá conducir con Lokab durante un minuto más o menos.",
+  "Nessuno potrà guidare con Lokab per circa un minuto.",
+  "Ongeveer een minuut lang kan niemand met Lokab rijden.",
+  "Ninguém poderá conduzir com o Lokab durante cerca de um minuto.",
+  "Przez około minutę nikt nie będzie mógł jeździć z Lokab."
+ ],
+ "Le Raspberry s’éteint": [
+  "The Raspberry is turning off",
+  "Der Raspberry schaltet sich aus",
+  "El Raspberry se está apagando",
+  "Il Raspberry si sta spegnendo",
+  "De Raspberry gaat uit",
+  "O Raspberry está a desligar-se",
+  "Raspberry się wyłącza"
+ ],
+ "Le Raspberry redémarre": [
+  "The Raspberry is restarting",
+  "Der Raspberry startet neu",
+  "El Raspberry se está reiniciando",
+  "Il Raspberry si sta riavviando",
+  "De Raspberry herstart",
+  "O Raspberry está a reiniciar",
+  "Raspberry uruchamia się ponownie"
+ ],
+ "Attends que la petite lumière verte ne clignote plus. Ensuite, tu peux le débrancher.": [
+  "Wait until the small green light stops blinking. Then you can unplug it.",
+  "Warte, bis das kleine grüne Licht nicht mehr blinkt. Dann kannst du ihn ausstecken.",
+  "Espera a que la lucecita verde deje de parpadear. Después puedes desenchufarlo.",
+  "Aspetta che la lucina verde smetta di lampeggiare. Poi puoi staccarlo.",
+  "Wacht tot het groene lampje niet meer knippert. Daarna kun je de stekker eruit halen.",
+  "Espera que a luzinha verde deixe de piscar. Depois podes desligá-lo da tomada.",
+  "Poczekaj, aż zielona lampka przestanie migać. Potem możesz go odłączyć."
+ ],
+ "Pour le rallumer, débranche-le puis rebranche-le.": [
+  "To turn it on again, unplug it and plug it back in.",
+  "Zum Einschalten aus- und wieder einstecken.",
+  "Para volver a encenderlo, desenchúfalo y vuelve a enchufarlo.",
+  "Per riaccenderlo, staccalo e riattaccalo.",
+  "Haal de stekker eruit en steek hem er weer in om hem aan te zetten.",
+  "Para o ligar de novo, tira-o da tomada e volta a pô-lo.",
+  "Aby go włączyć, odłącz go i podłącz ponownie."
+ ],
+ "Lokab revient tout seul, en une minute environ. Si ton téléphone a changé de Wi-Fi, remets-le sur celui du Raspberry.": [
+  "Lokab comes back by itself in about a minute. If your phone switched to another Wi-Fi, put it back on the Raspberry’s.",
+  "Lokab kommt in etwa einer Minute von selbst zurück. Wenn dein Handy das WLAN gewechselt hat, verbinde es wieder mit dem des Raspberry.",
+  "Lokab vuelve solo en un minuto más o menos. Si tu teléfono cambió de wifi, vuelve a conectarlo a la del Raspberry.",
+  "Lokab torna da solo in circa un minuto. Se il telefono ha cambiato Wi-Fi, rimettilo su quello del Raspberry.",
+  "Lokab komt na ongeveer een minuut vanzelf terug. Is je telefoon van wifi veranderd, zet hem dan weer op die van de Raspberry.",
+  "O Lokab volta sozinho em cerca de um minuto. Se o teu telefone mudou de Wi-Fi, volta a ligá-lo ao do Raspberry.",
+  "Lokab wróci sam za około minutę. Jeśli telefon zmienił Wi-Fi, połącz go znów z siecią Raspberry."
+ ],
+ "Une mise à jour est en cours. Attends un peu.": [
+  "An update is in progress. Wait a little.",
+  "Ein Update läuft. Warte kurz.",
+  "Hay una actualización en curso. Espera un poco.",
+  "È in corso un aggiornamento. Aspetta un po’.",
+  "Er loopt een update. Wacht even.",
+  "Há uma atualização em curso. Espera um pouco.",
+  "Trwa aktualizacja. Poczekaj chwilę."
+ ],
+ "Console ouverte, par {}": [
+  "Console opened by {}",
+  "Konsole geöffnet von {}",
+  "Consola abierta por {}",
+  "Console aperta da {}",
+  "Console geopend door {}",
+  "Consola aberta por {}",
+  "Konsola otwarta przez: {}"
+ ],
+ "Console fermée, par {}": [
+  "{}’s console closed",
+  "Konsole von {} geschlossen",
+  "Consola de {} cerrada",
+  "Console di {} chiusa",
+  "Console van {} gesloten",
+  "Consola de {} fechada",
+  "Konsola zamknięta: {}"
+ ],
+ "Raspberry éteint, par {}": [
+  "Raspberry turned off by {}",
+  "Raspberry ausgeschaltet von {}",
+  "Raspberry apagado por {}",
+  "Raspberry spento da {}",
+  "Raspberry uitgezet door {}",
+  "Raspberry desligado por {}",
+  "Raspberry wyłączony przez: {}"
+ ],
+ "Raspberry redémarré, par {}": [
+  "Raspberry restarted by {}",
+  "Raspberry neu gestartet von {}",
+  "Raspberry reiniciado por {}",
+  "Raspberry riavviato da {}",
+  "Raspberry herstart door {}",
+  "Raspberry reiniciado por {}",
+  "Raspberry uruchomiony ponownie przez: {}"
  ]
 }

@@ -1,9 +1,10 @@
 #!/usr/bin/python3 -I
-"""Le seul programme de Lokab qui touche au Wi-Fi du Raspberry. systemd le lance en root pour une demande, reçue par /run/lokab-wifi.sock.
+"""Le seul programme de Lokab qui touche au Wi-Fi du Raspberry, l'éteint et ouvre sa console. systemd le lance en root pour une demande, reçue par /run/lokab-wifi.sock.
 
 Demandes, une ligne JSON : etat, cherche, relie (n = nom, m = mot de passe ou null si déjà enregistré, h = adresse de la centrale), mdp (n),
 coupe (jusqu'à la prochaine demande ou au redémarrage), oublie (n : le mot de passe est effacé),
 repare (niveau 1 à 3 : retrouve le Wi-Fi de la centrale quand il est perdu), traces (ce que le système a noté sur le Wi-Fi),
+eteint, redemarre, console (une vraie session, où il faut le mot de passe du compte lokab du Raspberry),
 borne (le Wi-Fi que le Raspberry émet, avec son mot de passe), change (n, m : son nouveau nom et son nouveau mot de passe).
 La connexion que le Raspberry émet s'appelle toujours « Trains » dans NetworkManager, quel que soit le nom qu'on voit sur les appareils.
 « Trains » et celui de la centrale partagent la même puce : même canal, et les deux se coupent pendant un changement.
@@ -13,9 +14,16 @@ import fcntl
 import ipaddress
 import json
 import os
+import pty
+import pwd
 import re
+import select
+import signal
+import socket
+import struct
 import subprocess
 import sys
+import termios
 import time
 
 C = "/etc/NetworkManager/system-connections"
@@ -23,6 +31,9 @@ Z, T = "Z21.nmconnection", "Trains.nmconnection"
 E = "/var/lib/lokab-wifi"
 WL, AP = "wlan0", "ap0"
 CONNUS = 20
+PRISE = "/run/lokab-console.sock"
+QUI = "lokab"
+LOGIN = ["/usr/bin/login", QUI]
 
 
 def cmd(*a, delai=45):
@@ -380,6 +391,106 @@ def secours():
         remet(av)
 
 
+# ---------- éteindre, redémarrer, console ----------
+
+def arret(quoi):
+    if os.path.exists("/var/lib/lokab-maj/en-cours"):
+        return {"r": "occupe"}  # couper au milieu d'une mise à jour serait le pire moment
+    return {"r": "echec" if cmd("systemctl", "--no-block", quoi, delai=15)[0] else "ok"}
+
+
+def ouvre_console():
+    """Ce programme-ci est enfermé (aucun droit en plus, système en lecture seule) : systemd lance la console à part, sinon sudo et apt ne marcheraient pas."""
+    if cmd("systemctl", "is-active", "--quiet", "lokab-console", delai=10)[0] == 0:
+        return {"r": "occupe"}
+    if cmd("systemd-run", "--quiet", "--collect", "--unit=lokab-console", "--description=Lokab, console", "--property=TimeoutStopSec=5",
+           "/usr/bin/python3", "-I", os.path.abspath(__file__), "console", delai=20)[0]:
+        return {"r": "echec"}
+    fin = time.monotonic() + 15
+    while time.monotonic() < fin:
+        if os.path.exists(PRISE):
+            return {"r": "ok"}
+        time.sleep(.1)
+    return {"r": "echec"}
+
+
+def appelant(s):
+    return struct.unpack("3i", s.getsockopt(socket.SOL_SOCKET, socket.SO_PEERCRED, 12))[1]
+
+
+def console():
+    """Une session « login » dans un vrai terminal, reliée au serveur de Lokab. C'est login, pas Lokab, qui vérifie le mot de passe.
+    Du serveur : un octet (0 = touches, 1 = taille), deux octets de longueur, puis le contenu. Vers le serveur : ce que le terminal affiche."""
+    qui = pwd.getpwnam(QUI)
+    if os.path.exists(PRISE):
+        os.remove(PRISE)
+    if "sudo" not in cmd("id", "-nG", QUI)[1].split():
+        cmd("usermod", "-aG", "sudo", QUI)
+    porte = socket.socket(socket.AF_UNIX, socket.SOCK_STREAM)
+    try:
+        porte.bind(PRISE)  # umask 077 : root seul, jusqu'à la ligne suivante
+        os.chown(PRISE, qui.pw_uid, qui.pw_gid)
+        porte.listen(1)
+        porte.settimeout(15)
+        s, _ = porte.accept()
+    except TimeoutError:
+        return
+    finally:
+        porte.close()
+        os.remove(PRISE)
+    if appelant(s) != qui.pw_uid:
+        return
+    pid, t = pty.fork()
+    if pid == 0:
+        os.umask(0o022)
+        os.execve(LOGIN[0], LOGIN, {"TERM": "linux", "LANG": "C.UTF-8", "PATH": "/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin"})
+    try:
+        relaie(s, t, pid)
+    finally:
+        os.close(t)  # le terminal disparaît : ce qui tournait dedans s'arrête
+        s.close()
+        try:
+            os.kill(pid, signal.SIGHUP)
+        except ProcessLookupError:
+            pass
+
+
+def relaie(s, t, pid):
+    recu, ecrit, fini = b"", b"", False
+    while True:
+        r, w, _ = select.select([s, t], [t] if ecrit else [], [], 1)
+        if t in r:
+            try:
+                x = os.read(t, 65536)
+            except OSError:  # login ferme puis rouvre son terminal : ce n'est la fin que s'il est parti
+                x = b""
+            if x:
+                s.sendall(x)
+            elif fini:
+                return
+            else:
+                time.sleep(.05)
+        elif fini:
+            return
+        if t in w:
+            ecrit = ecrit[os.write(t, ecrit[:1024]):]
+        if s in r:
+            x = s.recv(65536)
+            if not x:
+                return
+            recu += x
+            while len(recu) >= 3 and len(recu) >= 3 + (n := recu[1] << 8 | recu[2]):
+                if recu[0] == 1 and n == 4:
+                    l, c = struct.unpack(">HH", recu[3:7])
+                    if 5 <= l <= 200 and 20 <= c <= 400:
+                        termios.tcsetwinsize(t, (l, c))
+                elif recu[0] == 0:
+                    ecrit += recu[3:3 + n]
+                recu = recu[3 + n:]
+        if not fini and os.waitpid(pid, os.WNOHANG)[0]:
+            fini = True  # un dernier tour pour ce qui reste à afficher
+
+
 def traite(d):
     op = d.get("op")
     if op == "etat":
@@ -392,6 +503,10 @@ def traite(d):
         garde("coupe.json", demarrage())  # voulu : Lokab ne la relance pas tout seul avant le prochain démarrage
         nm("con", "down", "Z21", delai=15)
         return {"r": "echec" if actif("Z21") else "ok"}
+    if op in ("eteint", "redemarre"):
+        return arret({"eteint": "poweroff", "redemarre": "reboot"}[op])
+    if op == "console":
+        return ouvre_console()
     if op == "repare":
         return repare(d.get("niveau"))
     if op == "traces":
@@ -412,6 +527,8 @@ def main():
     if sys.argv[1:] == ["secours"]:
         v = verrou(0)
         return secours() if v else None
+    if sys.argv[1:] == ["console"]:
+        return console()
     v = verrou(6)
     try:
         d = json.loads(sys.stdin.buffer.readline(4000))
